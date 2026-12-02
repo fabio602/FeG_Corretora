@@ -11,8 +11,11 @@ image: ""
 author: "Fábio Lima"
 keywords: "seguro garantia para cartório, solvência trabalhista cartório, Provimento 227 CNJ, déficit de cobertura, declaração de solvência trabalhista, garantia idônea art. 13, seguro garantia de solvência trabalhista"
 lead: "O Provimento CNJ nº 227/2026 passou a exigir do titular de cartório a demonstração anual de que seu patrimônio pessoal cobre o passivo trabalhista da serventia. Quando os bens não bastam, o Provimento abre 60 dias para resolver, e o seguro garantia para cartório é uma das duas garantias aceitas. Este guia explica a regra e como a apólice funciona."
-cta_titulo: "Seguro Garantia para Cartórios: envie suas declarações"
-cta_texto: "Titular ou contador: envie as declarações de passivo e de solvência pelo WhatsApp e mencione Seguro Garantia para Cartórios. A F&G identifica o valor a garantir, cota com seguradoras parceiras e confere a apólice contra o art. 13."
+cta_titulo: "Seguro Garantia para Cartórios: comece pelo questionário de risco"
+cta_texto: "Titular ou contador: responda o questionário de risco da serventia e anexe as declarações de passivo e de solvência. A F&G identifica o valor a garantir, cota com seguradoras parceiras e confere a apólice contra o art. 13."
+cta_botao: "Preencher o questionário de risco"
+cta_link: "https://solvencia.fegsegurogarantia.com"
+cta_whatsapp: "https://wa.me/5515998618659?text=Ol%C3%A1%2C%20quero%20uma%20an%C3%A1lise%20de%20Seguro%20Garantia%20para%20Cart%C3%B3rios."
 faq:
   - q: "O seguro garantia substitui a declaração de solvência?"
     a: "Não. As declarações de passivo (art. 3º) e de solvência (art. 8º) continuam obrigatórias. A garantia só entra quando há déficit de cobertura, como uma das alternativas do art. 13."
@@ -170,7 +173,7 @@ A contratação depende sempre da análise da seguradora. O que fazemos é prepa
 
 O Provimento 227 transformou o passivo trabalhista da serventia em uma questão de patrimônio pessoal do titular. Quando a declaração aponta déficit, o seguro garantia para cartório é uma das duas garantias aceitas pelo art. 13, e funciona melhor quando é planejado antes de o prazo de 60 dias começar a correr.
 
-**Titular ou contador:** envie as declarações de passivo e de solvência para análise. [Fale com a F&G pelo WhatsApp sobre Seguro Garantia para Cartórios](https://wa.me/5515998618659?text=Ol%C3%A1%2C%20quero%20uma%20an%C3%A1lise%20de%20Seguro%20Garantia%20para%20Cart%C3%B3rios.).
+**Titular ou contador:** o primeiro passo é o [questionário de risco da serventia](https://solvencia.fegsegurogarantia.com). Ele reúne o que as seguradoras pedem (dados da delegação, quadro de empregados, histórico trabalhista e indicadores financeiros) e aceita o envio das declarações de passivo e de solvência. Se preferir conversar antes, [fale com a F&G pelo WhatsApp sobre Seguro Garantia para Cartórios](https://wa.me/5515998618659?text=Ol%C3%A1%2C%20quero%20uma%20an%C3%A1lise%20de%20Seguro%20Garantia%20para%20Cart%C3%B3rios.).
 
 ## Perguntas frequentes
 

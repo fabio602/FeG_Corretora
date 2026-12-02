@@ -33,6 +33,9 @@ O nome do arquivo vira o slug da URL:
 | `featured` | Não | `true` destaca o artigo no topo do `/blog/`. Use em no máximo 3 ao mesmo tempo |
 | `cta_titulo` | Não | Título do banner de CTA no final do artigo (padrão genérico se ausente) |
 | `cta_texto` | Não | Texto do CTA — use texto específico do tema para melhor conversão |
+| `cta_link` | Não | Link do botão principal do CTA (ex.: um formulário). Sem ele, o botão leva ao WhatsApp |
+| `cta_botao` | Não | Texto do botão quando há `cta_link` |
+| `cta_whatsapp` | Não | Link de WhatsApp da segunda opção quando há `cta_link` (padrão: mensagem genérica) |
 | `faq` | Não | Lista de perguntas/respostas para o schema FAQPage do Google |
 
 **Categorias válidas** (exatamente assim, com acento):
