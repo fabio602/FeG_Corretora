@@ -122,6 +122,7 @@ cta_texto: "A F&G emite Seguro Garantia em até 2 horas. Fale com um especialist
       <li>Licitações e contratos públicos</li>
       <li>Você precisa manter o caixa livre para o projeto</li>
       <li>Contratos com prazos longos (obras, fornecimentos)</li>
+      <li>Contratos de energia no mercado livre (<a href="/blog/seguro-garantia-compra-e-venda-de-energia/">veja como funciona</a>)</li>
       <li>Múltiplos contratos simultâneos</li>
       <li>Processos judiciais e depósitos recursais</li>
     </ul>
