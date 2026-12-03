@@ -515,10 +515,17 @@ function categoryBadge(cat) {
   return `<span class="badge" style="background:${c.bg};color:${c.text}">${cat}</span>`
 }
 
+function searchText(fm) {
+  return [fm.title, fm.description, fm.category, fm.keywords, fm.lead]
+    .filter(Boolean).join(' ')
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()
+    .replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
+}
+
 function articleCard(a, hidden) {
   const display = hidden ? ' data-hidden="true"' : ''
   return `
-<article class="card" data-cat="${a.fm.category}"${display}>
+<article class="card" data-cat="${a.fm.category}" data-search="${searchText(a.fm)}"${display}>
   <a href="/blog/${a.fm.slug}/" class="card-link">
     <div class="card-img-wrap">
       <img src="${a.cardImage}" alt="${a.fm.title}" loading="lazy" width="400" height="225"/>
@@ -628,6 +635,9 @@ function buildBlogListing(articles) {
     .blog-header { background:var(--navy); padding:64px 24px 56px; text-align:center; }
     .blog-header-title { font-family:'Source Serif 4',Georgia,serif; font-size:clamp(36px,5vw,58px); font-weight:700; color:#fff; margin-bottom:14px; }
     .blog-header-sub { color:rgba(255,255,255,.75); font-size:17px; max-width:540px; margin:0 auto 32px; }
+    .search-empty { text-align:center; padding:32px 16px; color:var(--text); }
+    .search-empty a { color:#D9623B; font-weight:600; }
+    .is-searching .featured-section, .is-searching .rich-section { display:none; }
     .blog-search { max-width:520px; margin:0 auto; position:relative; }
     .blog-search input { width:100%; padding:14px 20px 14px 48px; border-radius:10px; border:none; font-size:15px; color:var(--text); outline:none; }
     .blog-search::before { content:''; position:absolute; left:16px; top:50%; transform:translateY(-50%); width:18px; height:18px; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236B7280' stroke-width='2'%3E%3Ccircle cx='11' cy='11' r='8'/%3E%3Cline x1='21' y1='21' x2='16.65' y2='16.65'/%3E%3C/svg%3E") center/contain no-repeat; }
@@ -751,6 +761,10 @@ function buildBlogListing(articles) {
       ${catButtons}
     </div>
     <div class="articles-grid" id="articles-grid">${cardItems}</div>
+    <div class="search-empty" id="search-empty" hidden>
+      <p>Nenhum artigo encontrado para "<span id="search-empty-q"></span>".</p>
+      <p>Tem uma dúvida específica? <a href="${WA_URL}" target="_blank" rel="noopener">Fale com a gente no WhatsApp</a>.</p>
+    </div>
     ${hasMore ? '<div class="load-more-wrap"><button class="load-more-btn" id="load-more-btn">Carregar mais artigos</button></div>' : ''}
   </div>
 </section>
@@ -765,17 +779,23 @@ ${newsletterFooter}
   var allCards=Array.from(grid?grid.querySelectorAll('.card'):[]);
   var PAGE_SIZE=9;
   var visibleHidden=[];
+  var emptyBox=document.getElementById('search-empty');
+  var emptyQ=document.getElementById('search-empty-q');
+  function norm(t){return (t||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().trim();}
   function applyFilters(){
     var activeCat=catFilter?(catFilter.querySelector('.cat-btn.active')||{}).dataset.cat||'all':'all';
-    var q=searchInput?searchInput.value.toLowerCase().trim():'';
+    var raw=searchInput?searchInput.value.trim():'';
+    var terms=norm(raw).split(/\\s+/).filter(Boolean);
+    document.body.classList.toggle('is-searching',terms.length>0);
     var shown=0;visibleHidden=[];
     allCards.forEach(function(card){
       var matchCat=activeCat==='all'||card.dataset.cat===activeCat;
-      var title=card.querySelector('.card-title');
-      var matchQ=!q||(title&&title.textContent.toLowerCase().includes(q));
+      var hay=card.dataset.search||norm(card.textContent);
+      var matchQ=terms.every(function(t){return hay.indexOf(t)!==-1;});
       if(matchCat&&matchQ){shown++;if(shown<=PAGE_SIZE){card.style.display='';}else{card.style.display='none';visibleHidden.push(card);}}else{card.style.display='none';}
     });
     if(loadBtn)loadBtn.parentElement.style.display=visibleHidden.length?'':'none';
+    if(emptyBox){emptyBox.hidden=!(terms.length&&shown===0);if(emptyQ)emptyQ.textContent=raw;}
   }
   allCards.forEach(function(card){if(card.dataset.hidden)card.style.display='none';});
   if(catFilter)catFilter.addEventListener('click',function(e){if(!e.target.classList.contains('cat-btn'))return;catFilter.querySelectorAll('.cat-btn').forEach(function(b){b.classList.remove('active');});e.target.classList.add('active');applyFilters();});

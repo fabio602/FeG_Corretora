@@ -54,6 +54,8 @@ Usada em contratos de construção civil, montagem industrial e grandes reformas
 
 Aplicada em contratos de longo prazo com fornecedores de materiais, equipamentos ou insumos críticos. Garante que as entregas ocorrerão nos prazos e volumes acordados.
 
+Um caso típico do outro lado da relação é o contrato de energia no mercado livre, em que o vendedor exige garantia de pagamento do comprador. Explicamos esse cenário em [Seguro Garantia de energia no mercado livre](/blog/seguro-garantia-compra-e-venda-de-energia/).
+
 ### Garantia de prestação de serviços
 
 Presente em contratos de serviços de TI, logística, segurança patrimonial, facility management e outros serviços continuados. Garante a disponibilidade e qualidade do serviço contratado.
