@@ -1,6 +1,6 @@
 ---
 slug: seguro-garantia-compra-e-venda-de-energia
-title: "Seguro Garantia de energia no mercado livre (CCVE): guia"
+title: "Seguro Garantia Compra e Venda de Energia: guia do mercado livre"
 description: "Como funciona o seguro garantia na compra e venda de energia no mercado livre: quem exige, o que a apólice cobre, quanto custa e como renovar a garantia."
 canonical: https://fegsegurogarantia.com.br/blog/seguro-garantia-compra-e-venda-de-energia/
 date: 2026-12-03
