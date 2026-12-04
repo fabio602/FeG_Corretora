@@ -120,7 +120,13 @@ export const MODALIDADES = [
     seoDesc: 'Substitua o depósito judicial e a penhora por Seguro Garantia Judicial em ações cíveis e execuções fiscais. F&G Corretora.',
     heading: 'Seguro Garantia',
     headingHighlight: 'Judicial',
-    fullDesc: 'O Seguro Garantia Judicial substitui o depósito em dinheiro e a penhora em ações cíveis e execuções fiscais. O CPC equipara a apólice a dinheiro para substituir a penhora, desde que emitida pelo valor do débito acrescido de 30% (art. 835, § 2º, e art. 848, parágrafo único). Para depósito recursal na Justiça do Trabalho, a modalidade é a Judicial Trabalhista.',
+    fullDesc: 'O Seguro Garantia Judicial substitui o depósito em dinheiro e a penhora em ações cíveis e execuções fiscais.',
+    pontosTitulo: 'O que você precisa saber',
+    pontos: [
+      { titulo: 'Vale como dinheiro', texto: 'O CPC equipara a apólice a dinheiro para substituir a penhora (art. 835, § 2º).' },
+      { titulo: 'Valor do débito mais 30%', texto: 'A apólice precisa ser emitida pelo valor do débito acrescido de 30% (art. 835, § 2º, e art. 848, parágrafo único).' },
+      { titulo: 'E na Justiça do Trabalho?', texto: 'Para depósito recursal trabalhista, a modalidade é a Judicial Trabalhista.' },
+    ],
     benefits: ['Substitui a penhora e o depósito', 'Aceito na Receita Federal e SEFAZ', 'Capital disponível durante o processo', 'Emissão em horas'],
     steps: [
       { icon: '⚖️', title: 'Envie a decisão judicial', desc: 'Analisamos o valor e condições do depósito.' },
@@ -245,7 +251,13 @@ export const MODALIDADES = [
     seoDesc: 'Seguro aduaneiro para o regime de trânsito: garante os tributos suspensos no TRTA perante a Receita Federal. F&G Corretora.',
     heading: 'Seguro Garantia',
     headingHighlight: 'Aduaneiro',
-    fullDesc: 'No trânsito aduaneiro a mercadoria circula entre recintos alfandegados sem o recolhimento dos tributos, e a Receita Federal exige garantia desses valores no Termo de Responsabilidade. O seguro aduaneiro é uma das três formas aceitas, ao lado do depósito em dinheiro e da fiança idônea (IN SRF 248/2002, art. 22). Vale dizer: há dispensa automática de garantia em alguns casos, como transportador com patrimônio líquido acima de R$ 2 milhões ou certificado como OEA. Analisamos isso antes de propor a apólice.',
+    fullDesc: 'No trânsito aduaneiro a mercadoria circula entre recintos alfandegados sem o recolhimento dos tributos, e a Receita Federal exige garantia desses valores.',
+    pontosTitulo: 'O que você precisa saber',
+    pontos: [
+      { titulo: 'Onde a garantia entra', texto: 'A Receita exige a garantia dos tributos suspensos no Termo de Responsabilidade.' },
+      { titulo: 'Três formas aceitas', texto: 'Seguro aduaneiro, depósito em dinheiro ou fiança idônea (IN SRF 248/2002, art. 22).' },
+      { titulo: 'Pode haver dispensa', texto: 'Em alguns casos a garantia é dispensada automaticamente, como transportador com patrimônio líquido acima de R$ 2 milhões ou certificado como OEA. Analisamos isso antes de propor a apólice.' },
+    ],
     benefits: ['Substitui o depósito em dinheiro', 'Aceito pela Receita Federal', 'Não consome limite bancário', 'Apólice renovável'],
     steps: [
       { icon: '📋', title: 'Envie o TRTA e as operações', desc: 'Verificamos primeiro se o seu caso não é de dispensa automática de garantia.' },
@@ -264,7 +276,13 @@ export const MODALIDADES = [
     seoDesc: 'Garantia de execução das obras de infraestrutura exigida para registrar o loteamento (Lei 6.766/79, art. 18, V). F&G Corretora.',
     heading: 'Seguro Garantia de',
     headingHighlight: 'Loteamento',
-    fullDesc: 'Para registrar o loteamento sem ter concluído a infraestrutura, a Lei 6.766/79 admite a aprovação de um cronograma de obras acompanhado de instrumento de garantia (art. 18, V). O seguro garantia cumpre esse papel sem caucionar lotes nem imobilizar o caixa. A garantia cobre, no mínimo, as vias de circulação, a demarcação de lotes, quadras e logradouros e o escoamento de águas pluviais, mais o que a lei municipal exigir.',
+    fullDesc: 'O seguro garantia permite registrar o loteamento antes de concluir a infraestrutura, sem caucionar lotes nem imobilizar o caixa.',
+    pontosTitulo: 'O que você precisa saber',
+    pontos: [
+      { titulo: 'O que a lei admite', texto: 'A Lei 6.766/79 aceita a aprovação de um cronograma de obras acompanhado de instrumento de garantia (art. 18, V).' },
+      { titulo: 'O que a garantia cobre', texto: 'No mínimo as vias de circulação, a demarcação de lotes, quadras e logradouros e o escoamento de águas pluviais.' },
+      { titulo: 'Exigências do município', texto: 'Entra também o que a lei municipal exigir para o empreendimento.' },
+    ],
     benefits: ['Libera o registro do loteamento', 'Alternativa à caução de lotes', 'Segue o cronograma aprovado', 'Sem imobilizar capital'],
     steps: [
       { icon: '📋', title: 'Envie o cronograma aprovado', desc: 'O cronograma físico-financeiro e a exigência da lei municipal.' },
@@ -283,7 +301,13 @@ export const MODALIDADES = [
     seoDesc: 'Garantia do valor adiantado em contratos de obra e fornecimento. Lei 14.133/2021, art. 145. F&G Corretora.',
     heading: 'Seguro Garantia de',
     headingHighlight: 'Adiantamento de Pagamento',
-    fullDesc: 'Quando o contratante libera recursos antes da entrega, a apólice garante a devolução do valor adiantado se ele não for aplicado no objeto. No setor público a antecipação é exceção: a Lei 14.133/2021 veda o pagamento antecipado como regra e só o admite com justificativa no processo e previsão no edital (art. 145 e § 1º), podendo a Administração exigir garantia adicional para liberá-lo (§ 2º). Em contrato privado, é o que destrava a mobilização de obra e a compra de insumos sem consumir o capital de giro do fornecedor.',
+    fullDesc: 'Quando o contratante libera recursos antes da entrega, a apólice garante a devolução do valor adiantado se ele não for aplicado no objeto.',
+    pontosTitulo: 'O que você precisa saber',
+    pontos: [
+      { titulo: 'No setor público é exceção', texto: 'A Lei 14.133/2021 veda o pagamento antecipado como regra e só o admite com justificativa no processo e previsão no edital (art. 145 e § 1º).' },
+      { titulo: 'Garantia para liberar', texto: 'A Administração pode exigir garantia adicional para liberar a antecipação (art. 145, § 2º).' },
+      { titulo: 'Em contrato privado', texto: 'É o que destrava a mobilização de obra e a compra de insumos sem consumir o capital de giro do fornecedor.' },
+    ],
     benefits: ['Libera o adiantamento sem travar o caixa', 'Atende à garantia adicional do art. 145, § 2º', 'Vale em contrato público e privado', 'Reduz a necessidade de capital de giro'],
     steps: [
       { icon: '📄', title: 'Envie o contrato', desc: 'Precisamos do valor a ser adiantado e do critério de amortização previsto.' },
@@ -302,7 +326,14 @@ export const MODALIDADES = [
     seoDesc: 'Cobertura adicional do Seguro Garantia para verbas trabalhistas e previdenciárias. Lei 14.133/2021, art. 121, § 3º. F&G Corretora.',
     heading: 'Obrigações Trabalhistas e',
     headingHighlight: 'Previdenciárias',
-    fullDesc: 'Quem contrata serviços com dedicação exclusiva de mão de obra responde subsidiariamente pelas verbas trabalhistas do contratado (Súmula 331, itens IV a VI, do TST), e a Lei 14.133/2021 autoriza a Administração a exigir seguro garantia com cobertura para verbas rescisórias (art. 121, § 3º, I). Duas coisas precisam ficar claras desde o início: esta cobertura não é vendida sozinha, ela acompanha a garantia de execução do contrato; e a indenização é por reembolso, ou seja, depende de condenação subsidiária transitada em julgado e da comprovação do desembolso pelo segurado.',
+    fullDesc: 'Cobertura para as verbas trabalhistas e previdenciárias em contratos com dedicação exclusiva de mão de obra, nos quais quem contrata responde de forma subsidiária.',
+    pontosTitulo: 'O que você precisa saber',
+    pontos: [
+      { titulo: 'Por que é exigida', texto: 'Quem contrata serviços com dedicação exclusiva de mão de obra responde subsidiariamente pelas verbas trabalhistas do contratado (Súmula 331, itens IV a VI, do TST).' },
+      { titulo: 'O que a lei autoriza', texto: 'A Lei 14.133/2021 permite à Administração exigir seguro garantia com cobertura para verbas rescisórias (art. 121, § 3º, I).' },
+      { titulo: 'Não é vendida sozinha', texto: 'Esta cobertura acompanha a garantia de execução do contrato.' },
+      { titulo: 'Indenização por reembolso', texto: 'Depende de condenação subsidiária transitada em julgado e da comprovação do desembolso pelo segurado.' },
+    ],
     benefits: ['Atende ao art. 121, § 3º, I da Lei 14.133', 'Cobre a responsabilidade subsidiária', 'Emitida junto com a garantia de execução', 'Importância segurada própria'],
     steps: [
       { icon: '📋', title: 'Envie o edital e o contrato', desc: 'Conferimos se a exigência é de cobertura adicional ou de garantia separada.' },

@@ -66,7 +66,7 @@ export default function Modalidade() {
         <section className="py-16 bg-white border-b border-gray-100">
           <div className="container max-w-3xl">
             <h2 className="text-2xl font-bold text-fg-navy mb-8">{mod.pontosTitulo}</h2>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div className={`grid sm:grid-cols-2 gap-4 ${mod.pontos.length === 4 ? 'lg:grid-cols-4' : 'lg:grid-cols-3'}`}>
               {mod.pontos.map((p, i) => (
                 <div key={p.titulo} className="bg-fg-bg rounded-xl p-5">
                   <div className="text-xs font-bold text-fg-orange mb-2 tabular-nums">{String(i + 1).padStart(2, '0')}</div>
@@ -75,7 +75,7 @@ export default function Modalidade() {
                 </div>
               ))}
             </div>
-            {mod.pontosNota && <p className="text-sm text-gray-500 leading-relaxed mt-6">{mod.pontosNota}</p>}
+            {'pontosNota' in mod && mod.pontosNota && <p className="text-sm text-gray-500 leading-relaxed mt-6">{mod.pontosNota}</p>}
           </div>
         </section>
       )}
