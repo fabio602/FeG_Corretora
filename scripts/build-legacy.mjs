@@ -65,8 +65,8 @@ mkdirSync(join(DIST, 'assets'), { recursive: true })
 
 // ── 2. Copia bundle antigo ──────────────────────────────────────────────────
 console.log('📦 Copiando bundle legado…')
-copyFileSync(join(LEGACY, 'assets', 'index-Be1eoD1_.js'),  join(DIST, 'assets', 'index-Be1eoD1_.js'))
-copyFileSync(join(LEGACY, 'assets', 'index-DnVy1FF8.css'), join(DIST, 'assets', 'index-DnVy1FF8.css'))
+copyFileSync(join(LEGACY, 'assets', 'index-C2cl9MS0.js'),  join(DIST, 'assets', 'index-C2cl9MS0.js'))
+copyFileSync(join(LEGACY, 'assets', 'index-CKy9U0D_.css'), join(DIST, 'assets', 'index-CKy9U0D_.css'))
 
 // ── 3. Copia scripts de injeção ─────────────────────────────────────────────
 // Scripts de injeção JS eliminados — substituídos pelo React (scroll, reviews, ui-fixes).
@@ -108,9 +108,9 @@ const routes = JSON.parse(readFileSync(join(__dirname, 'seo-routes.json'), 'utf-
 // scroll-top.js, hero-v4.js, reviews.js e ui-fixes.js sairam daqui:
 // os arquivos nao existem no repositorio e davam 404 em toda pagina interna.
 // O bundle React ja faz o que eles faziam (ScrollToTop, carrossel de avaliacoes).
-const ASSET_BLOCK = `  <script type="module" crossorigin src="/assets/index-Be1eoD1_.js"></script>
-  <link rel="preload" as="style" href="/assets/index-DnVy1FF8.css">
-  <link rel="stylesheet" crossorigin href="/assets/index-DnVy1FF8.css">`
+const ASSET_BLOCK = `  <script type="module" crossorigin src="/assets/index-C2cl9MS0.js"></script>
+  <link rel="preload" as="style" href="/assets/index-CKy9U0D_.css">
+  <link rel="stylesheet" crossorigin href="/assets/index-CKy9U0D_.css">`
 
 
 // ── Conteúdo das modalidades para pré-renderização (SEO) ─────────────────────
