@@ -412,12 +412,16 @@ export default function Home() {
         <div className="container mb-6 text-center reveal">
           <span className="text-xs font-semibold text-gray-400 uppercase tracking-widest">Seguradoras parceiras</span>
         </div>
+        {/* A fila se repete 6 vezes e anda exatamente uma repetição por volta
+            (1/6 da largura, no index.css). Com só duas repetições a fila ficava
+            mais curta que a tela em monitor largo e sobrava um vão em branco. */}
         <div className="fg-partners-track">
-          {[...PARTNERS, ...PARTNERS].map((p, i) => (
-            <img key={i} src={p.src} alt={p.name} title={p.name}
+          {Array.from({ length: 6 }, (_, volta) => PARTNERS.map(p => (
+            <img key={`${volta}-${p.src}`} src={p.src} title={p.name}
+              alt={volta === 0 ? p.name : ''} aria-hidden={volta === 0 ? undefined : true}
               className="fg-partners-logo"
-              width="120" height="40" loading="lazy" />
-          ))}
+              width="120" height="40" decoding="async" />
+          )))}
         </div>
       </section>
 
