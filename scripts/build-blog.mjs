@@ -314,7 +314,6 @@ function buildNewsletterFooter() {
       <a href="/">Inicio</a>
       <a href="/blog/">Blog</a>
       <a href="/perguntas-frequentes/">Perguntas Frequentes</a>
-      <a href="/seguro-cyber/">Seguro Cyber</a>
     </div>
   </div>
   <div class="footer-bottom">

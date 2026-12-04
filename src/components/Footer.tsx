@@ -36,7 +36,6 @@ export default function Footer() {
               <li><Link to={routePath('/perguntas-frequentes')} className="hover:text-white transition-colors">FAQ</Link></li>
               <li><Link to={routePath('/blog')} className="hover:text-white transition-colors">Blog</Link></li>
               <li><Link to={routePath('/area-do-cliente')} className="hover:text-white transition-colors">Fazer login</Link></li>
-              <li><Link to={routePath('/seguro-cyber')} className="hover:text-white transition-colors">Seguro Cyber</Link></li>
             </ul>
           </div>
 
