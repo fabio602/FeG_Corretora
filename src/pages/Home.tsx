@@ -1,3 +1,4 @@
+import Cta, { CtaBotao, CtaMiolo } from '../components/Cta'
 import { useState, useEffect, useCallback, useRef, Fragment } from 'react'
 import { Link } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
@@ -14,8 +15,8 @@ const STATS = [
 ]
 
 const REVIEWS = [
-  { name: 'I.C Licitação',   initials: 'IC', rating: 5, time: 'há 2 semanas', text: 'Tive uma excelente experiência! O Fábio foi extremamente prestativo, educado e disposto a ajudar. Emissão do seguro rápida e eficiente!', color: '#1C3A5E' },
-  { name: 'Monique Barros',  initials: 'MB', rating: 5, time: 'há 2 semanas', text: 'São profissionais que transmitem confiança, atenção e transparência em cada atendimento. Recomendo de coração pelo profissionalismo e dedicação.', color: '#E8572A' },
+  { name: 'I.C Licitação',   initials: 'IC', rating: 5, time: 'há 2 semanas', text: 'Tive uma excelente experiência! O Fábio foi extremamente prestativo, educado e disposto a ajudar. Emissão do seguro rápida e eficiente!', color: '#243444' },
+  { name: 'Monique Barros',  initials: 'MB', rating: 5, time: 'há 2 semanas', text: 'São profissionais que transmitem confiança, atenção e transparência em cada atendimento. Recomendo de coração pelo profissionalismo e dedicação.', color: '#8B5E3C' },
   { name: 'Edílson Lobo',    initials: 'EL', rating: 5, time: 'há 2 semanas', text: 'Ótima experiência. Atendimento muito atencioso, consultivo, diversos esclarecimentos, soluções rápidas contemplando os prazos apertados do segmento.', color: '#2563EB' },
   { name: 'Renata Nadur',    initials: 'RN', rating: 5, time: 'há 2 semanas', text: 'Super atenciosos e na hora do aperto eles tentam fazer tudo pelos clientes. Excelente trabalho.', color: '#7C3AED' },
   { name: 'Adilson Hanauer', initials: 'AH', rating: 5, time: 'há 2 semanas', text: 'Empresa ágil e comprometida. Recomendo.', color: '#059669' },
@@ -149,10 +150,9 @@ function ContactForm() {
         <textarea id="message" required rows={4} value={form.message} onChange={e => setForm({...form, message: e.target.value})}
           className="w-full border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-fg-navy resize-none" />
       </div>
-      <button type="submit" disabled={status === 'sending'}
-        className="w-full py-3 bg-fg-orange text-white font-bold rounded-lg hover:bg-orange-700 transition-colors disabled:opacity-60">
+      <CtaBotao type="submit" disabled={status === 'sending'} bloco>
         {status === 'sending' ? 'Enviando...' : 'Enviar mensagem'}
-      </button>
+      </CtaBotao>
       {status === 'err' && <p className="text-red-600 text-sm text-center">Erro ao enviar. Tente pelo WhatsApp.</p>}
     </form>
   )
@@ -213,10 +213,7 @@ function ReviewCarousel() {
             {[...Array(5)].map((_, i) => <span key={i} className="text-yellow-400 text-xl">★</span>)}
           </div>
           <p className="text-sm text-gray-500">Baseado em {total} avaliações no Google</p>
-          <a href={MAPS_URL} target="_blank" rel="noopener noreferrer"
-            className="inline-block mt-4 px-5 py-2.5 bg-fg-orange text-white text-sm font-semibold rounded-lg hover:bg-orange-700 transition-colors">
-            Ver no Google Maps
-          </a>
+          <Cta href={MAPS_URL} target="_blank" rel="noopener noreferrer" variante="navy" compacto className="mt-4">Ver no Google Maps</Cta>
         </div>
 
         {/* Carousel */}
@@ -267,7 +264,7 @@ function ReviewCarousel() {
             <button key={i} onClick={() => { stopAuto(); goTo(i); startAuto() }}
               aria-label={`Avaliação ${i + 1}`}
               className="h-2 rounded-full transition-all duration-300"
-              style={{ width: i === current ? 24 : 8, background: i === current ? '#E8572A' : '#D1D5DB' }} />
+              style={{ width: i === current ? 24 : 8, background: i === current ? '#8B5E3C' : '#D1D5DB' }} />
           ))}
         </div>
       </div>
@@ -303,25 +300,22 @@ export default function Home() {
           <div className="grid md:grid-cols-2 gap-14 items-center">
             <div>
               <div className="inline-flex items-center gap-2 bg-white border border-gray-200 rounded-full px-3 py-1.5 text-xs font-semibold text-gray-700 mb-5">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E8572A" strokeWidth="2.5" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8B5E3C" strokeWidth="2.5" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
                 Registrada na SUSEP · Emissão em até 2h
               </div>
               <h1 className="text-4xl md:text-5xl font-extrabold text-fg-navy leading-tight mb-4">
                 Seguro Garantia para quem não pode perder prazo nem{' '}
-                <span className="text-fg-orange italic" style={{fontFamily:'Georgia,serif'}}>travar caixa</span>
+                <span className="text-fg-bronze italic" style={{fontFamily:'Georgia,serif'}}>travar caixa</span>
               </h1>
               <p className="text-base text-gray-600 leading-relaxed mb-7 prose-limit">
                 Analisamos o edital ou termo de contrato, estruturamos a garantia contratual exigida pelo órgão público e emitimos a apólice em até 2 horas. Atendemos construtoras, fornecedores e prestadores de serviço em contratações públicas em todo o Brasil.
               </p>
               <div className="flex gap-3 flex-wrap mb-4">
-                <a href={WA_URL} target="_blank" rel="noopener noreferrer"
-                  className="inline-block px-6 py-3 bg-fg-orange text-white font-bold rounded-lg hover:bg-orange-700 hover:-translate-y-0.5 hover:shadow-lg transition-all duration-200">
-                  Solicitar análise gratuita
-                </a>
+                <Cta href={WA_URL} target="_blank" rel="noopener noreferrer">Solicitar análise gratuita</Cta>
                 <a href="#como-funciona"
                   onClick={e => { e.preventDefault(); document.getElementById('como-funciona')?.scrollIntoView({behavior:'smooth'}) }}
-                  className="inline-block px-6 py-3 border-2 border-fg-navy text-fg-navy font-bold rounded-lg hover:bg-fg-navy hover:text-white transition-all duration-200 cursor-pointer">
-                  Como funciona
+                  className="fg-btn fg-btn--contorno">
+                  <CtaMiolo texto="Como funciona" />
                 </a>
               </div>
               <a href={WA_URL} target="_blank" rel="noopener noreferrer"
@@ -361,7 +355,7 @@ export default function Home() {
       <section id="modalidades" className="py-20 bg-white">
         <div className="container reveal">
           <div className="text-center mb-4">
-            <span className="text-xs font-semibold text-fg-orange uppercase tracking-widest">O que fazemos</span>
+            <span className="text-xs font-semibold text-fg-bronze uppercase tracking-widest">O que fazemos</span>
             <h2 className="text-3xl font-extrabold text-fg-navy mt-2">Modalidades de Seguro Garantia</h2>
           </div>
           <p className="text-center text-sm text-gray-500 max-w-2xl mx-auto mb-10">
@@ -393,20 +387,20 @@ export default function Home() {
                       <h4 className="text-lg font-bold text-fg-navy mb-5">{aberta.title}</h4>
                       <div className="grid md:grid-cols-3 gap-6">
                         <div>
-                          <p className="text-[11px] font-semibold text-fg-orange uppercase tracking-widest mb-1.5">Quando é exigido</p>
+                          <p className="text-[11px] font-semibold text-fg-bronze uppercase tracking-widest mb-1.5">Quando é exigido</p>
                           <p className="text-sm text-gray-700 leading-relaxed">{det.quando}</p>
                         </div>
                         <div>
-                          <p className="text-[11px] font-semibold text-fg-orange uppercase tracking-widest mb-1.5">Quanto costuma ser</p>
+                          <p className="text-[11px] font-semibold text-fg-bronze uppercase tracking-widest mb-1.5">Quanto costuma ser</p>
                           <p className="text-sm text-gray-700 leading-relaxed">{det.quanto}</p>
                         </div>
                         <div>
-                          <p className="text-[11px] font-semibold text-fg-orange uppercase tracking-widest mb-1.5">Qual a vigência</p>
+                          <p className="text-[11px] font-semibold text-fg-bronze uppercase tracking-widest mb-1.5">Qual a vigência</p>
                           <p className="text-sm text-gray-700 leading-relaxed">{det.vigencia}</p>
                         </div>
                       </div>
                       <div className="flex flex-wrap gap-4 items-center mt-6 pt-5 border-t border-gray-200">
-                        <Link to={routePath(aberta.slug)} className="text-sm font-semibold text-fg-orange hover:underline">
+                        <Link to={routePath(aberta.slug)} className="text-sm font-semibold text-fg-bronze hover:underline">
                           Ver a página completa →
                         </Link>
                         <a href={WA_URL} target="_blank" rel="noopener noreferrer"
@@ -427,7 +421,7 @@ export default function Home() {
       <section id="como-funciona" className="py-20 bg-fg-bg">
         <div className="container reveal">
           <div className="text-center mb-12">
-            <span className="text-xs font-semibold text-fg-orange uppercase tracking-widest">Processo</span>
+            <span className="text-xs font-semibold text-fg-bronze uppercase tracking-widest">Processo</span>
             <h2 className="text-3xl font-extrabold text-fg-navy mt-2">Como funciona</h2>
             <p className="text-gray-500 mt-2 text-sm">Da solicitação à apólice em mãos, tudo digital</p>
           </div>
@@ -439,17 +433,14 @@ export default function Home() {
             ].map(s => (
               <div key={s.n} className="bg-white rounded-2xl p-8 text-center border border-gray-100">
                 <div className="flex justify-center mb-3"><s.Icon className="w-8 h-8 text-fg-navy" /></div>
-                <div className="w-8 h-8 rounded-full bg-fg-orange text-white font-extrabold text-sm flex items-center justify-center mx-auto mb-4">{s.n}</div>
+                <div className="w-8 h-8 rounded-full bg-fg-bronze text-white font-extrabold text-sm flex items-center justify-center mx-auto mb-4">{s.n}</div>
                 <h3 className="font-bold text-fg-navy mb-2">{s.title}</h3>
                 <p className="text-sm text-gray-600 leading-relaxed">{s.desc}</p>
               </div>
             ))}
           </div>
           <div className="text-center mt-10">
-            <a href={WA_URL} target="_blank" rel="noopener noreferrer"
-              className="inline-block px-8 py-3 bg-fg-orange text-white font-bold rounded-lg hover:bg-orange-700 hover:shadow-lg transition-all duration-200">
-              Solicitar análise gratuita →
-            </a>
+            <Cta href={WA_URL} target="_blank" rel="noopener noreferrer">Solicitar análise gratuita</Cta>
           </div>
         </div>
       </section>
@@ -469,7 +460,7 @@ export default function Home() {
           </div>
         </div>
         <span className="fg-wedge fg-faixa-wedge" aria-hidden="true" />
-        <span className="absolute inset-x-0 bottom-0 h-1 bg-fg-orange" aria-hidden="true" />
+        <span className="absolute inset-x-0 bottom-0 h-1 bg-fg-bronze" aria-hidden="true" />
       </section>
 
       {/* VANTAGENS */}
@@ -504,7 +495,7 @@ export default function Home() {
               <span className="fg-wedge fg-sobre-wedge" aria-hidden="true" />
             </div>
             <div className="reveal md:col-start-2">
-              <span className="text-xs font-semibold text-fg-orange uppercase tracking-widest">Quem vai te atender</span>
+              <span className="text-xs font-semibold text-fg-bronze uppercase tracking-widest">Quem vai te atender</span>
               <h2 className="text-3xl font-extrabold text-fg-navy mt-2 mb-5">Fábio Lima</h2>
               <p className="text-gray-600 leading-relaxed mb-4 prose-limit">
                 Administrador de formação e corretor dedicado exclusivamente a Seguro Garantia. Acompanho pessoalmente cada apólice, da leitura do edital até a entrega ao órgão, atendendo construtoras, fornecedores e prestadores de serviço em todo o Brasil.
@@ -515,15 +506,12 @@ export default function Home() {
               <ul className="space-y-3">
                 {['Dedicação exclusiva a Seguro Garantia','Todas as modalidades, inclusive as menos comuns','Atendimento pessoal, humanizado e personalizado','Mais de 25 seguradoras no mesmo painel'].map(item => (
                   <li key={item} className="flex items-center gap-3 text-sm text-gray-700">
-                    <span className="w-5 h-5 rounded-full bg-fg-orange text-white text-xs flex items-center justify-center font-bold flex-shrink-0">✓</span>
+                    <span className="w-5 h-5 rounded-full bg-fg-bronze text-white text-xs flex items-center justify-center font-bold flex-shrink-0">✓</span>
                     {item}
                   </li>
                 ))}
               </ul>
-              <a href={WA_URL} target="_blank" rel="noopener noreferrer"
-                className="inline-block mt-6 px-6 py-3 bg-fg-orange text-white font-bold rounded-lg hover:bg-orange-700 transition-colors">
-                Falar direto comigo
-              </a>
+              <Cta href={WA_URL} target="_blank" rel="noopener noreferrer" variante="navy" className="mt-6">Falar direto comigo</Cta>
             </div>
           </div>
         </div>
@@ -549,7 +537,7 @@ export default function Home() {
           <div className="text-center mb-10">
             <img src="/fabio-avatar.webp" alt="Fábio Lima" width="72" height="72" loading="lazy"
               className="rounded-full object-cover mx-auto mb-4 shadow-md" style={{width:'72px',height:'72px'}} />
-            <span className="text-xs font-semibold text-fg-orange uppercase tracking-widest">Fale conosco</span>
+            <span className="text-xs font-semibold text-fg-bronze uppercase tracking-widest">Fale conosco</span>
             <h2 className="text-3xl font-extrabold text-fg-navy mt-2">Solicitar análise gratuita</h2>
             <p className="text-gray-500 mt-2 text-sm">Quem responde é o Fábio, em até 2 horas pelo WhatsApp ou e-mail.</p>
           </div>

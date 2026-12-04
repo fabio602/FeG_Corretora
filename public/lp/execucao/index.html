@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,700;0,8..60,800;1,8..60,800&display=swap" rel="stylesheet">
 <style>
-:root{--navy:#1c3a5e;--navy2:#132a45;--orange:#e8572a;--bg:#fafaf8;--beige:#eac8ac;--line:#e4e1da;--muted:#5b6b80;--pad:clamp(16px,5vw,80px)}
+:root{--navy:#243444;--navy2:#132a45;--orange:#8B5E3C;--bg:#fafaf8;--beige:#eac8ac;--line:#e4e1da;--muted:#5b6b80;--pad:clamp(16px,5vw,80px)}
 *{box-sizing:border-box;margin:0}
 body{font-family:"IBM Plex Sans",system-ui,sans-serif;color:var(--navy);background:var(--bg);line-height:1.55}
 a{color:inherit}
@@ -212,11 +212,11 @@ document.querySelectorAll("[data-phone]").forEach(i=>i.addEventListener("input",
 document.querySelectorAll("[data-money]").forEach(i=>i.addEventListener("input",()=>{let v=i.value.replace(/\D/g,"");i.value=v?"R$ "+(Number(v)/100).toLocaleString("pt-BR",{minimumFractionDigits:2}):""}));
 // envio
 $("#f").addEventListener("submit",async e=>{e.preventDefault();const f=e.target;const erro=$("#erro");erro.textContent="";let ok=true;
- f.querySelectorAll("[required]").forEach(i=>{const vazio=!i.value.trim();if(vazio){i.style.borderColor="#e8572a";ok=false}else i.style.borderColor=""});
+ f.querySelectorAll("[required]").forEach(i=>{const vazio=!i.value.trim();if(vazio){i.style.borderColor="#8B5E3C";ok=false}else i.style.borderColor=""});
  if(!ok){erro.textContent="Preencha os campos marcados com *.";return}
- if(f.whatsapp.value.replace(/\D/g,"").length<10){f.whatsapp.style.borderColor="#e8572a";erro.textContent="Confira o WhatsApp com DDD.";return}
- if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.value.trim())){f.email.style.borderColor="#e8572a";erro.textContent="Confira o e-mail.";return}
- if(!validaCNPJ(f.cnpj.value)){f.cnpj.style.borderColor="#e8572a";erro.textContent="Confira o CNPJ.";return}
+ if(f.whatsapp.value.replace(/\D/g,"").length<10){f.whatsapp.style.borderColor="#8B5E3C";erro.textContent="Confira o WhatsApp com DDD.";return}
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.value.trim())){f.email.style.borderColor="#8B5E3C";erro.textContent="Confira o e-mail.";return}
+ if(!validaCNPJ(f.cnpj.value)){f.cnpj.style.borderColor="#8B5E3C";erro.textContent="Confira o CNPJ.";return}
  const g=n=>(f.elements[n]&&f.elements[n].value||"").trim();
  const dados={lp:g("lp"),nome:g("nome"),fone:g("whatsapp"),mail:g("email"),cnpj:g("cnpj"),empresa:razao,
   edital:g("edital"),sessao:g("sessao"),valor:g("valor"),percent:g("percent"),prazo:g("prazo"),website:g("website"),

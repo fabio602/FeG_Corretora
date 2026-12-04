@@ -67,7 +67,7 @@
   // ── Estilos ────────────────────────────────────────────────────────────────
   var CSS = '' +
     '.fgck,.fgck *{box-sizing:border-box;font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}' +
-    '.fgck-bar{position:fixed;left:0;right:0;bottom:0;z-index:2147483000;background:#1c3a5e;color:#fff;' +
+    '.fgck-bar{position:fixed;left:0;right:0;bottom:0;z-index:2147483000;background:#243444;color:#fff;' +
       'padding:18px clamp(16px,5vw,80px);display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px;' +
       'box-shadow:0 -6px 24px rgba(0,0,0,.18);animation:fgckUp .35s ease-out}' +
     '@keyframes fgckUp{from{transform:translateY(100%)}to{transform:none}}' +
@@ -75,29 +75,29 @@
     '.fgck-txt strong{color:#fff}' +
     '.fgck-txt a{color:#eac8ac;text-decoration:underline}' +
     '.fgck-acts{display:flex;flex-wrap:wrap;gap:10px;flex:0 0 auto}' +
-    '.fgck-btn{appearance:none;border:2px solid #e8572a;border-radius:8px;padding:10px 18px;font-size:14px;font-weight:600;cursor:pointer;line-height:1.2;min-width:120px}' +
-    '.fgck-pri{background:#e8572a;color:#fff}.fgck-pri:hover{background:#d24a20;border-color:#d24a20}' +
+    '.fgck-btn{appearance:none;border:2px solid #8B5E3C;border-radius:8px;padding:10px 18px;font-size:14px;font-weight:600;cursor:pointer;line-height:1.2;min-width:120px}' +
+    '.fgck-pri{background:#8B5E3C;color:#fff}.fgck-pri:hover{background:#d24a20;border-color:#d24a20}' +
     '.fgck-sec{background:transparent;color:#fff;border-color:#fff}.fgck-sec:hover{background:rgba(255,255,255,.1)}' +
     '.fgck-lnk{background:none;border:0;color:#eac8ac;text-decoration:underline;font-size:14px;cursor:pointer;padding:10px 4px}' +
     '.fgck-ov{position:fixed;inset:0;z-index:2147483001;background:rgba(10,20,35,.55);display:flex;align-items:center;justify-content:center;padding:16px}' +
     '.fgck-mod{background:#fff;color:#1f2937;border-radius:14px;width:min(640px,100%);max-height:90vh;overflow:auto;padding:28px;box-shadow:0 20px 60px rgba(0,0,0,.3)}' +
-    '.fgck-mod h2{margin:0 0 8px;font-size:20px;font-weight:700;color:#1c3a5e}' +
+    '.fgck-mod h2{margin:0 0 8px;font-size:20px;font-weight:700;color:#243444}' +
     '.fgck-mod p{margin:0 0 16px;font-size:14.5px;line-height:1.55;color:#4b5563}' +
-    '.fgck-mod a{color:#1c3a5e}' +
+    '.fgck-mod a{color:#243444}' +
     '.fgck-cat{border:1px solid #e4e1da;border-radius:10px;padding:14px 16px;margin:0 0 10px;display:flex;gap:16px;align-items:flex-start;justify-content:space-between}' +
-    '.fgck-cat h3{margin:0 0 4px;font-size:15px;font-weight:600;color:#1c3a5e}' +
+    '.fgck-cat h3{margin:0 0 4px;font-size:15px;font-weight:600;color:#243444}' +
     '.fgck-cat p{margin:0;font-size:13.5px}' +
     '.fgck-sw{position:relative;flex:0 0 46px;height:26px;margin-top:2px}' +
     '.fgck-sw input{opacity:0;width:100%;height:100%;margin:0;position:absolute;inset:0;cursor:pointer;z-index:1}' +
     '.fgck-sw span{position:absolute;inset:0;background:#cbd2db;border-radius:26px;transition:.2s}' +
     '.fgck-sw span:before{content:"";position:absolute;width:20px;height:20px;left:3px;top:3px;background:#fff;border-radius:50%;transition:.2s}' +
-    '.fgck-sw input:checked+span{background:#e8572a}' +
+    '.fgck-sw input:checked+span{background:#8B5E3C}' +
     '.fgck-sw input:checked+span:before{transform:translateX(20px)}' +
-    '.fgck-sw input:disabled+span{background:#1c3a5e;opacity:.55}' +
+    '.fgck-sw input:disabled+span{background:#243444;opacity:.55}' +
     '.fgck-sw input:focus-visible+span{outline:3px solid #eac8ac;outline-offset:2px}' +
     '.fgck-mod .fgck-acts{margin-top:18px;justify-content:flex-end}' +
-    '.fgck-mod .fgck-sec{color:#1c3a5e;border-color:#1c3a5e}.fgck-mod .fgck-sec:hover{background:#f3f5f8}' +
-    '.fgck-flt{position:fixed;left:14px;bottom:14px;z-index:2147482000;background:#fff;color:#1c3a5e;border:1px solid #e4e1da;border-radius:20px;' +
+    '.fgck-mod .fgck-sec{color:#243444;border-color:#243444}.fgck-mod .fgck-sec:hover{background:#f3f5f8}' +
+    '.fgck-flt{position:fixed;left:14px;bottom:14px;z-index:2147482000;background:#fff;color:#243444;border:1px solid #e4e1da;border-radius:20px;' +
       'padding:6px 12px;font-size:12px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.08);font-family:system-ui,sans-serif}' +
     '.fgck-foot{display:inline-flex;gap:16px;flex-wrap:wrap;margin-top:12px;font-size:13px}' +
     '.fgck-foot a,.fgck-foot button{color:inherit;opacity:.8;background:none;border:0;padding:0;cursor:pointer;font:inherit;text-decoration:underline}' +

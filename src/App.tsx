@@ -18,7 +18,7 @@ const AreaCliente  = lazy(() => import('./pages/AreaCliente'))
 function Spinner() {
   return (
     <div className="min-h-screen flex items-center justify-center">
-      <div className="w-8 h-8 border-4 border-fg-orange border-t-transparent rounded-full animate-spin" aria-label="Carregando" />
+      <div className="w-8 h-8 border-4 border-fg-bronze border-t-transparent rounded-full animate-spin" aria-label="Carregando" />
     </div>
   )
 }

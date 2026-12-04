@@ -84,14 +84,14 @@ export const VALID_CATEGORIES = [
 
 // ── Cores dos selos de categoria ──────────────────────────────────────────────
 const CATEGORY_COLORS = {
-  'Licitação':                 { bg: 'transparent', text: '#E8572A' },
-  'Execução de Contrato':      { bg: 'transparent', text: '#E8572A' },
-  'Judicial':                  { bg: 'transparent', text: '#E8572A' },
-  'Trabalhista':               { bg: 'transparent', text: '#E8572A' },
-  'Locatício':                 { bg: 'transparent', text: '#E8572A' },
-  'Responsabilidade Civil':    { bg: 'transparent', text: '#E8572A' },
-  'Cyber':                     { bg: 'transparent', text: '#E8572A' },
-  'Para o seu negócio':        { bg: 'transparent', text: '#E8572A' },
+  'Licitação':                 { bg: 'transparent', text: '#8B5E3C' },
+  'Execução de Contrato':      { bg: 'transparent', text: '#8B5E3C' },
+  'Judicial':                  { bg: 'transparent', text: '#8B5E3C' },
+  'Trabalhista':               { bg: 'transparent', text: '#8B5E3C' },
+  'Locatício':                 { bg: 'transparent', text: '#8B5E3C' },
+  'Responsabilidade Civil':    { bg: 'transparent', text: '#8B5E3C' },
+  'Cyber':                     { bg: 'transparent', text: '#8B5E3C' },
+  'Para o seu negócio':        { bg: 'transparent', text: '#8B5E3C' },
 }
 
 // ── Conteudos ricos (ativo: false = nao renderiza) ────────────────────────────
@@ -603,7 +603,7 @@ function buildBlogListing(articles) {
   <meta property="og:image" content="https://fegsegurogarantia.com.br/og-image.jpg" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#1C3A5E" />
+  <meta name="theme-color" content="#243444" />
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
@@ -618,7 +618,7 @@ function buildBlogListing(articles) {
     @font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:600;font-display:swap;src:url('/fonts/ibm-plex-sans-latin-600-normal.woff2') format('woff2');}
     @font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:700;font-display:swap;src:url('/fonts/ibm-plex-sans-latin-700-normal.woff2') format('woff2');}
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :root { --navy:#1C3A5E; --orange:#E8572A; --bg:#FAFAF8; --text:#1F2937; --muted:#6B7280; --border:#E5E7EB; --radius:10px; --shadow:0 1px 3px rgba(0,0,0,.08),0 4px 12px rgba(0,0,0,.06); }
+    :root { --navy:#243444; --orange:#8B5E3C; --bg:#FAFAF8; --text:#1F2937; --muted:#6B7280; --border:#E5E7EB; --radius:10px; --shadow:0 1px 3px rgba(0,0,0,.08),0 4px 12px rgba(0,0,0,.06); }
     body { font-family:'IBM Plex Sans',system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
     a { text-decoration:none; color:inherit; }
     img { display:block; width:100%; height:auto; }
@@ -659,7 +659,7 @@ function buildBlogListing(articles) {
     .feat-grid { display:grid; grid-template-columns:2fr 1fr; gap:24px; }
     .feat-main a,.feat-side a { display:block; height:100%; }
     .feat-main { border:1px solid var(--border); border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow); transition:box-shadow .2s; }
-    .feat-main:hover { box-shadow:0 8px 30px rgba(28,58,94,.15); }
+    .feat-main:hover { box-shadow:0 8px 30px rgba(36,52,68,.15); }
     .feat-main:hover .feat-main-title { color:var(--orange); }
     .feat-main-img,.feat-side-img { aspect-ratio:16/9; overflow:hidden; }
     .feat-main-img img,.feat-side-img img { height:100%; object-fit:cover; transition:transform .35s; }
@@ -670,7 +670,7 @@ function buildBlogListing(articles) {
     .feat-meta { font-size:12px; color:var(--muted); }
     .feat-side-list { display:flex; flex-direction:column; gap:16px; }
     .feat-side { border:1px solid var(--border); border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow); transition:box-shadow .2s; }
-    .feat-side:hover { box-shadow:0 6px 20px rgba(28,58,94,.12); }
+    .feat-side:hover { box-shadow:0 6px 20px rgba(36,52,68,.12); }
     .feat-side:hover .feat-side-title { color:var(--orange); }
     .feat-side-body { padding:16px; }
     .feat-side-title { font-family:'Source Serif 4',Georgia,serif; font-size:16px; font-weight:700; color:var(--navy); margin:8px 0 6px; line-height:1.3; transition:color .2s; }
@@ -690,7 +690,7 @@ function buildBlogListing(articles) {
     .cat-btn:hover,.cat-btn.active { background:var(--navy); color:#fff; border-color:var(--navy); }
     .articles-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
     .card { border:1px solid var(--border); border-radius:var(--radius); overflow:hidden; background:#fff; box-shadow:var(--shadow); transition:box-shadow .2s,transform .2s; }
-    .card:hover { box-shadow:0 8px 24px rgba(28,58,94,.13); transform:translateY(-2px); }
+    .card:hover { box-shadow:0 8px 24px rgba(36,52,68,.13); transform:translateY(-2px); }
     .card:hover .card-title { color:var(--orange); }
     .card-link { display:block; height:100%; }
     .card-img-wrap { aspect-ratio:16/9; overflow:hidden; }
@@ -879,7 +879,7 @@ function buildMaterialPage(mat) {
       </svg>`
 
   const bullets = mat.bullets.map(b =>
-    `<li class="mat-bullet"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E8572A" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>${b}</li>`
+    `<li class="mat-bullet"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8B5E3C" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>${b}</li>`
   ).join('\n        ')
 
   const newsletterFooter = buildNewsletterFooter()
@@ -897,7 +897,7 @@ function buildMaterialPage(mat) {
   <meta property="og:image"       content="${BASE_URL}/logo-shield.png" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#1C3A5E" />
+  <meta name="theme-color" content="#243444" />
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
@@ -910,7 +910,7 @@ function buildMaterialPage(mat) {
     @font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:400;font-display:swap;src:url('/fonts/ibm-plex-sans-latin-400-normal.woff2') format('woff2');}
     @font-face{font-family:'IBM Plex Sans';font-style:normal;font-weight:600;font-display:swap;src:url('/fonts/ibm-plex-sans-latin-600-normal.woff2') format('woff2');}
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
-    :root{--navy:#1C3A5E;--orange:#E8572A;--bg:#FAFAF8;--text:#1F2937;--muted:#6B7280;--border:#E5E7EB;}
+    :root{--navy:#243444;--orange:#8B5E3C;--bg:#FAFAF8;--text:#1F2937;--muted:#6B7280;--border:#E5E7EB;}
     body{font-family:'IBM Plex Sans',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;}
     a{text-decoration:none;color:inherit;}
     img{display:block;width:100%;height:auto;}

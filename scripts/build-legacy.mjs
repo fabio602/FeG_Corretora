@@ -65,8 +65,8 @@ mkdirSync(join(DIST, 'assets'), { recursive: true })
 
 // ── 2. Copia bundle antigo ──────────────────────────────────────────────────
 console.log('📦 Copiando bundle legado…')
-copyFileSync(join(LEGACY, 'assets', 'index-DTjO8Qp3.js'),  join(DIST, 'assets', 'index-DTjO8Qp3.js'))
-copyFileSync(join(LEGACY, 'assets', 'index-DMMN9SK1.css'), join(DIST, 'assets', 'index-DMMN9SK1.css'))
+copyFileSync(join(LEGACY, 'assets', 'index-DYkjdz9i.js'),  join(DIST, 'assets', 'index-DYkjdz9i.js'))
+copyFileSync(join(LEGACY, 'assets', 'index-DkaNmN3S.css'), join(DIST, 'assets', 'index-DkaNmN3S.css'))
 
 // ── 3. Copia scripts de injeção ─────────────────────────────────────────────
 // Scripts de injeção JS eliminados — substituídos pelo React (scroll, reviews, ui-fixes).
@@ -108,9 +108,9 @@ const routes = JSON.parse(readFileSync(join(__dirname, 'seo-routes.json'), 'utf-
 // scroll-top.js, hero-v4.js, reviews.js e ui-fixes.js sairam daqui:
 // os arquivos nao existem no repositorio e davam 404 em toda pagina interna.
 // O bundle React ja faz o que eles faziam (ScrollToTop, carrossel de avaliacoes).
-const ASSET_BLOCK = `  <script type="module" crossorigin src="/assets/index-DTjO8Qp3.js"></script>
-  <link rel="preload" as="style" href="/assets/index-DMMN9SK1.css">
-  <link rel="stylesheet" crossorigin href="/assets/index-DMMN9SK1.css">`
+const ASSET_BLOCK = `  <script type="module" crossorigin src="/assets/index-DYkjdz9i.js"></script>
+  <link rel="preload" as="style" href="/assets/index-DkaNmN3S.css">
+  <link rel="stylesheet" crossorigin href="/assets/index-DkaNmN3S.css">`
 
 
 // ── Conteúdo das modalidades para pré-renderização (SEO) ─────────────────────
@@ -161,7 +161,7 @@ function buildPrerender(slug) {
   if (!m) return '<div id="root"></div>'
   const liItems = m.benefits.map(b => `<li style="padding:6px 0;color:#374151;font-size:15px;">✔ ${b}</li>`).join('\n        ')
   return `<div id="root"><div style="font-family:system-ui,sans-serif;max-width:960px;margin:0 auto;padding:48px 24px;">
-  <h1 style="font-size:clamp(26px,3vw,40px);font-weight:800;color:#1C3A5E;line-height:1.2;margin:0 0 16px;">${m.heading} <span style="color:#E8572A;">${m.headingHighlight}</span></h1>
+  <h1 style="font-size:clamp(26px,3vw,40px);font-weight:800;color:#243444;line-height:1.2;margin:0 0 16px;">${m.heading} <span style="color:#8B5E3C;">${m.headingHighlight}</span></h1>
   <p style="font-size:16px;color:#4B5563;line-height:1.65;max-width:600px;margin:0 0 24px;">${m.fullDesc}</p>
   <ul style="margin:0;padding:0;list-style:none;">
         ${liItems}
@@ -184,7 +184,7 @@ function buildRouteHtml({ title, description, canonical, og_title, og_descriptio
   <meta property="og:image" content="${og_image}" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#1C3A5E" />
+  <meta name="theme-color" content="#243444" />
 
   <!-- Preconnect -->
   <link rel="preconnect" href="https://images.unsplash.com" />
@@ -520,7 +520,7 @@ function injectFAQPrerender() {
     html = html.replace('</head>', tag + '\n</head>')
   }
   if (!html.includes('<h1')) {
-    const pre = `<div style="font-family:system-ui,sans-serif;padding:4rem 1.5rem 2rem;max-width:900px;margin:0 auto;"><h1 style="font-size:clamp(24px,3vw,38px);font-weight:800;color:#1C3A5E;line-height:1.2;margin:0 0 12px;">Perguntas Frequentes sobre Seguro Garantia</h1><p style="font-size:16px;color:#4B5563;line-height:1.65;">Tire suas dúvidas sobre prazos, custos, documentos e como funciona o Seguro Garantia.</p></div>`
+    const pre = `<div style="font-family:system-ui,sans-serif;padding:4rem 1.5rem 2rem;max-width:900px;margin:0 auto;"><h1 style="font-size:clamp(24px,3vw,38px);font-weight:800;color:#243444;line-height:1.2;margin:0 0 12px;">Perguntas Frequentes sobre Seguro Garantia</h1><p style="font-size:16px;color:#4B5563;line-height:1.65;">Tire suas dúvidas sobre prazos, custos, documentos e como funciona o Seguro Garantia.</p></div>`
     html = html.replace('<div id="root"></div>', `<div id="root">${pre}</div>`)
   }
   writeFileSync(p, html)
@@ -536,10 +536,10 @@ function injectHomeH1() {
   if (html.includes('<h1')) { console.log('✅ Home H1 já presente'); return }
   const pre = [
     '<div style="font-family:system-ui,sans-serif;padding:4rem 1.5rem 1rem;max-width:900px;margin:0 auto;">',
-    '<h1 style="font-size:clamp(26px,3vw,42px);font-weight:800;color:#1C3A5E;line-height:1.2;margin:0 0 10px;">',
+    '<h1 style="font-size:clamp(26px,3vw,42px);font-weight:800;color:#243444;line-height:1.2;margin:0 0 10px;">',
     'Seguro Garantia para Licitações e Contratos com Órgãos Públicos',
     '</h1>',
-    '<p style="font-size:18px;color:#E8572A;font-style:italic;margin:0;">',
+    '<p style="font-size:18px;color:#8B5E3C;font-style:italic;margin:0;">',
     'para quem não pode perder prazo nem travar caixa',
     '</p>',
     '</div>',
