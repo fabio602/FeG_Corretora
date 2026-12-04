@@ -20,7 +20,7 @@ const PORTAS = [
   {
     rotulo: 'Sou parceiro',
     titulo: 'Portal do Parceiro',
-    texto: 'Para consultores de licitação, imobiliárias e empresas parceiras da F&G.',
+    texto: 'Para empresas parceiras da F&G.',
     itens: ['Envie demandas e acompanhe cotações', 'Aprove minutas e baixe apólices', 'Consulte comissões e repasses'],
     botao: 'Acessar o Portal do Parceiro',
     href: PORTAL_PARCEIRO,
