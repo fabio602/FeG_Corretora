@@ -1,10 +1,12 @@
 import HeroCena from '../components/HeroCena'
+import Passos from '../components/Passos'
+import Atmosfera from '../components/Atmosfera'
 import IndiceModalidades from '../components/IndiceModalidades'
 import Cta, { CtaBotao, CtaMiolo } from '../components/Cta'
 import { useState, useEffect, useCallback, useRef } from 'react'
 import { Helmet } from 'react-helmet-async'
 import { MODALIDADES, PARTNERS, WA_URL, FORM_EMAIL } from '../data/content'
-import { IconDoc, IconCompare, IconClockCheck, IconClock, IconNetwork, IconGlobe, IconCheck } from '../components/icons/SiteIcons'
+import { IconClock, IconNetwork, IconGlobe, IconCheck } from '../components/icons/SiteIcons'
 import { CountUp } from '../components/Motion'
 
 const STATS = [
@@ -326,41 +328,20 @@ export default function Home() {
       {/* MODALIDADES: índice em linhas com painel (ver IndiceModalidades.tsx) */}
       <IndiceModalidades mods={MODALIDADES} detalhes={DETALHES} waUrl={WA_URL} />
 
-      {/* COMO FUNCIONA */}
-      <section id="como-funciona" className="py-20 bg-fg-bg">
-        <div className="container reveal">
-          <div className="text-center mb-12">
-            <span className="text-xs font-semibold text-fg-bronze uppercase tracking-widest">Processo</span>
-            <h2 className="text-3xl font-extrabold text-fg-navy mt-2">Como funciona</h2>
-            <p className="text-gray-500 mt-2 text-sm">Da solicitação à apólice em mãos, tudo digital</p>
-          </div>
-          <div className="grid md:grid-cols-3 gap-8">
-            {[
-              { Icon: IconDoc,        n: '1', title: 'Analisamos a exigência', desc: 'Identificamos o tipo de Seguro Garantia necessário, o valor e o prazo da apólice conforme a lei.' },
-              { Icon: IconCompare,    n: '2', title: 'Cotamos com 25+ seguradoras', desc: 'Buscamos a melhor taxa entre nossas seguradoras parceiras para o seu perfil e contrato.' },
-              { Icon: IconClockCheck, n: '3', title: 'Apólice em até 2 horas', desc: 'Emissão expressa para você não perder prazo, contada do recebimento dos documentos e sujeita à análise e aceitação da seguradora. Enviamos por e-mail e WhatsApp.' },
-            ].map(s => (
-              <div key={s.n} className="bg-white rounded-2xl p-8 text-center border border-gray-100">
-                <div className="flex justify-center mb-3"><s.Icon className="w-8 h-8 text-fg-navy" /></div>
-                <div className="w-8 h-8 rounded-full bg-fg-bronze text-white font-extrabold text-sm flex items-center justify-center mx-auto mb-4">{s.n}</div>
-                <h3 className="font-bold text-fg-navy mb-2">{s.title}</h3>
-                <p className="text-sm text-gray-600 leading-relaxed">{s.desc}</p>
-              </div>
-            ))}
-          </div>
-          <div className="text-center mt-10">
-            <Cta href={WA_URL} target="_blank" rel="noopener noreferrer">Solicitar análise gratuita</Cta>
-          </div>
-        </div>
-      </section>
+      {/* COMO FUNCIONA: passos que acendem na rolagem (ver Passos.tsx) */}
+      <Passos waUrl={WA_URL} passos={[
+        { n: '1', title: 'Analisamos a exigência', desc: 'Identificamos o tipo de Seguro Garantia necessário, o valor e o prazo da apólice conforme a lei.' },
+        { n: '2', title: 'Cotamos com 25+ seguradoras', desc: 'Buscamos a melhor taxa entre nossas seguradoras parceiras para o seu perfil e contrato.' },
+        { n: '3', title: 'Apólice em até 2 horas', desc: 'Emissão expressa para você não perder prazo, contada do recebimento dos documentos e sujeita à análise e aceitação da seguradora. Enviamos por e-mail e WhatsApp.' },
+      ]} />
 
       {/* FAIXA FOTOGRÁFICA */}
-      <section className="relative overflow-hidden bg-fg-navy">
-        <img src="/faixa-obra.webp" width="1800" height="692" loading="lazy" alt=""
-          className="absolute inset-0 w-full h-full object-cover" />
+      <section className="fg-faixa relative overflow-hidden bg-fg-navy">
+        <img src="/faixa-obra.webp" width="1800" height="692" loading="lazy" alt="" className="fg-faixa-foto" />
+        <Atmosfera />
         <div className="relative container">
           <div className="max-w-2xl reveal py-20 md:py-28">
-            <h2 className="text-3xl md:text-4xl font-extrabold text-white leading-tight mb-4">
+            <h2 className="text-white mb-4">
               A garantia que o edital exige, sem tirar dinheiro do seu caixa.
             </h2>
             <p className="text-blue-100 leading-relaxed prose-limit">

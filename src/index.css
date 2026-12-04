@@ -188,7 +188,6 @@ h1, h2, h3, h4 {
 .fg-cena-foto{position:absolute;left:-5%;top:-5%;width:110%;height:110%;max-width:none;object-fit:cover;z-index:-3;pointer-events:none;filter:saturate(.75) brightness(.82);animation:fg-cena-kb 36s ease-in-out infinite alternate;transition:translate .6s ease-out}
 @keyframes fg-cena-kb{from{transform:scale(1)}to{transform:scale(1.12) translate(-2%,-1.5%)}}
 .fg-cena::before{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;background:linear-gradient(rgba(22,32,46,.9),rgba(36,52,68,.62) 45%,rgba(122,82,70,.44) 78%,rgba(226,168,108,.4))}
-.fg-cena-ar{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
 .fg-cena::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(16,24,35,.66),rgba(16,24,35,0) 68%)}
 .fg-cena>.container{width:100%}
 .fg-cena-selo{display:inline-flex;align-items:center;gap:.5rem;margin-bottom:1.5rem;font-size:.6875rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#EAC8AC}
@@ -279,3 +278,35 @@ h1, h2, h3, h4 {
 }
 @keyframes fg-idx-in{from{opacity:0;transform:scale(1.08)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.fg-idx-linha,.fg-idx-seta{transition:none}.fg-idx-foto{animation:none}}
+
+/* ── Camada de ar em canvas (Atmosfera.tsx e Passos.tsx) ──────────────── */
+.fg-ar{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+
+/* ── "Como funciona" (Passos.tsx) ─────────────────────────────────────── */
+.fg-passos-sec{position:relative;isolation:isolate;overflow:hidden;padding:5.5rem 0;background:var(--fg-navy);color:#fff}
+.fg-passos-cab{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1rem 3rem;margin-bottom:2.75rem}
+.fg-passos-sobre{font-size:.75rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#EAC8AC}
+.fg-passos-cab h2{margin-top:.5rem;font-weight:400;font-size:clamp(2rem,4vw,3.5rem);line-height:1.04;letter-spacing:-.02em;color:#fff}
+.fg-passos-cab p{font-size:.9375rem;color:rgba(255,255,255,.75)}
+.fg-passos-linha{position:relative;height:1px;margin-bottom:2.25rem;background:rgba(255,255,255,.2)}
+.fg-passos-linha i{position:absolute;inset:-1px 0;background:#EAC8AC;transform-origin:0 50%;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.fg-passos{display:grid;gap:2.5rem;margin:0;padding:0;list-style:none}
+.fg-passos li{display:flex;flex-direction:column;gap:.75rem;transition:opacity .5s ease}
+.fg-passos.is-js li{opacity:.3}
+.fg-passos.is-js li.is-on{opacity:1}
+.fg-passos-n{display:inline-block;align-self:flex-start;font-family:'Source Serif 4',Georgia,serif;font-size:clamp(3.5rem,7vw,6.5rem);line-height:.85;color:#EAC8AC;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.fg-passos h3{font-weight:400;font-size:clamp(1.5rem,2.3vw,2rem);line-height:1.15;color:#fff}
+.fg-passos li p{max-width:40ch;font-size:.9375rem;line-height:1.65;color:rgba(255,255,255,.78)}
+@media (min-width:768px){
+  .fg-passos{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.5rem,4vw,4rem)}
+  .fg-passos.is-js:hover li{opacity:.3}
+  .fg-passos.is-js:hover li:hover{opacity:1}
+  .fg-passos li:hover .fg-passos-n{transform:translateY(-8px) scale(1.08)}
+}
+@media (prefers-reduced-motion:reduce){.fg-passos li,.fg-passos-n,.fg-passos-linha i{transition:none}}
+
+/* ── Faixa fotográfica com movimento ──────────────────────────────────── */
+.fg-faixa{isolation:isolate}
+.fg-faixa-foto{position:absolute;left:-4%;top:-4%;width:108%;height:108%;max-width:none;object-fit:cover;z-index:-2;animation:fg-cena-kb 40s ease-in-out infinite alternate}
+.fg-faixa h2{font-weight:400;font-size:clamp(2rem,4.2vw,3.5rem);line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+@media (prefers-reduced-motion:reduce){.fg-faixa-foto{animation:none}}
