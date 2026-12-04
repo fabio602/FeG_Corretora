@@ -310,3 +310,7 @@ h1, h2, h3, h4 {
 .fg-faixa-foto{position:absolute;left:-4%;top:-4%;width:108%;height:108%;max-width:none;object-fit:cover;z-index:-2;animation:fg-cena-kb 40s ease-in-out infinite alternate}
 .fg-faixa h2{font-weight:400;font-size:clamp(2rem,4.2vw,3.5rem);line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
 @media (prefers-reduced-motion:reduce){.fg-faixa-foto{animation:none}}
+
+/* ── Títulos finos (padrão do site) ───────────────────────────────────── */
+.fg-h1{font-weight:400;font-size:clamp(2.25rem,4.4vw,3.75rem);line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+.fg-h2{font-weight:400;font-size:clamp(1.75rem,3vw,2.5rem);line-height:1.1;letter-spacing:-.015em;text-wrap:balance}

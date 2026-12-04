@@ -20,7 +20,7 @@ export default function Modalidade() {
 
   if (!mod) return (
     <div className="pt-32 pb-20 text-center">
-      <h1 className="text-2xl font-bold text-fg-navy">Página não encontrada</h1>
+      <h1 className="fg-h1 text-fg-navy">Página não encontrada</h1>
       <Link to="/" className="text-fg-bronze mt-4 inline-block">← Voltar para home</Link>
     </div>
   )
@@ -43,7 +43,7 @@ export default function Modalidade() {
             <Link to="/">Home</Link> › <Link to="/#modalidades">Modalidades</Link> › <span>{mod.title}</span>
           </nav>
           <span className="inline-block bg-fg-bronze/10 text-fg-bronze text-xs font-semibold px-3 py-1 rounded-full mb-4">{mod.badge}</span>
-          <h1 className="text-3xl md:text-4xl font-extrabold text-fg-navy leading-tight mb-4">
+          <h1 className="fg-h1 text-fg-navy mb-4">
             {mod.heading} <span className="text-fg-bronze">{mod.headingHighlight}</span>
           </h1>
           <p className={`text-base text-gray-600 leading-relaxed mb-8 ${'pontos' in mod ? 'max-w-[72ch]' : ''}`}>{mod.fullDesc}</p>
@@ -60,7 +60,7 @@ export default function Modalidade() {
       {'pontos' in mod && mod.pontos && (
         <section className="py-16 bg-white border-b border-gray-100">
           <div className="container max-w-3xl">
-            <h2 className="text-2xl font-bold text-fg-navy mb-8">{mod.pontosTitulo}</h2>
+            <h2 className="fg-h2 text-fg-navy mb-8">{mod.pontosTitulo}</h2>
             <div className={`grid sm:grid-cols-2 gap-4 ${mod.pontos.length === 4 ? 'lg:grid-cols-4' : 'lg:grid-cols-3'}`}>
               {mod.pontos.map((p, i) => (
                 <div key={p.titulo} className="reveal" style={{ transitionDelay: `${i * 80}ms` }}>
@@ -81,7 +81,7 @@ export default function Modalidade() {
       {/* BENEFÍCIOS */}
       <section className="py-16 bg-white">
         <div className="container max-w-3xl">
-          <h2 className="text-2xl font-bold text-fg-navy mb-8">Por que escolher o Seguro Garantia?</h2>
+          <h2 className="fg-h2 text-fg-navy mb-8">Por que escolher o Seguro Garantia?</h2>
           <div className="grid sm:grid-cols-2 gap-4">
             {mod.benefits.map(b => (
               <div key={b} className="reveal fg-beneficio flex items-start gap-3 bg-fg-bg rounded-xl p-4">
@@ -96,7 +96,7 @@ export default function Modalidade() {
       {/* COMO FUNCIONA */}
       <section className="py-16 bg-fg-bg">
         <div className="container max-w-3xl">
-          <h2 className="text-2xl font-bold text-fg-navy mb-8">Como funciona</h2>
+          <h2 className="fg-h2 text-fg-navy mb-8">Como funciona</h2>
           <div className="grid sm:grid-cols-3 gap-6">
             {mod.steps.map((s, i) => (
               <div key={i} className="reveal" style={{ transitionDelay: `${i * 100}ms` }}>
@@ -114,7 +114,7 @@ export default function Modalidade() {
       {/* FAQ */}
       <section className="py-16 bg-white">
         <div className="container max-w-3xl">
-          <h2 className="text-2xl font-bold text-fg-navy mb-8">Perguntas frequentes</h2>
+          <h2 className="fg-h2 text-fg-navy mb-8">Perguntas frequentes</h2>
           <div className="space-y-3">
             {FAQ.slice(0, 5).map((item, i) => (
               <div key={i} className="border border-gray-200 rounded-xl overflow-hidden">
@@ -139,7 +139,7 @@ export default function Modalidade() {
       {/* CTA */}
       <section className="py-16 bg-fg-navy text-white text-center">
         <div className="container max-w-xl">
-          <h2 className="text-2xl font-bold mb-3">Pronto para emitir sua apólice?</h2>
+          <h2 className="fg-h2 mb-3">Pronto para emitir sua apólice?</h2>
           <p className="text-blue-200 mb-6 text-sm">Análise gratuita. Resposta em minutos pelo WhatsApp.</p>
           <Cta href={WA_URL} target="_blank" rel="noopener noreferrer" variante="claro">Falar pelo WhatsApp</Cta>
         </div>

@@ -37,7 +37,7 @@ export default function AreaCliente() {
       </Helmet>
       <section className="pt-32 pb-20 bg-fg-bg min-h-screen">
         <div className="container">
-          <h1 className="text-4xl font-extrabold text-fg-navy mb-2">Em qual portal você quer entrar?</h1>
+          <h1 className="fg-h1 text-fg-navy mb-2">Em qual portal você quer entrar?</h1>
           <p className="text-gray-600 mb-10 max-w-2xl">Escolha o seu acesso. Cada portal mostra só o que é seu.</p>
 
           <div className="grid gap-5 lg:grid-cols-3">

@@ -386,7 +386,7 @@ export default function Home() {
             </div>
             <div className="reveal md:col-start-2">
               <span className="text-xs font-semibold text-fg-bronze uppercase tracking-widest">Quem vai te atender</span>
-              <h2 className="text-3xl font-extrabold text-fg-navy mt-2 mb-5">Fábio Lima</h2>
+              <h2 className="fg-h2 text-fg-navy mt-2 mb-5">Fábio Lima</h2>
               <p className="text-gray-600 leading-relaxed mb-4 prose-limit">
                 Administrador de formação e corretor dedicado exclusivamente a Seguro Garantia. Acompanho pessoalmente cada apólice, da leitura do edital até a entrega ao órgão, atendendo construtoras, fornecedores e prestadores de serviço em todo o Brasil.
               </p>
@@ -428,7 +428,7 @@ export default function Home() {
             <img src="/fabio-avatar.webp" alt="Fábio Lima" width="72" height="72" loading="lazy"
               className="rounded-full object-cover mx-auto mb-4 shadow-md" style={{width:'72px',height:'72px'}} />
             <span className="text-xs font-semibold text-fg-bronze uppercase tracking-widest">Fale conosco</span>
-            <h2 className="text-3xl font-extrabold text-fg-navy mt-2">Solicitar análise gratuita</h2>
+            <h2 className="fg-h2 text-fg-navy mt-2">Solicitar análise gratuita</h2>
             <p className="text-gray-500 mt-2 text-sm">Quem responde é o Fábio, em até 2 horas pelo WhatsApp ou e-mail.</p>
           </div>
           <div className="bg-white rounded-2xl shadow-sm p-8">
