@@ -4,7 +4,9 @@ import LogoHorizontal from './icons/LogoHorizontal'
 import { Link, useNavigate, useLocation } from 'react-router-dom'
 import { WA_URL, MODALIDADES } from '../data/content'
 
-// Porta de entrada dos portais (cliente e parceiro). O link do HUB da equipe fica dentro da pagina.
+// HUB da equipe (Portal do Corretor) e porta de entrada dos portais de cliente e parceiro.
+// Os dois botoes ficam lado a lado no menu (decisao do Fabio em 03/12/2026).
+const PORTAL_URL = 'https://hub.fegsegurogarantia.com/'
 const AREA_CLIENTE = '/area-do-cliente'
 
 // Source of truth: primeiras 4 modalidades (licitante, execução, judicial, locatícia)
@@ -141,6 +143,12 @@ export default function Navbar() {
 
           {/* Desktop CTAs */}
           <div className="hidden lg:flex items-center gap-2 shrink-0">
+            {/* So a partir de 1280px: entre 1024 e 1279 nao cabem os tres botoes sem apertar o menu.
+                Nessa faixa o HUB continua no fim da pagina Area do cliente. */}
+            <a href={PORTAL_URL} target="_blank" rel="noopener noreferrer"
+              className="hidden xl:inline-flex text-sm font-medium text-gray-600 hover:text-fg-navy border border-gray-200 px-3 py-1.5 rounded-lg transition-colors whitespace-nowrap">
+              Portal do Corretor
+            </a>
             <a href={routePath(AREA_CLIENTE)} onClick={e => handleAnchor(e, AREA_CLIENTE)}
               className="text-sm font-medium text-gray-600 hover:text-fg-navy border border-gray-200 px-3 py-1.5 rounded-lg transition-colors whitespace-nowrap">
               Área do cliente
@@ -268,6 +276,13 @@ export default function Navbar() {
 
           <a href={routePath(AREA_CLIENTE)} onClick={e => handleAnchor(e, AREA_CLIENTE)} className={drawerLink}>
             Área do cliente
+          </a>
+
+          <a href={PORTAL_URL} target="_blank" rel="noopener noreferrer"
+            onClick={() => setOpen(false)}
+            className="flex items-center min-h-[48px] py-1 text-[15px] font-medium
+                       text-white/50 hover:text-white/80 active:opacity-70 transition-colors">
+            Portal do Corretor ↗
           </a>
         </nav>
 
