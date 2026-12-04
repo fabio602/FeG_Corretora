@@ -754,7 +754,7 @@ function buildBlogListing(articles) {
       <div class="blog-header-author"><img src="${carimba('/fabio-autor.webp')}" alt="" width="44" height="44"/><span><strong>Fábio Lima</strong>Fundador da F&amp;G Seguro Garantia</span></div>
     </div>
     <figure class="blog-header-photo">
-      <img src="${carimba('/blog/fabio-blog-hero.webp')}" alt="Fábio Lima, fundador da F&amp;G Seguro Garantia" width="800" height="991" fetchpriority="high"/>
+      <img src="${carimba('/blog/fabio-blog-hero.webp')}" alt="Fábio Lima, fundador da F&amp;G Seguro Garantia" width="880" height="1090" fetchpriority="high"/>
       <figcaption><strong>Fábio Lima</strong>Fundador da F&amp;G Seguro Garantia</figcaption>
     </figure>
   </div>
