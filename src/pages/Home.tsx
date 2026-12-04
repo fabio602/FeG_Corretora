@@ -1,11 +1,10 @@
 import HeroCena from '../components/HeroCena'
+import IndiceModalidades from '../components/IndiceModalidades'
 import Cta, { CtaBotao, CtaMiolo } from '../components/Cta'
-import { useState, useEffect, useCallback, useRef, Fragment } from 'react'
-import { Link } from 'react-router-dom'
+import { useState, useEffect, useCallback, useRef } from 'react'
 import { Helmet } from 'react-helmet-async'
 import { MODALIDADES, PARTNERS, WA_URL, FORM_EMAIL } from '../data/content'
-import { routePath } from '../data/routes'
-import { ModalityIcon, IconDoc, IconCompare, IconClockCheck, IconClock, IconNetwork, IconGlobe, IconCheck } from '../components/icons/SiteIcons'
+import { IconDoc, IconCompare, IconClockCheck, IconClock, IconNetwork, IconGlobe, IconCheck } from '../components/icons/SiteIcons'
 import { CountUp } from '../components/Motion'
 
 const STATS = [
@@ -88,18 +87,6 @@ const DETALHES: Record<string, { quando: string; quanto: string; vigencia: strin
     quanto: 'Definido por quem exige, no edital ou no contrato. Em leilões recentes foi 1% para a garantia de proposta e 5% para o fiel cumprimento, e em outros, valor fixo por lote.',
     vigencia: 'A da obrigação garantida. No fiel cumprimento de leilão costuma ir até 120 dias depois do início previsto da operação comercial.',
   },
-}
-
-/** Quantas colunas a grade de modalidades tem no momento. */
-function useColunas() {
-  const [cols, setCols] = useState(3)
-  useEffect(() => {
-    const calc = () => setCols(window.innerWidth >= 1024 ? 3 : window.innerWidth >= 768 ? 2 : 1)
-    calc()
-    window.addEventListener('resize', calc)
-    return () => window.removeEventListener('resize', calc)
-  }, [])
-  return cols
 }
 
 function ContactForm() {
@@ -274,14 +261,6 @@ function ReviewCarousel() {
 }
 
 export default function Home() {
-  const [modalidadeAberta, setModalidadeAberta] = useState<string | null>(null)
-  const colunas = useColunas()
-  const idxAberta = modalidadeAberta ? MODALIDADES.findIndex(m => m.slug === modalidadeAberta) : -1
-  const fimDaLinha = idxAberta >= 0
-    ? Math.min(Math.floor(idxAberta / colunas) * colunas + colunas - 1, MODALIDADES.length - 1)
-    : -1
-  const aberta = idxAberta >= 0 ? MODALIDADES[idxAberta] : null
-  const det = modalidadeAberta ? DETALHES[modalidadeAberta] : null
 
   return (
     <>
@@ -344,71 +323,8 @@ export default function Home() {
         </div>
       </div>
 
-      {/* MODALIDADES */}
-      <section id="modalidades" className="py-20 bg-white">
-        <div className="container reveal">
-          <div className="text-center mb-4">
-            <span className="text-xs font-semibold text-fg-bronze uppercase tracking-widest">O que fazemos</span>
-            <h2 className="text-3xl font-extrabold text-fg-navy mt-2">Modalidades de Seguro Garantia</h2>
-          </div>
-          <p className="text-center text-sm text-gray-500 max-w-2xl mx-auto mb-10">
-            Seja um edital, um contrato privado ou um processo, existe uma modalidade que resolve a exigência sem
-            tirar dinheiro do seu caixa. Descobrir qual é a certa para o seu caso é a minha parte.
-          </p>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {MODALIDADES.map((m, i) => {
-              const aberto = modalidadeAberta === m.slug
-              return (
-                <Fragment key={m.slug}>
-                  <button type="button" className="fg-card-mod"
-                    aria-expanded={aberto} aria-controls={aberto ? `detalhe-${fimDaLinha}` : undefined}
-                    onClick={() => setModalidadeAberta(aberto ? null : m.slug)}>
-                    <span className="fg-card-topo" aria-hidden="true" />
-                    <span className="fg-card-ico"><ModalityIcon slug={m.slug} className="w-6 h-6" /></span>
-                    <span className="fg-card-eyebrow">{m.badge}</span>
-                    <h3 className="fg-card-titulo">{m.title}</h3>
-                    <p className="fg-card-desc">{m.desc}</p>
-                    <span className="fg-card-acao">
-                      {aberto ? 'Fechar' : 'Ver detalhes'}
-                      <svg className="fg-seta" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
-                    </span>
-                  </button>
-
-                  {idxAberta >= 0 && i === fimDaLinha && aberta && det && (
-                    <div id={`detalhe-${idxAberta}`} className="fg-detalhe md:col-span-2 lg:col-span-3">
-                      <h4 className="text-lg font-bold text-fg-navy mb-5">{aberta.title}</h4>
-                      <div className="grid md:grid-cols-3 gap-6">
-                        <div>
-                          <p className="text-[11px] font-semibold text-fg-bronze uppercase tracking-widest mb-1.5">Quando é exigido</p>
-                          <p className="text-sm text-gray-700 leading-relaxed">{det.quando}</p>
-                        </div>
-                        <div>
-                          <p className="text-[11px] font-semibold text-fg-bronze uppercase tracking-widest mb-1.5">Quanto costuma ser</p>
-                          <p className="text-sm text-gray-700 leading-relaxed">{det.quanto}</p>
-                        </div>
-                        <div>
-                          <p className="text-[11px] font-semibold text-fg-bronze uppercase tracking-widest mb-1.5">Qual a vigência</p>
-                          <p className="text-sm text-gray-700 leading-relaxed">{det.vigencia}</p>
-                        </div>
-                      </div>
-                      <div className="flex flex-wrap gap-4 items-center mt-6 pt-5 border-t border-gray-200">
-                        <Link to={routePath(aberta.slug)} className="text-sm font-semibold text-fg-bronze hover:underline">
-                          Ver a página completa →
-                        </Link>
-                        <a href={WA_URL} target="_blank" rel="noopener noreferrer"
-                          className="text-sm font-semibold text-fg-navy hover:underline">
-                          Falar comigo sobre essa modalidade
-                        </a>
-                      </div>
-                    </div>
-                  )}
-                </Fragment>
-              )
-            })}
-          </div>
-        </div>
-      </section>
+      {/* MODALIDADES: índice em linhas com painel (ver IndiceModalidades.tsx) */}
+      <IndiceModalidades mods={MODALIDADES} detalhes={DETALHES} waUrl={WA_URL} />
 
       {/* COMO FUNCIONA */}
       <section id="como-funciona" className="py-20 bg-fg-bg">
