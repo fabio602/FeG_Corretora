@@ -631,13 +631,25 @@ function buildBlogListing(articles) {
     .nav-brand-sub { font-size:10px; color:var(--muted); font-weight:500; }
     .nav-cta { background:var(--orange); color:#fff; font-weight:600; font-size:13px; padding:9px 18px; border-radius:7px; }
     .nav-cta:hover { opacity:.88; }
-    .blog-header { background:var(--navy); padding:64px 24px 56px; text-align:center; }
-    .blog-header-title { font-family:'Source Serif 4',Georgia,serif; font-size:clamp(36px,5vw,58px); font-weight:700; color:#fff; margin-bottom:14px; }
-    .blog-header-sub { color:rgba(255,255,255,.75); font-size:17px; max-width:540px; margin:0 auto 32px; }
+    .blog-header { background:radial-gradient(circle at 80% 62%, rgba(255,255,255,.08), transparent 52%), var(--navy); padding:0 24px; overflow:hidden; }
+    .blog-header-inner { max-width:1152px; margin:0 auto; display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr); align-items:end; gap:48px; }
+    .blog-header-text { padding:76px 0 72px; text-align:left; }
+    .blog-header-eyebrow { display:inline-flex; align-items:center; gap:10px; font-size:12px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:#F4A58A; margin-bottom:16px; }
+    .blog-header-eyebrow::before { content:''; width:28px; height:2px; background:var(--orange); }
+    .blog-header-title { font-family:'Source Serif 4',Georgia,serif; font-size:clamp(38px,5vw,62px); font-weight:700; color:#fff; line-height:1.08; margin-bottom:16px; }
+    .blog-header-sub { color:rgba(255,255,255,.78); font-size:18px; max-width:520px; margin:0 0 30px; }
+    .blog-header-author { display:none; align-items:center; gap:12px; margin-top:24px; color:rgba(255,255,255,.8); font-size:13px; line-height:1.4; text-align:left; }
+    .blog-header-author img { width:44px; height:44px; border-radius:50%; object-fit:cover; border:2px solid rgba(255,255,255,.35); flex:none; }
+    .blog-header-author strong { color:#fff; display:block; font-size:14px; }
+    .blog-header-photo { position:relative; max-width:410px; width:100%; margin-left:auto; align-self:end; }
+    .blog-header-photo figcaption { position:absolute; right:-6px; bottom:26px; background:rgba(255,255,255,.96); border-radius:10px; padding:12px 16px 12px 14px; box-shadow:0 10px 30px rgba(0,0,0,.28); border-left:3px solid var(--orange); font-size:12px; color:var(--muted); line-height:1.35; }
+    .blog-header-photo figcaption strong { display:block; font-size:15px; color:var(--navy); }
+    @media(max-width:860px){ .blog-header-inner{grid-template-columns:1fr;} .blog-header-text{padding:52px 0 48px;text-align:center;} .blog-header-eyebrow::before{display:none;} .blog-header-sub{margin:0 auto 28px;} .blog-header-photo{display:none;} .blog-header-author{display:inline-flex;} }
     .search-empty { text-align:center; padding:32px 16px; color:var(--text); }
     .search-empty a { color:#D9623B; font-weight:600; }
     .is-searching .featured-section, .is-searching .rich-section { display:none; }
-    .blog-search { max-width:520px; margin:0 auto; position:relative; }
+    .blog-search { max-width:520px; margin:0; position:relative; }
+    @media(max-width:860px){ .blog-search{margin:0 auto;} }
     .blog-search input { width:100%; padding:14px 20px 14px 48px; border-radius:10px; border:none; font-size:15px; color:var(--text); outline:none; }
     .blog-search::before { content:''; position:absolute; left:16px; top:50%; transform:translateY(-50%); width:18px; height:18px; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236B7280' stroke-width='2'%3E%3Ccircle cx='11' cy='11' r='8'/%3E%3Cline x1='21' y1='21' x2='16.65' y2='16.65'/%3E%3C/svg%3E") center/contain no-repeat; }
     .container { max-width:1200px; margin:0 auto; padding:0 24px; }
@@ -733,9 +745,19 @@ function buildBlogListing(articles) {
   </div>
 </nav>
 <header class="blog-header">
-  <h1 class="blog-header-title">Blog F&amp;G</h1>
-  <p class="blog-header-sub">Tudo sobre Seguro Garantia para empresas usarem seu capital de forma inteligente</p>
-  <div class="blog-search"><input type="text" id="blog-search-input" placeholder="Buscar artigos..." aria-label="Buscar artigos" autocomplete="off"/></div>
+  <div class="blog-header-inner">
+    <div class="blog-header-text">
+      <p class="blog-header-eyebrow">Guias e artigos</p>
+      <h1 class="blog-header-title">Blog F&amp;G</h1>
+      <p class="blog-header-sub">Tudo sobre Seguro Garantia para empresas usarem seu capital de forma inteligente</p>
+      <div class="blog-search"><input type="text" id="blog-search-input" placeholder="Buscar artigos..." aria-label="Buscar artigos" autocomplete="off"/></div>
+      <div class="blog-header-author"><img src="${carimba('/fabio-autor.webp')}" alt="" width="44" height="44"/><span><strong>Fábio Lima</strong>Fundador da F&amp;G Seguro Garantia</span></div>
+    </div>
+    <figure class="blog-header-photo">
+      <img src="${carimba('/blog/fabio-blog-hero.webp')}" alt="Fábio Lima, fundador da F&amp;G Seguro Garantia" width="800" height="991" fetchpriority="high"/>
+      <figcaption><strong>Fábio Lima</strong>Fundador da F&amp;G Seguro Garantia</figcaption>
+    </figure>
+  </div>
 </header>
 <section class="featured-section">
   <div class="container">
