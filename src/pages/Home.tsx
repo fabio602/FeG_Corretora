@@ -26,6 +26,11 @@ const MAPS_URL = 'https://share.google/AtTRA9nk7u7cOrOaa'
 // Conteúdo que abre dentro de cada card. Os percentuais vêm da lei do objeto
 // principal (14.133, CPC, CLT, Lei 8.245), não da regra do seguro.
 const DETALHES: Record<string, { quando: string; quanto: string; vigencia: string }> = {
+  '/seguro-garantia-cartorios/': {
+    quando: 'Quando a declaração anual mostra que os bens livres do titular não cobrem o passivo trabalhista. Notificado do déficit, ele tem 60 dias para regularizar a solvência ou apresentar garantia (Provimento CNJ 227/2026, art. 13).',
+    quanto: 'A garantia cobre 100% do déficit apurado e é atualizada todo ano (art. 13, § 2º). O prêmio depende da análise de risco e de crédito de cada seguradora.',
+    vigencia: 'Mínimo de um ano, com renovação 30 dias antes do vencimento (art. 13, § 2º). É liberada quando uma nova declaração mostra que os bens voltaram a cobrir o passivo (art. 13, § 3º).',
+  },
   '/seguro-garantia-judicial-trabalhista/': {
     quando: 'Para recorrer sem depositar o valor em dinheiro (CLT, art. 899, § 11) e para garantir a execução trabalhista. O Ato Conjunto TST.CSJT.CGJT 1/2019 equipara a apólice a dinheiro quando ela cumpre os requisitos do art. 3º.',
     quanto: 'O valor da condenação acrescido de, no mínimo, 30% (Ato Conjunto 1/2019, art. 3º, II). Na substituição do depósito recursal valem também os tetos que o TST reajusta todo ano.',
