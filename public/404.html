@@ -15,7 +15,13 @@
     p{color:#6B7280;font-size:15px;line-height:1.6;margin-bottom:32px}
     .btn{display:inline-block;padding:13px 28px;background:#8B5E3C;color:#fff;border-radius:8px;text-decoration:none;font-weight:700;font-size:15px}
     .btn:hover{opacity:.88}
-  </style>
+  
+/* Botão padrão do site: pílula com seta no círculo */
+.btn{border-radius:999px!important;font-size:12.5px!important;font-weight:600!important;letter-spacing:.14em;text-transform:uppercase;line-height:1.2}
+.btn::after{content:"";display:inline-block;vertical-align:middle;width:2.1em;height:2.1em;margin:-.45em -.55em -.45em 1em;border-radius:50%;background:rgba(255,255,255,.2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 8h11M9 4l4 4-4 4' fill='none' stroke='%23fff' stroke-width='1.5'/%3E%3C/svg%3E") center/1.05em no-repeat;transition:transform .4s cubic-bezier(.2,.7,.2,1),background-color .3s}
+.btn:hover::after{transform:rotate(-45deg);background-color:rgba(255,255,255,.36)}
+@media (prefers-reduced-motion:reduce){.btn::after{transition:none}}
+</style>
 </head>
 <body>
   <div class="card">
