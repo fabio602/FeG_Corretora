@@ -75,8 +75,8 @@
     '.fgck-txt strong{color:#fff}' +
     '.fgck-txt a{color:#eac8ac;text-decoration:underline}' +
     '.fgck-acts{display:flex;flex-wrap:wrap;gap:10px;flex:0 0 auto}' +
-    '.fgck-btn{appearance:none;border:2px solid #8B5E3C;border-radius:8px;padding:10px 18px;font-size:14px;font-weight:600;cursor:pointer;line-height:1.2;min-width:120px}' +
-    '.fgck-pri{background:#8B5E3C;color:#fff}.fgck-pri:hover{background:#d24a20;border-color:#d24a20}' +
+    '.fgck-btn{appearance:none;border:2px solid #8B5E3C;border-radius:999px;padding:10px 18px;font-size:14px;font-weight:600;cursor:pointer;line-height:1.2;min-width:120px}' +
+    '.fgck-pri{background:#8B5E3C;color:#fff}.fgck-pri:hover{background:#744C2F;border-color:#744C2F}' +
     '.fgck-sec{background:transparent;color:#fff;border-color:#fff}.fgck-sec:hover{background:rgba(255,255,255,.1)}' +
     '.fgck-lnk{background:none;border:0;color:#eac8ac;text-decoration:underline;font-size:14px;cursor:pointer;padding:10px 4px}' +
     '.fgck-ov{position:fixed;inset:0;z-index:2147483001;background:rgba(10,20,35,.55);display:flex;align-items:center;justify-content:center;padding:16px}' +
@@ -102,7 +102,8 @@
     '.fgck-foot{display:inline-flex;gap:16px;flex-wrap:wrap;margin-top:12px;font-size:13px}' +
     '.fgck-foot a,.fgck-foot button{color:inherit;opacity:.8;background:none;border:0;padding:0;cursor:pointer;font:inherit;text-decoration:underline}' +
     '.fgck-foot a:hover,.fgck-foot button:hover{opacity:1}' +
-    '@media (max-width:640px){.fgck-acts{width:100%}.fgck-bar .fgck-btn{flex:1 1 0}}';
+    '@media (max-width:640px){.fgck-bar{padding:12px 16px;gap:10px}.fgck-x{display:none}.fgck-txt{flex-basis:100%;font-size:12.5px;line-height:1.45}' +
+      '.fgck-acts{width:100%;flex-wrap:nowrap;align-items:center;gap:8px}.fgck-bar .fgck-btn{flex:1 1 0;min-width:0;padding:9px 8px;font-size:13px}.fgck-lnk{font-size:12.5px;padding:8px 2px}}';
 
   function css() {
     if (document.getElementById('fgck-css')) return;
@@ -127,9 +128,9 @@
     barra.setAttribute('role', 'region');
     barra.setAttribute('aria-label', 'Aviso de cookies');
     barra.innerHTML =
-      '<p class="fgck-txt"><strong>Sua privacidade importa.</strong> Usamos cookies necessários para o site funcionar e, com a sua autorização, ' +
-      'cookies de medição (Google Analytics) para entender como o site é usado e melhorar o atendimento. ' +
-      'Você pode aceitar, recusar ou escolher. Saiba mais na <a href="' + POLITICA + '">Política de Privacidade e Cookies</a>.</p>' +
+      '<p class="fgck-txt"><strong>Sua privacidade importa.</strong> Usamos cookies necessários<span class="fgck-x"> para o site funcionar</span> e, com a sua autorização, ' +
+      'cookies de medição (Google Analytics)<span class="fgck-x"> para entender como o site é usado e melhorar o atendimento</span>. ' +
+      '<span class="fgck-x">Você pode aceitar, recusar ou escolher. </span>Saiba mais na <a href="' + POLITICA + '">Política de Privacidade e Cookies</a>.</p>' +
       '<div class="fgck-acts">' +
         '<button type="button" class="fgck-lnk" data-a="pref">Personalizar</button>' +
         '<button type="button" class="fgck-btn fgck-sec" data-a="nao">Recusar</button>' +
