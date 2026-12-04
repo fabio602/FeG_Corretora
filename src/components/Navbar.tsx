@@ -4,10 +4,31 @@ import LogoHorizontal from './icons/LogoHorizontal'
 import { Link, useNavigate, useLocation } from 'react-router-dom'
 import { WA_URL, MODALIDADES } from '../data/content'
 
-// HUB da equipe (Portal do Corretor) e porta de entrada dos portais de cliente e parceiro.
-// Os dois botoes ficam lado a lado no menu (decisao do Fabio em 03/12/2026).
-const PORTAL_URL = 'https://hub.fegsegurogarantia.com/'
-const AREA_CLIENTE = '/area-do-cliente'
+// Os tres acessos ficam num unico botao "Fazer login" (decisao do Fabio em 03/12/2026):
+// quatro botoes lado a lado nao cabem em notebook, e o parceiro nao procura o portal
+// dele dentro de "Area do cliente". No celular os tres aparecem direto no menu.
+const LOGIN = '/area-do-cliente'
+
+const PORTAIS = [
+  {
+    titulo: 'Área do cliente',
+    desc: 'Apólices, boletos e segunda via',
+    href: 'https://hub.fegsegurogarantia.com/apolices.html',
+    icone: <><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></>,
+  },
+  {
+    titulo: 'Portal do Parceiro',
+    desc: 'Demandas, cotações e repasses',
+    href: 'https://hub.fegsegurogarantia.com/parceiros-login.html',
+    icone: <><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.6-3.4 3-5.2 6-5.2s5.4 1.8 6 5.2"/><circle cx="17" cy="9" r="2.4"/><path d="M16.5 14.9c2.3.3 3.9 1.9 4.5 4.6"/></>,
+  },
+  {
+    titulo: 'Portal do Corretor',
+    desc: 'Acesso da equipe F&G',
+    href: 'https://hub.fegsegurogarantia.com/',
+    icone: <><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></>,
+  },
+]
 
 // Source of truth: primeiras 4 modalidades (licitante, execução, judicial, locatícia)
 // derivadas diretamente de src/data/content.ts
@@ -20,6 +41,9 @@ export default function Navbar() {
   const [open, setOpen]         = useState(false)
   const [modalOpen, setModalOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
+  const [portaisOpen, setPortaisOpen] = useState(false)
+  const portaisRef = useRef<HTMLDivElement>(null)
+  const portaisTimer = useRef<number | undefined>(undefined)
   const navigate   = useNavigate()
   const location   = useLocation()
   const closeBtnRef = useRef<HTMLButtonElement>(null)
@@ -55,7 +79,23 @@ export default function Navbar() {
   }, [open])
 
   // Close drawer + collapse submenu on route change
-  useEffect(() => { setOpen(false); setModalOpen(false) }, [location.pathname])
+  useEffect(() => { setOpen(false); setModalOpen(false); setPortaisOpen(false) }, [location.pathname])
+
+  // Menu "Fazer login" (desktop): fecha com ESC e com clique fora.
+  useEffect(() => {
+    if (!portaisOpen) return
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setPortaisOpen(false) }
+    const onDown = (e: MouseEvent) => {
+      if (portaisRef.current && !portaisRef.current.contains(e.target as Node)) setPortaisOpen(false)
+    }
+    window.addEventListener('keydown', onKey)
+    document.addEventListener('mousedown', onDown)
+    return () => { window.removeEventListener('keydown', onKey); document.removeEventListener('mousedown', onDown) }
+  }, [portaisOpen])
+
+  // Abre ao passar o mouse; ao sair espera um instante, para dar tempo de chegar ao painel.
+  const abrirPortais = () => { window.clearTimeout(portaisTimer.current); setPortaisOpen(true) }
+  const fecharPortais = () => { portaisTimer.current = window.setTimeout(() => setPortaisOpen(false), 180) }
 
   function handleAnchor(e: React.MouseEvent<HTMLAnchorElement>, href: string) {
     e.preventDefault()
@@ -143,16 +183,55 @@ export default function Navbar() {
 
           {/* Desktop CTAs */}
           <div className="hidden lg:flex items-center gap-2 shrink-0">
-            {/* So a partir de 1280px: entre 1024 e 1279 nao cabem os tres botoes sem apertar o menu.
-                Nessa faixa o HUB continua no fim da pagina Area do cliente. */}
-            <a href={PORTAL_URL} target="_blank" rel="noopener noreferrer"
-              className="hidden xl:inline-flex text-sm font-medium text-gray-600 hover:text-fg-navy border border-gray-200 px-3 py-1.5 rounded-lg transition-colors whitespace-nowrap">
-              Portal do Corretor
-            </a>
-            <a href={routePath(AREA_CLIENTE)} onClick={e => handleAnchor(e, AREA_CLIENTE)}
-              className="text-sm font-medium text-gray-600 hover:text-fg-navy border border-gray-200 px-3 py-1.5 rounded-lg transition-colors whitespace-nowrap">
-              Área do cliente
-            </a>
+            {/* Clique: vai para a pagina "Em qual portal voce quer entrar?". Mouse ou teclado
+                sobre o botao: abre o painel com os tres atalhos, sem sair da pagina. */}
+            <div ref={portaisRef} className="relative" onMouseEnter={abrirPortais} onMouseLeave={fecharPortais}
+              onFocus={abrirPortais} onBlur={fecharPortais}>
+              <a href={routePath(LOGIN)} onClick={e => handleAnchor(e, LOGIN)}
+                aria-expanded={portaisOpen} aria-controls="menu-portais" aria-haspopup="true"
+                className={`flex items-center gap-2 text-sm font-semibold border-2 px-3 xl:px-4 py-1.5 rounded-full transition-colors whitespace-nowrap
+                  ${portaisOpen ? 'text-white border-fg-navy bg-fg-navy' : 'text-fg-navy border-fg-navy hover:bg-fg-navy hover:text-white'}`}>
+                <svg className="hidden xl:block w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"
+                  strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/>
+                </svg>
+                Fazer login
+                <svg className={`w-3 h-3 opacity-60 transition-transform duration-200 motion-reduce:transition-none ${portaisOpen ? 'rotate-180' : ''}`}
+                  viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M6 8L1 3h10z"/></svg>
+              </a>
+
+              <div id="menu-portais"
+                className={`absolute right-0 top-full pt-2 w-[340px] z-50 ${portaisOpen ? '' : 'pointer-events-none'}`}>
+                <div className={`bg-white border border-gray-100 rounded-2xl shadow-xl p-2 origin-top-right
+                                 transition-all duration-200 ease-out motion-reduce:transition-none
+                                 ${portaisOpen ? 'opacity-100 scale-100 translate-y-0 visible' : 'opacity-0 scale-95 -translate-y-1 invisible'}`}>
+                  {PORTAIS.map((p, i) => (
+                    <a key={p.titulo} href={p.href} tabIndex={portaisOpen ? 0 : -1}
+                      style={{ transitionDelay: portaisOpen ? `${60 + i * 50}ms` : '0ms' }}
+                      className={`group/item flex items-center gap-3 p-3 rounded-xl hover:bg-fg-bg focus-visible:bg-fg-bg
+                                  transition-[opacity,transform,background-color] duration-200 ease-out motion-reduce:transition-none
+                                  ${portaisOpen ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-1'}`}>
+                      <span className="w-11 h-11 rounded-xl flex items-center justify-center shrink-0 bg-fg-navy/5 text-fg-navy
+                                       transition-colors duration-200 group-hover/item:bg-fg-navy group-hover/item:text-white
+                                       group-focus-visible/item:bg-fg-navy group-focus-visible/item:text-white">
+                        <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7"
+                          strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{p.icone}</svg>
+                      </span>
+                      <span className="flex-1 min-w-0">
+                        <span className="block text-sm font-semibold text-fg-navy">{p.titulo}</span>
+                        <span className="block text-[13px] text-gray-500">{p.desc}</span>
+                      </span>
+                      <svg className="w-4 h-4 text-fg-orange shrink-0 opacity-0 -translate-x-2 transition-all duration-200 motion-reduce:transition-none
+                                      group-hover/item:opacity-100 group-hover/item:translate-x-0
+                                      group-focus-visible/item:opacity-100 group-focus-visible/item:translate-x-0"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M5 12h14M13 6l6 6-6 6"/>
+                      </svg>
+                    </a>
+                  ))}
+                </div>
+              </div>
+            </div>
             <a href={WA_URL} target="_blank" rel="noopener noreferrer"
               className="text-sm font-semibold px-4 py-2 bg-fg-orange text-white rounded-lg hover:opacity-90 transition-opacity">
               Solicitar Cotação
@@ -274,16 +353,20 @@ export default function Navbar() {
             Seguro Cyber
           </a>
 
-          <a href={routePath(AREA_CLIENTE)} onClick={e => handleAnchor(e, AREA_CLIENTE)} className={drawerLink}>
-            Área do cliente
-          </a>
-
-          <a href={PORTAL_URL} target="_blank" rel="noopener noreferrer"
-            onClick={() => setOpen(false)}
-            className="flex items-center min-h-[48px] py-1 text-[15px] font-medium
-                       text-white/50 hover:text-white/80 active:opacity-70 transition-colors">
-            Portal do Corretor ↗
-          </a>
+          <p className="pt-5 pb-1 text-[13px] font-semibold text-fg-beige">Fazer login</p>
+          {PORTAIS.map(p => (
+            <a key={p.titulo} href={p.href} onClick={() => setOpen(false)}
+              className="flex items-center gap-3 min-h-[60px] py-2 border-b border-white/10 last:border-0 active:opacity-70 transition-opacity">
+              <span className="w-10 h-10 rounded-xl bg-white/10 text-fg-beige flex items-center justify-center shrink-0">
+                <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7"
+                  strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{p.icone}</svg>
+              </span>
+              <span className="min-w-0">
+                <span className="block text-[16px] font-medium text-white/90">{p.titulo}</span>
+                <span className="block text-[13px] text-white/55">{p.desc}</span>
+              </span>
+            </a>
+          ))}
         </nav>
 
         {/* Bottom CTA */}
