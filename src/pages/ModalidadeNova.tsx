@@ -71,7 +71,7 @@ export default function ModalidadeNova({ mod }: { mod: Mod }) {
               <Link to="/">Home</Link> › <Link to="/#modalidades">Modalidades</Link> › <span>{mod.title}</span>
             </nav>
             <span className="inline-block bg-fg-bronze/10 text-fg-bronze text-xs font-semibold px-3 py-1 rounded-full mb-4">{p.sobretitulo}</span>
-            <h1 className="text-3xl md:text-5xl font-extrabold text-fg-navy leading-tight mb-5">
+            <h1 className="fg-h1 text-fg-navy mb-5">
               {p.titulo} <span className="text-fg-bronze">{p.tituloDestaque}</span>
             </h1>
             <p className="text-base md:text-lg text-gray-700 leading-relaxed mb-8 max-w-2xl">{p.subtitulo}</p>
@@ -114,7 +114,7 @@ export default function ModalidadeNova({ mod }: { mod: Mod }) {
       {/* BENEFÍCIOS */}
       <section className="py-14 bg-white">
         <div className="container">
-          <h2 className="text-2xl md:text-3xl font-bold text-fg-navy mb-8">{p.tituloBeneficios}</h2>
+          <h2 className="fg-h2 text-fg-navy mb-8">{p.tituloBeneficios}</h2>
           <div className={`grid sm:grid-cols-2 gap-4 ${beneficios.length === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-4'}`}>
             {beneficios.map(b => (
               <div key={b} className="flex items-start gap-3 bg-fg-bg rounded-xl p-5">
@@ -129,7 +129,7 @@ export default function ModalidadeNova({ mod }: { mod: Mod }) {
       {/* COMO FUNCIONA */}
       <section id="como-funciona" className="py-14 bg-fg-bg">
         <div className="container">
-          <h2 className="text-2xl md:text-3xl font-bold text-fg-navy mb-8">Três passos, tudo digital</h2>
+          <h2 className="fg-h2 text-fg-navy mb-8">Três passos, tudo digital</h2>
           <ol className="grid md:grid-cols-3 gap-6">
             {p.passos.map((s, i) => (
               <li key={s.titulo} className="bg-white rounded-2xl p-6 shadow-sm">
@@ -151,7 +151,7 @@ export default function ModalidadeNova({ mod }: { mod: Mod }) {
           </div>
           <div className="md:col-span-8">
             <p className="text-xs font-semibold text-fg-bronze uppercase tracking-wide mb-2">Quem vai te atender</p>
-            <h2 className="text-2xl md:text-3xl font-bold text-fg-navy mb-4">Fábio Lima</h2>
+            <h2 className="fg-h2 text-fg-navy mb-4">Fábio Lima</h2>
             <p className="text-base text-gray-700 leading-relaxed mb-4">
               Administrador de formação e corretor dedicado exclusivamente a Seguro Garantia. Acompanho pessoalmente cada apólice, da leitura do documento até a entrega.
             </p>
@@ -169,7 +169,7 @@ export default function ModalidadeNova({ mod }: { mod: Mod }) {
           <div className="flex flex-wrap items-end justify-between gap-4 mb-8">
             <div>
               <p className="text-xs font-semibold text-fg-bronze uppercase tracking-wide mb-2">Avaliações</p>
-              <h2 className="text-2xl md:text-3xl font-bold text-fg-navy">5,0 no Google <Estrelas /></h2>
+              <h2 className="fg-h2 text-fg-navy">5,0 no Google <Estrelas /></h2>
             </div>
             <a href={GOOGLE_REVIEWS_URL} target="_blank" rel="noopener noreferrer" className="text-fg-bronze font-semibold text-sm hover:underline">
               Ver todas no Google →
@@ -190,7 +190,7 @@ export default function ModalidadeNova({ mod }: { mod: Mod }) {
       {/* PERGUNTAS FREQUENTES */}
       <section className="py-14 bg-white">
         <div className="container">
-          <h2 className="text-2xl md:text-3xl font-bold text-fg-navy mb-2">Perguntas frequentes</h2>
+          <h2 className="fg-h2 text-fg-navy mb-2">Perguntas frequentes</h2>
           <p className="text-sm text-gray-600 mb-8">Não achou sua dúvida? Me chama no WhatsApp.</p>
           <div className="grid lg:grid-cols-2 gap-3 items-start">
             {p.faq.map((item, i) => (
@@ -216,7 +216,7 @@ export default function ModalidadeNova({ mod }: { mod: Mod }) {
       {/* CONVITE FINAL */}
       <section className="py-16 bg-fg-navy text-white">
         <div className="container text-center">
-          <h2 className="text-2xl md:text-3xl font-bold mb-3">{p.ctaFinal}</h2>
+          <h2 className="fg-h2 mb-3">{p.ctaFinal}</h2>
           <p className="text-blue-200 mb-8 text-sm">{RESSALVA.replace('* ', prazo.frase + ' ')}</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <BotaoWhatsApp texto={p.ctaPrimario} claro />

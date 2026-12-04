@@ -13,7 +13,7 @@ export default function FAQPage() {
       </Helmet>
       <section className="pt-32 pb-20 bg-fg-bg min-h-screen">
         <div className="container max-w-3xl">
-          <h1 className="text-4xl font-extrabold text-fg-navy mb-2">Perguntas Frequentes</h1>
+          <h1 className="fg-h1 text-fg-navy mb-2">Perguntas Frequentes</h1>
           <p className="text-gray-500 mb-10">Tudo sobre Seguro Garantia em um só lugar.</p>
           <div className="space-y-3">
             {FAQS.map((item, i) => (
