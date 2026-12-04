@@ -225,7 +225,14 @@
     @media(max-width:480px){
       .related-grid{grid-template-columns:1fr;}
     }
-  </style>
+  
+/* Botão padrão do site: pílula com seta no círculo */
+.nav-cta,.article-cta-btn,.sidebar-cta-btn,.nl-btn{border-radius:999px!important;font-size:12.5px!important;font-weight:600!important;letter-spacing:.14em;text-transform:uppercase;line-height:1.2}
+.nav-cta::after,.article-cta-btn::after,.sidebar-cta-btn::after,.nl-btn::after{content:"";display:inline-block;vertical-align:middle;width:2.1em;height:2.1em;margin:-.45em -.55em -.45em 1em;border-radius:50%;background:rgba(255,255,255,.2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M2 8h11M9 4l4 4-4 4' fill='none' stroke='%23fff' stroke-width='1.5'/%3E%3C/svg%3E") center/1.05em no-repeat;transition:transform .4s cubic-bezier(.2,.7,.2,1),background-color .3s}
+.nav-cta:hover::after,.article-cta-btn:hover::after,.sidebar-cta-btn:hover::after,.nl-btn:hover::after{transform:rotate(-45deg);background-color:rgba(255,255,255,.36)}
+@media (prefers-reduced-motion:reduce){.nav-cta::after,.article-cta-btn::after,.sidebar-cta-btn::after,.nl-btn::after{transition:none}}
+.nl-btn{align-self:center;padding-top:13px!important;padding-bottom:13px!important}
+</style>
 </head>
 <body>
 
