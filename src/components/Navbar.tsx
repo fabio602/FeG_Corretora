@@ -48,6 +48,8 @@ export default function Navbar() {
   const navigate   = useNavigate()
   const location   = useLocation()
   const closeBtnRef = useRef<HTMLButtonElement>(null)
+  // Na home, enquanto o menu está sobre a foto do topo, ele fica transparente.
+  const sobreCena = location.pathname === '/' && !scrolled && !open
 
   // Scroll shadow
   useEffect(() => {
@@ -125,15 +127,15 @@ export default function Navbar() {
   return (
     <>
       {/* ── Header ────────────────────────────────────────────────────── */}
-      <header className={`fixed top-0 left-0 right-0 z-50 transition-shadow duration-200
-          ${scrolled ? 'bg-white shadow-md' : 'bg-white/95 backdrop-blur-sm'}`}>
+      <header className={`fg-nav fixed top-0 left-0 right-0 z-50
+          ${scrolled ? 'bg-white shadow-md' : 'bg-white/95 backdrop-blur-sm'} ${sobreCena ? 'fg-nav-sobre' : ''}`}>
         <div className="container flex items-center justify-between h-16">
 
           {/* Logo */}
           <Link to="/" onClick={e => handleAnchor(e, '/')}
             className="flex items-center gap-2 shrink-0"
             aria-label="F&G Seguro Garantia, ir para a home">
-            <LogoHorizontal className="h-11 w-auto text-fg-navy" />
+            <LogoHorizontal className="fg-nav-logo h-11 w-auto text-fg-navy transition-colors duration-300" />
           </Link>
 
           {/* Desktop nav — unchanged per spec */}
@@ -185,7 +187,7 @@ export default function Navbar() {
               onFocus={abrirPortais} onBlur={fecharPortais}>
               <a href={routePath(LOGIN)} onClick={e => handleAnchor(e, LOGIN)}
                 aria-expanded={portaisOpen} aria-controls="menu-portais" aria-haspopup="true"
-                className={`flex items-center gap-2 text-sm font-semibold border-2 px-3 xl:px-4 py-1.5 rounded-full transition-colors whitespace-nowrap
+                className={`fg-nav-login flex items-center gap-2 text-sm font-semibold border-2 px-3 xl:px-4 py-1.5 rounded-full transition-colors whitespace-nowrap
                   ${portaisOpen ? 'text-white border-fg-navy bg-fg-navy' : 'text-fg-navy border-fg-navy hover:bg-fg-navy hover:text-white'}`}>
                 <svg className="hidden xl:block w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"
                   strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -233,7 +235,7 @@ export default function Navbar() {
 
           {/* Hamburger */}
           <button
-            className="lg:hidden p-3 -mr-2 rounded-lg hover:bg-gray-100 transition-colors"
+            className="fg-nav-burger lg:hidden p-3 -mr-2 rounded-lg hover:bg-gray-100/20 transition-colors"
             onClick={() => setOpen(o => !o)}
             aria-label={open ? 'Fechar menu de navegação' : 'Abrir menu de navegação'}
             aria-expanded={open}
