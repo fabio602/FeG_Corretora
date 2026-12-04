@@ -65,7 +65,8 @@ h1, h2, h3, h4 {
 .prose-limit { max-width: 52ch; }
 
 /* ── Seguradoras parceiras: marquee interativo ─────────────────────────── */
-@keyframes fg-partners-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* A fila tem 6 repetições (Home.tsx); cada volta anda uma repetição, 1/6 da largura. */
+@keyframes fg-partners-scroll{from{transform:translateX(0)}to{transform:translateX(calc(-100% / 6))}}
 .fg-partners{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%)}
 .fg-partners-track{display:flex;align-items:center;width:max-content;animation:fg-partners-scroll 36s linear infinite}
 .fg-partners-track:hover{animation-play-state:paused}
