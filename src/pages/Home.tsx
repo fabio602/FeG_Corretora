@@ -333,22 +333,6 @@ export default function Home() {
               <span className="fg-wedge fg-hero-wedge" aria-hidden="true" />
             </div>
 
-              <div className="fg-hero-card">
-                <span className="inline-flex items-center gap-1.5 bg-emerald-100 text-emerald-800 text-xs font-semibold px-2.5 py-1 rounded-sm mb-3">
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                  Emitida
-                </span>
-                <p className="text-[11px] text-gray-400 uppercase tracking-wider mb-0.5">Modalidade</p>
-                <p className="text-sm font-medium text-gray-700 mb-3">Executante Construtor</p>
-                <p className="text-[11px] text-gray-400 uppercase tracking-wider mb-0.5">Valor segurado</p>
-                <p className="text-2xl font-extrabold text-fg-navy mb-3 tracking-tight">
-                  R$ 250.000<span className="text-lg font-bold">,00</span>
-                </p>
-                <div className="border-t pt-3 flex items-center gap-2">
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#9CA3AF" strokeWidth="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                  <span className="text-xs text-gray-400">Emitida em <strong className="text-fg-orange font-semibold">1h47min</strong></span>
-                </div>
-              </div>
           </div>
 
         </div>
