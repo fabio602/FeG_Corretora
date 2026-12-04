@@ -4,7 +4,8 @@ import LogoHorizontal from './icons/LogoHorizontal'
 import { Link, useNavigate, useLocation } from 'react-router-dom'
 import { WA_URL, MODALIDADES } from '../data/content'
 
-const PORTAL_URL = 'https://hub.fegsegurogarantia.com/'
+// Porta de entrada dos portais (cliente e parceiro). O link do HUB da equipe fica dentro da pagina.
+const AREA_CLIENTE = '/area-do-cliente'
 
 // Source of truth: primeiras 4 modalidades (licitante, execução, judicial, locatícia)
 // derivadas diretamente de src/data/content.ts
@@ -140,9 +141,9 @@ export default function Navbar() {
 
           {/* Desktop CTAs */}
           <div className="hidden lg:flex items-center gap-2 shrink-0">
-            <a href={PORTAL_URL} target="_blank" rel="noopener noreferrer"
-              className="text-sm font-medium text-gray-600 hover:text-fg-navy border border-gray-200 px-3 py-1.5 rounded-lg transition-colors">
-              Portal do Corretor
+            <a href={routePath(AREA_CLIENTE)} onClick={e => handleAnchor(e, AREA_CLIENTE)}
+              className="text-sm font-medium text-gray-600 hover:text-fg-navy border border-gray-200 px-3 py-1.5 rounded-lg transition-colors whitespace-nowrap">
+              Área do cliente
             </a>
             <a href={WA_URL} target="_blank" rel="noopener noreferrer"
               className="text-sm font-semibold px-4 py-2 bg-fg-orange text-white rounded-lg hover:opacity-90 transition-opacity">
@@ -265,11 +266,8 @@ export default function Navbar() {
             Seguro Cyber
           </a>
 
-          <a href={PORTAL_URL} target="_blank" rel="noopener noreferrer"
-            onClick={() => setOpen(false)}
-            className="flex items-center min-h-[48px] py-1 text-[15px] font-medium
-                       text-white/50 hover:text-white/80 active:opacity-70 transition-colors">
-            Portal do Corretor ↗
+          <a href={routePath(AREA_CLIENTE)} onClick={e => handleAnchor(e, AREA_CLIENTE)} className={drawerLink}>
+            Área do cliente
           </a>
         </nav>
 

@@ -25,6 +25,7 @@ import Home from './pages/Home'
 import Modalidade from './pages/Modalidade'
 import FAQPage from './pages/FAQ'
 import Cyber from './pages/SeguroCyber'
+import AreaCliente from './pages/AreaCliente'
 
 function PrerenderApp({ url }: { url: string }) {
   const helmetContext = {}
@@ -37,6 +38,7 @@ function PrerenderApp({ url }: { url: string }) {
             <Route path="/" element={<Home />} />
             <Route path="/perguntas-frequentes/" element={<FAQPage />} />
             <Route path="/seguro-cyber/" element={<Cyber />} />
+            <Route path="/area-do-cliente/" element={<AreaCliente />} />
             {MODALIDADES.map(m => (
               <Route key={m.slug} path={m.slug} element={<Modalidade />} />
             ))}
@@ -55,6 +57,7 @@ export function routes(): string[] {
     '',
     'perguntas-frequentes',
     'seguro-cyber',
+    'area-do-cliente',
     ...MODALIDADES.map(m => m.slug.replace(/^\/|\/$/g, '')),
   ]
 }
