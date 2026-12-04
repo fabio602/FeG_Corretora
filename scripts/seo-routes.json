@@ -142,5 +142,14 @@
     "og_title": "Fazer login | F&G Seguro Garantia",
     "og_description": "Área do Cliente, Portal do Parceiro e Portal do Corretor da F&G Seguro Garantia.",
     "og_image": "https://fegsegurogarantia.com.br/logo-shield.webp"
+  },
+  "seguro-garantia-cartorios": {
+    "slug": "seguro-garantia-cartorios",
+    "title": "Seguro Garantia para Cartórios | Solvência Trabalhista | F&G",
+    "description": "Seguro garantia de solvência trabalhista para serventias extrajudiciais, uma das garantias aceitas pelo art. 13 do Provimento CNJ 227/2026. F&G Corretora.",
+    "canonical": "https://fegsegurogarantia.com.br/seguro-garantia-cartorios/",
+    "og_title": "Seguro Garantia para Cartórios | F&G",
+    "og_description": "Garantia de solvência trabalhista para serventias extrajudiciais, conforme o Provimento CNJ 227/2026.",
+    "og_image": "https://fegsegurogarantia.com.br/logo-shield.webp"
   }
 }
