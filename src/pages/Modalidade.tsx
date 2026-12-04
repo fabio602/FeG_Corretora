@@ -46,10 +46,18 @@ export default function Modalidade() {
             {mod.heading} <span className="text-fg-orange">{mod.headingHighlight}</span>
           </h1>
           <p className="text-base text-gray-600 leading-relaxed mb-8">{mod.fullDesc}</p>
-          <a href={WA_URL} target="_blank" rel="noopener noreferrer"
-            className="inline-block px-6 py-3 bg-fg-orange text-white font-bold rounded-lg hover:bg-orange-700 transition-colors">
-            Solicitar análise gratuita →
-          </a>
+          <div className="flex flex-wrap items-center gap-3">
+            {'cta' in mod && mod.cta && (
+              <a href={mod.cta.href} target="_blank" rel="noopener noreferrer"
+                className="inline-block px-6 py-3 bg-fg-navy text-white font-bold rounded-lg hover:opacity-90 transition-opacity">
+                {mod.cta.texto} →
+              </a>
+            )}
+            <a href={WA_URL} target="_blank" rel="noopener noreferrer"
+              className="inline-block px-6 py-3 bg-fg-orange text-white font-bold rounded-lg hover:bg-orange-700 transition-colors">
+              Solicitar análise gratuita →
+            </a>
+          </div>
         </div>
       </section>
 

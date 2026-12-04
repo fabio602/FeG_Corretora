@@ -310,6 +310,29 @@ export const MODALIDADES = [
       { icon: '✅', title: 'Emissão conjunta', desc: 'Sai na mesma apólice da garantia de execução do contrato.' },
     ],
   },
+  {
+    // Fonte: Provimento CNJ 227/2026 (art. 13, caput e §§ 1º a 3º, e art. 19), conferido em 03/12/2026.
+    // Nao citar nome de seguradora (decisao do Fabio para tudo o que e' de cartorio). O gatilho da
+    // indenizacao e o papel de segurado variam conforme as condicoes da seguradora: nao afirmar aqui.
+    title: 'Seguro Garantia para Cartórios',
+    slug: '/seguro-garantia-cartorios/',
+    destaqueMenu: false,
+    badge: 'Provimento CNJ 227/2026',
+    icon: '🏛️',
+    desc: 'Garantia de solvência trabalhista para serventias extrajudiciais: cobre o déficit apontado na declaração exigida pelo CNJ.',
+    seoTitle: 'Seguro Garantia para Cartórios | Solvência Trabalhista | F&G',
+    seoDesc: 'Seguro garantia de solvência trabalhista para serventias extrajudiciais, uma das garantias aceitas pelo art. 13 do Provimento CNJ 227/2026. F&G Corretora.',
+    heading: 'Seguro Garantia para',
+    headingHighlight: 'Cartórios',
+    fullDesc: 'O Provimento 227/2026 do CNJ obriga o titular da serventia extrajudicial a declarar todo ano, até 31 de março, o passivo trabalhista e a demonstrar que tem bens e direitos livres suficientes para cobri-lo. Quando os bens não alcançam o passivo, o titular é notificado e tem 60 dias para escolher um caminho: regularizar a solvência, indicando mais bens ou aportando recursos, ou apresentar garantia idônea no valor do déficit (art. 13). O seguro garantia de seguradora habilitada pela SUSEP é uma das duas garantias aceitas, ao lado da fiança bancária (art. 13, § 1º). A garantia precisa cobrir 100% do déficit e valer por pelo menos um ano, com renovação 30 dias antes do vencimento e atualização anual (art. 13, § 2º), e é liberada quando uma nova declaração mostra que os bens voltaram a cobrir o passivo (art. 13, § 3º). A regra não alcança as serventias da Classe 1 do Provimento 213/2026 nem as que estão sob interinidade (art. 19). A F&G cuida do questionário de risco, da cotação com as seguradoras e da emissão; a aceitação depende da análise de risco e de crédito de cada seguradora.',
+    benefits: ['Garantia aceita pelo art. 13 do Provimento CNJ 227/2026', 'Cobre 100% do déficit apurado', 'Alternativa a indicar mais bens ou aportar recursos próprios', 'Não consome limite de crédito no banco, ao contrário da fiança', 'Valor atualizado todo ano, junto com a nova declaração', 'Questionário online em cerca de 15 minutos'],
+    steps: [
+      { icon: '📋', title: 'Responda o questionário', desc: 'Dados da serventia, quadro de empregados e indicadores financeiros. Os documentos podem ser enviados depois.' },
+      { icon: '📊', title: 'Cotamos com as seguradoras', desc: 'Cada seguradora faz a sua análise de risco antes de aceitar a garantia.' },
+      { icon: '✅', title: 'Apólice no valor do déficit', desc: 'Com vigência mínima de um ano, para apresentar no prazo da notificação.' },
+    ],
+    cta: { texto: 'Responder o questionário', href: 'https://solvencia.fegsegurogarantia.com' },
+  },
 ]
 
 // Avaliações reais do Google, com o texto exato, usadas nas páginas de modalidade.

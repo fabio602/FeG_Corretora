@@ -118,6 +118,15 @@ export function IconSubsidiaria({ className = '' }: { className?: string }) {
   )
 }
 
+export function IconCartorio({ className = '' }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" className={`${base} ${className}`} aria-hidden="true">
+      <path d="M3 9.5 12 4l9 5.5"/>
+      <path d="M4 9.5h16M6 9.5V18M10 9.5V18M14 9.5V18M18 9.5V18M3 21h18M4 18h16"/>
+    </svg>
+  )
+}
+
 const MODALITY_ICON_MAP: Record<string, (p: { className?: string }) => JSX.Element> = {
   '/seguro-garantia-licitante/':          IconLicitante,
   '/seguro-garantia-execucao-contrato/':  IconExecucao,
@@ -127,6 +136,7 @@ const MODALITY_ICON_MAP: Record<string, (p: { className?: string }) => JSX.Eleme
   '/seguro-garantia-loteamento/':         IconLoteamento,
   '/seguro-garantia-adiantamento-pagamento/': IconAdiantamento,
   '/seguro-garantia-trabalhista-previdenciario/': IconSubsidiaria,
+  '/seguro-garantia-cartorios/':          IconCartorio,
   '/seguro-garantia-locaticia/':          IconLocaticia,
   '/seguro-garantia-adicional/':          IconAdicional,
   '/seguro-garantia-energia/':            IconEnergia,
