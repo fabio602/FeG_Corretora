@@ -136,11 +136,11 @@
   },
   "area-do-cliente": {
     "slug": "area-do-cliente",
-    "title": "Área do Cliente e Portal do Parceiro | F&G Seguro Garantia",
-    "description": "Acesse as apólices, boletos e comprovantes da sua empresa na Área do Cliente da F&G Seguro Garantia, ou entre no Portal do Parceiro.",
+    "title": "Fazer login | Área do Cliente e Portais | F&G Seguro Garantia",
+    "description": "Escolha em qual portal da F&G Seguro Garantia você quer entrar: Área do Cliente, Portal do Parceiro ou Portal do Corretor.",
     "canonical": "https://fegsegurogarantia.com.br/area-do-cliente/",
-    "og_title": "Área do Cliente | F&G Seguro Garantia",
-    "og_description": "Apólices, boletos e comprovantes da sua empresa em um só lugar. Parceiros entram pelo Portal do Parceiro.",
+    "og_title": "Fazer login | F&G Seguro Garantia",
+    "og_description": "Área do Cliente, Portal do Parceiro e Portal do Corretor da F&G Seguro Garantia.",
     "og_image": "https://fegsegurogarantia.com.br/logo-shield.webp"
   }
 }

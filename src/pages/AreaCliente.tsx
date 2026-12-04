@@ -1,30 +1,29 @@
 import { Helmet } from 'react-helmet-async'
 import { WA_URL } from '../data/content'
 
-// Os portais ficam no HUB (hub.fegsegurogarantia.com). Esta pagina e' so a porta
-// de entrada pelo site: cliente de um lado, parceiro do outro.
-const PORTAL_CLIENTE  = 'https://hub.fegsegurogarantia.com/apolices.html'
-const PORTAL_PARCEIRO = 'https://hub.fegsegurogarantia.com/parceiros-login.html'
-const HUB_EQUIPE      = 'https://hub.fegsegurogarantia.com/'
-
-const PORTAS = [
+// Pagina "Fazer login": a pessoa escolhe em qual portal quer entrar. Os tres portais
+// ficam no HUB (hub.fegsegurogarantia.com); aqui e' so a porta de entrada pelo site.
+const PORTAIS = [
   {
-    rotulo: 'Sou cliente',
     titulo: 'Área do Cliente',
-    texto: 'Veja as apólices da sua empresa, baixe a segunda via do boleto, o comprovante de pagamento e a nota fiscal.',
-    itens: ['Entre com o CNPJ da empresa', 'Receba um código no e-mail do cadastro', 'Sem senha para lembrar'],
-    botao: 'Acessar a Área do Cliente',
-    href: PORTAL_CLIENTE,
-    destaque: true,
+    para: 'Sou cliente',
+    texto: 'Apólices, boletos, segunda via e comprovantes da sua empresa. Entra com o CNPJ e um código no e-mail.',
+    href: 'https://hub.fegsegurogarantia.com/apolices.html',
+    icone: <><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></>,
   },
   {
-    rotulo: 'Sou parceiro',
     titulo: 'Portal do Parceiro',
-    texto: 'Para empresas parceiras da F&G.',
-    itens: ['Envie demandas e acompanhe cotações', 'Aprove minutas e baixe apólices', 'Consulte comissões e repasses'],
-    botao: 'Acessar o Portal do Parceiro',
-    href: PORTAL_PARCEIRO,
-    destaque: false,
+    para: 'Sou parceiro',
+    texto: 'Para empresas parceiras da F&G: demandas, cotações, minutas e repasses.',
+    href: 'https://hub.fegsegurogarantia.com/parceiros-login.html',
+    icone: <><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.6-3.4 3-5.2 6-5.2s5.4 1.8 6 5.2"/><circle cx="17" cy="9" r="2.4"/><path d="M16.5 14.9c2.3.3 3.9 1.9 4.5 4.6"/></>,
+  },
+  {
+    titulo: 'Portal do Corretor',
+    para: 'Sou da equipe F&G',
+    texto: 'Acesso interno da equipe da F&G Seguro Garantia.',
+    href: 'https://hub.fegsegurogarantia.com/',
+    icone: <><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></>,
   },
 ]
 
@@ -32,50 +31,45 @@ export default function AreaCliente() {
   return (
     <>
       <Helmet>
-        <title>Área do Cliente e Portal do Parceiro | F&G Seguro Garantia</title>
-        <meta name="description" content="Acesse as apólices, boletos e comprovantes da sua empresa na Área do Cliente da F&G Seguro Garantia, ou entre no Portal do Parceiro." />
+        <title>Fazer login | Área do Cliente, Portal do Parceiro e Portal do Corretor | F&G Seguro Garantia</title>
+        <meta name="description" content="Escolha em qual portal da F&G Seguro Garantia você quer entrar: Área do Cliente, Portal do Parceiro ou Portal do Corretor." />
         <link rel="canonical" href="https://fegsegurogarantia.com.br/area-do-cliente/" />
       </Helmet>
       <section className="pt-32 pb-20 bg-fg-bg min-h-screen">
         <div className="container">
-          <h1 className="text-4xl font-extrabold text-fg-navy mb-2">Acesse a sua área</h1>
-          <p className="text-gray-600 mb-10 max-w-2xl">Escolha por onde entrar. Cada acesso mostra só o que é seu.</p>
+          <h1 className="text-4xl font-extrabold text-fg-navy mb-2">Em qual portal você quer entrar?</h1>
+          <p className="text-gray-600 mb-10 max-w-2xl">Escolha o seu acesso. Cada portal mostra só o que é seu.</p>
 
-          <div className="grid gap-6 md:grid-cols-2">
-            {PORTAS.map(p => (
-              <div key={p.titulo}
-                className={`rounded-2xl p-8 lg:p-10 flex flex-col gap-5 border ${p.destaque
-                  ? 'bg-fg-navy text-white border-fg-navy'
-                  : 'bg-white text-fg-navy border-gray-200'}`}>
-                <p className={`text-sm font-semibold ${p.destaque ? 'text-fg-beige' : 'text-gray-500'}`}>{p.rotulo}</p>
-                <h2 className="text-3xl font-extrabold leading-tight">{p.titulo}</h2>
-                <p className={`text-base leading-relaxed ${p.destaque ? 'text-white/85' : 'text-gray-600'}`}>{p.texto}</p>
-                <ul className={`space-y-2 text-[15px] ${p.destaque ? 'text-white/90' : 'text-gray-700'}`}>
-                  {p.itens.map(i => (
-                    <li key={i} className="flex items-start gap-3">
-                      <span className="mt-2 w-1.5 h-1.5 rounded-full bg-fg-orange shrink-0" aria-hidden="true" />
-                      {i}
-                    </li>
-                  ))}
-                </ul>
-                <a href={p.href}
-                  className={`mt-auto inline-flex items-center justify-center min-h-[52px] px-6 rounded-xl font-semibold text-base transition-opacity hover:opacity-90 ${p.destaque
-                    ? 'bg-fg-orange text-white'
-                    : 'bg-fg-navy text-white'}`}>
-                  {p.botao}
-                </a>
-              </div>
+          <div className="grid gap-5 lg:grid-cols-3">
+            {PORTAIS.map(p => (
+              <a key={p.titulo} href={p.href}
+                className="group relative flex flex-col gap-4 rounded-2xl bg-white border border-gray-200 p-8 min-h-[280px]
+                           transition-all duration-200 ease-out motion-reduce:transition-none
+                           hover:-translate-y-1 hover:border-fg-navy hover:shadow-xl
+                           focus-visible:-translate-y-1 focus-visible:border-fg-navy focus-visible:shadow-xl">
+                <span className="w-16 h-16 rounded-2xl flex items-center justify-center bg-fg-navy/5 text-fg-navy
+                                 transition-colors duration-200 group-hover:bg-fg-navy group-hover:text-white
+                                 group-focus-visible:bg-fg-navy group-focus-visible:text-white">
+                  <svg className="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6"
+                    strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{p.icone}</svg>
+                </span>
+                <span className="text-sm font-semibold text-gray-500">{p.para}</span>
+                <span className="text-2xl font-extrabold text-fg-navy leading-tight -mt-2">{p.titulo}</span>
+                <span className="text-[15px] leading-relaxed text-gray-600">{p.texto}</span>
+                <span className="mt-auto inline-flex items-center gap-2 text-[15px] font-semibold text-fg-orange">
+                  Entrar
+                  <svg className="w-4 h-4 transition-transform duration-200 motion-reduce:transition-none group-hover:translate-x-1.5 group-focus-visible:translate-x-1.5"
+                    viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6"/>
+                  </svg>
+                </span>
+              </a>
             ))}
           </div>
 
-          <div className="mt-10 flex flex-wrap gap-x-8 gap-y-3 text-sm text-gray-600">
-            <p>Ainda não é cliente?{' '}
-              <a href={WA_URL} target="_blank" rel="noopener noreferrer" className="font-semibold text-fg-navy underline">Solicite uma cotação</a>
-            </p>
-            <p>É da equipe F&G?{' '}
-              <a href={HUB_EQUIPE} className="font-semibold text-fg-navy underline">Acessar o HUB</a>
-            </p>
-          </div>
+          <p className="mt-10 text-sm text-gray-600">Ainda não é cliente?{' '}
+            <a href={WA_URL} target="_blank" rel="noopener noreferrer" className="font-semibold text-fg-navy underline">Solicite uma cotação</a>
+          </p>
         </div>
       </section>
     </>
