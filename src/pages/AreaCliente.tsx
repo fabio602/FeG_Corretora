@@ -56,7 +56,7 @@ export default function AreaCliente() {
                 <span className="text-sm font-semibold text-gray-500">{p.para}</span>
                 <span className="text-2xl font-extrabold text-fg-navy leading-tight -mt-2">{p.titulo}</span>
                 <span className="text-[15px] leading-relaxed text-gray-600">{p.texto}</span>
-                <span className="mt-auto inline-flex items-center gap-2 text-[15px] font-semibold text-fg-orange">
+                <span className="mt-auto inline-flex items-center gap-2 text-[15px] font-semibold text-fg-bronze">
                   Entrar
                   <svg className="w-4 h-4 transition-transform duration-200 motion-reduce:transition-none group-hover:translate-x-1.5 group-focus-visible:translate-x-1.5"
                     viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">

@@ -1,3 +1,4 @@
+import Cta from './Cta'
 import { routePath } from '../data/routes'
 import { useState, useEffect, useRef } from 'react'
 import LogoHorizontal from './icons/LogoHorizontal'
@@ -216,7 +217,7 @@ export default function Navbar() {
                         <span className="block text-sm font-semibold text-fg-navy">{p.titulo}</span>
                         <span className="block text-[13px] text-gray-500">{p.desc}</span>
                       </span>
-                      <svg className="w-4 h-4 text-fg-orange shrink-0 opacity-0 -translate-x-2 transition-all duration-200 motion-reduce:transition-none
+                      <svg className="w-4 h-4 text-fg-bronze shrink-0 opacity-0 -translate-x-2 transition-all duration-200 motion-reduce:transition-none
                                       group-hover/item:opacity-100 group-hover/item:translate-x-0
                                       group-focus-visible/item:opacity-100 group-focus-visible/item:translate-x-0"
                         viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -227,10 +228,7 @@ export default function Navbar() {
                 </div>
               </div>
             </div>
-            <a href={WA_URL} target="_blank" rel="noopener noreferrer"
-              className="text-sm font-semibold px-4 py-2 bg-fg-orange text-white rounded-lg hover:opacity-90 transition-opacity">
-              Solicitar Cotação
-            </a>
+            <Cta href={WA_URL} target="_blank" rel="noopener noreferrer" compacto>Solicitar cotação</Cta>
           </div>
 
           {/* Hamburger */}
@@ -327,7 +325,7 @@ export default function Navbar() {
                              font-medium text-white/70 hover:text-white border-b border-white/5
                              last:border-0 active:opacity-70 transition-colors"
                 >
-                  <span className="w-1 h-1 rounded-full bg-fg-orange shrink-0" aria-hidden="true" />
+                  <span className="w-1 h-1 rounded-full bg-fg-bronze shrink-0" aria-hidden="true" />
                   {m.label}
                 </a>
               ))}
@@ -364,7 +362,7 @@ export default function Navbar() {
             rel="noopener noreferrer"
             onClick={() => setOpen(false)}
             className="flex items-center justify-center gap-3 w-full min-h-[56px] rounded-2xl
-                       bg-fg-orange text-white font-semibold text-[17px]
+                       bg-fg-bronze text-white font-semibold text-[17px]
                        active:opacity-80 transition-opacity"
           >
             <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">

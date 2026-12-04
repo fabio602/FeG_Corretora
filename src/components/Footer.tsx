@@ -19,7 +19,7 @@ export default function Footer() {
           </div>
 
           <div className="md:col-span-2">
-            <h3 className="font-semibold text-sm uppercase tracking-widest mb-4 text-fg-orange">Modalidades</h3>
+            <h3 className="font-semibold text-sm uppercase tracking-widest mb-4 text-fg-beige">Modalidades</h3>
             <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-2 text-sm text-blue-200">
               {MODALIDADES.map(m => (
                 <li key={m.slug}>
@@ -30,7 +30,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="font-semibold text-sm uppercase tracking-widest mb-4 text-fg-orange">Links</h3>
+            <h3 className="font-semibold text-sm uppercase tracking-widest mb-4 text-fg-beige">Links</h3>
             <ul className="space-y-2 text-sm text-blue-200">
               <li><Link to="/" className="hover:text-white transition-colors">Home</Link></li>
               <li><Link to={routePath('/perguntas-frequentes')} className="hover:text-white transition-colors">FAQ</Link></li>
@@ -40,7 +40,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <h3 className="font-semibold text-sm uppercase tracking-widest mb-4 text-fg-orange">Contato</h3>
+            <h3 className="font-semibold text-sm uppercase tracking-widest mb-4 text-fg-beige">Contato</h3>
             <ul className="space-y-3 text-sm text-blue-200">
               <li>
                 <a href={WA_URL} target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors flex items-center gap-2">

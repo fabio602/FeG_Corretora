@@ -1,3 +1,4 @@
+import Cta from '../components/Cta'
 import { StepIcon } from '../components/icons/SiteIcons'
 import { useState } from 'react'
 import { useLocation, Link } from 'react-router-dom'
@@ -20,7 +21,7 @@ export default function Modalidade() {
   if (!mod) return (
     <div className="pt-32 pb-20 text-center">
       <h1 className="text-2xl font-bold text-fg-navy">Página não encontrada</h1>
-      <Link to="/" className="text-fg-orange mt-4 inline-block">← Voltar para home</Link>
+      <Link to="/" className="text-fg-bronze mt-4 inline-block">← Voltar para home</Link>
     </div>
   )
 
@@ -41,22 +42,16 @@ export default function Modalidade() {
           <nav aria-label="Breadcrumb" className="text-xs text-gray-400 mb-6">
             <Link to="/">Home</Link> › <Link to="/#modalidades">Modalidades</Link> › <span>{mod.title}</span>
           </nav>
-          <span className="inline-block bg-fg-orange/10 text-fg-orange text-xs font-semibold px-3 py-1 rounded-full mb-4">{mod.badge}</span>
+          <span className="inline-block bg-fg-bronze/10 text-fg-bronze text-xs font-semibold px-3 py-1 rounded-full mb-4">{mod.badge}</span>
           <h1 className="text-3xl md:text-4xl font-extrabold text-fg-navy leading-tight mb-4">
-            {mod.heading} <span className="text-fg-orange">{mod.headingHighlight}</span>
+            {mod.heading} <span className="text-fg-bronze">{mod.headingHighlight}</span>
           </h1>
           <p className={`text-base text-gray-600 leading-relaxed mb-8 ${'pontos' in mod ? 'max-w-[72ch]' : ''}`}>{mod.fullDesc}</p>
           <div className="flex flex-wrap items-center gap-3">
             {'cta' in mod && mod.cta && (
-              <a href={mod.cta.href} target="_blank" rel="noopener noreferrer"
-                className="inline-block px-6 py-3 bg-fg-navy text-white font-bold rounded-lg hover:opacity-90 transition-opacity">
-                {mod.cta.texto} →
-              </a>
+              <Cta href={mod.cta.href} target="_blank" rel="noopener noreferrer" variante="navy">{mod.cta.texto}</Cta>
             )}
-            <a href={WA_URL} target="_blank" rel="noopener noreferrer"
-              className="inline-block px-6 py-3 bg-fg-orange text-white font-bold rounded-lg hover:bg-orange-700 transition-colors">
-              Solicitar análise gratuita →
-            </a>
+            <Cta href={WA_URL} target="_blank" rel="noopener noreferrer">Solicitar análise gratuita</Cta>
           </div>
         </div>
       </section>
@@ -90,7 +85,7 @@ export default function Modalidade() {
           <div className="grid sm:grid-cols-2 gap-4">
             {mod.benefits.map(b => (
               <div key={b} className="reveal fg-beneficio flex items-start gap-3 bg-fg-bg rounded-xl p-4">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E8572A" strokeWidth="2.5" className="mt-0.5 shrink-0" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8B5E3C" strokeWidth="2.5" className="mt-0.5 shrink-0" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
                 <span className="text-sm text-gray-700">{b}</span>
               </div>
             ))}
@@ -127,14 +122,14 @@ export default function Modalidade() {
                   className="w-full text-left px-5 py-4 flex justify-between items-center font-medium text-fg-navy text-sm"
                   aria-expanded={openFaq === i}>
                   {item.q}
-                  <span className="ml-4 text-fg-orange text-lg leading-none">{openFaq === i ? '−' : '+'}</span>
+                  <span className="ml-4 text-fg-bronze text-lg leading-none">{openFaq === i ? '−' : '+'}</span>
                 </button>
                 <div hidden={openFaq !== i} className="px-5 pb-4 text-sm text-gray-600 leading-relaxed">{item.a}</div>
               </div>
             ))}
           </div>
           <div className="mt-6 text-center">
-            <Link to="/perguntas-frequentes/" className="text-fg-orange font-semibold text-sm hover:underline">
+            <Link to="/perguntas-frequentes/" className="text-fg-bronze font-semibold text-sm hover:underline">
               Ver todas as perguntas →
             </Link>
           </div>
@@ -146,10 +141,7 @@ export default function Modalidade() {
         <div className="container max-w-xl">
           <h2 className="text-2xl font-bold mb-3">Pronto para emitir sua apólice?</h2>
           <p className="text-blue-200 mb-6 text-sm">Análise gratuita. Resposta em minutos pelo WhatsApp.</p>
-          <a href={WA_URL} target="_blank" rel="noopener noreferrer"
-            className="inline-block px-8 py-3 bg-fg-orange text-white font-bold rounded-lg hover:bg-orange-600 transition-colors">
-            Falar pelo WhatsApp →
-          </a>
+          <Cta href={WA_URL} target="_blank" rel="noopener noreferrer" variante="claro">Falar pelo WhatsApp</Cta>
         </div>
       </section>
     </>

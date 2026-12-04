@@ -1,3 +1,4 @@
+import Cta, { CtaMiolo } from '../components/Cta'
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
@@ -48,10 +49,7 @@ export default function ModalidadeNova({ mod }: { mod: Mod }) {
   const url = `https://fegsegurogarantia.com.br${mod.slug}`
 
   const BotaoWhatsApp = ({ texto, claro = false }: { texto: string; claro?: boolean }) => (
-    <a href={waHref} target="_blank" rel="noopener noreferrer"
-      className={`inline-flex items-center justify-center min-h-[48px] px-6 py-3 font-bold rounded-lg transition-colors text-center ${claro ? 'bg-white text-fg-navy hover:bg-gray-100' : 'bg-fg-orange text-white hover:bg-orange-700'}`}>
-      {texto}
-    </a>
+    <Cta href={waHref} target="_blank" rel="noopener noreferrer" variante={claro ? 'claro' : 'bronze'}>{texto}</Cta>
   )
 
   return (
@@ -72,16 +70,16 @@ export default function ModalidadeNova({ mod }: { mod: Mod }) {
             <nav aria-label="Breadcrumb" className="text-xs text-gray-500 mb-5">
               <Link to="/">Home</Link> › <Link to="/#modalidades">Modalidades</Link> › <span>{mod.title}</span>
             </nav>
-            <span className="inline-block bg-fg-orange/10 text-fg-orange text-xs font-semibold px-3 py-1 rounded-full mb-4">{p.sobretitulo}</span>
+            <span className="inline-block bg-fg-bronze/10 text-fg-bronze text-xs font-semibold px-3 py-1 rounded-full mb-4">{p.sobretitulo}</span>
             <h1 className="text-3xl md:text-5xl font-extrabold text-fg-navy leading-tight mb-5">
-              {p.titulo} <span className="text-fg-orange">{p.tituloDestaque}</span>
+              {p.titulo} <span className="text-fg-bronze">{p.tituloDestaque}</span>
             </h1>
             <p className="text-base md:text-lg text-gray-700 leading-relaxed mb-8 max-w-2xl">{p.subtitulo}</p>
             <div className="flex flex-col sm:flex-row gap-3 mb-4">
               <BotaoWhatsApp texto={p.ctaPrimario} />
               <a href={p.formularioHref}
-                className="inline-flex items-center justify-center min-h-[48px] px-6 py-3 font-semibold rounded-lg border-2 border-fg-navy text-fg-navy hover:bg-fg-navy hover:text-white transition-colors text-center">
-                Prefiro preencher um formulário
+                className="fg-btn fg-btn--contorno">
+                <CtaMiolo texto="Prefiro preencher um formulário" />
               </a>
             </div>
             <p className="text-sm text-gray-600">Quem responde é o Fábio, corretor dedicado a Seguro Garantia.</p>
@@ -120,7 +118,7 @@ export default function ModalidadeNova({ mod }: { mod: Mod }) {
           <div className={`grid sm:grid-cols-2 gap-4 ${beneficios.length === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-4'}`}>
             {beneficios.map(b => (
               <div key={b} className="flex items-start gap-3 bg-fg-bg rounded-xl p-5">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E8572A" strokeWidth="2.5" className="mt-0.5 shrink-0" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8B5E3C" strokeWidth="2.5" className="mt-0.5 shrink-0" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
                 <span className="text-sm md:text-base text-gray-800">{b}</span>
               </div>
             ))}
@@ -152,7 +150,7 @@ export default function ModalidadeNova({ mod }: { mod: Mod }) {
               alt="Fábio Lima, corretor da F&G Seguro Garantia" className="w-full max-w-sm mx-auto rounded-2xl object-cover" />
           </div>
           <div className="md:col-span-8">
-            <p className="text-xs font-semibold text-fg-orange uppercase tracking-wide mb-2">Quem vai te atender</p>
+            <p className="text-xs font-semibold text-fg-bronze uppercase tracking-wide mb-2">Quem vai te atender</p>
             <h2 className="text-2xl md:text-3xl font-bold text-fg-navy mb-4">Fábio Lima</h2>
             <p className="text-base text-gray-700 leading-relaxed mb-4">
               Administrador de formação e corretor dedicado exclusivamente a Seguro Garantia. Acompanho pessoalmente cada apólice, da leitura do documento até a entrega.
@@ -170,10 +168,10 @@ export default function ModalidadeNova({ mod }: { mod: Mod }) {
         <div className="container">
           <div className="flex flex-wrap items-end justify-between gap-4 mb-8">
             <div>
-              <p className="text-xs font-semibold text-fg-orange uppercase tracking-wide mb-2">Avaliações</p>
+              <p className="text-xs font-semibold text-fg-bronze uppercase tracking-wide mb-2">Avaliações</p>
               <h2 className="text-2xl md:text-3xl font-bold text-fg-navy">5,0 no Google <Estrelas /></h2>
             </div>
-            <a href={GOOGLE_REVIEWS_URL} target="_blank" rel="noopener noreferrer" className="text-fg-orange font-semibold text-sm hover:underline">
+            <a href={GOOGLE_REVIEWS_URL} target="_blank" rel="noopener noreferrer" className="text-fg-bronze font-semibold text-sm hover:underline">
               Ver todas no Google →
             </a>
           </div>
@@ -201,14 +199,14 @@ export default function ModalidadeNova({ mod }: { mod: Mod }) {
                   className="w-full text-left px-5 py-4 flex justify-between items-center font-medium text-fg-navy text-sm md:text-base min-h-[48px]"
                   aria-expanded={openFaq === i}>
                   {item.q}
-                  <span className="ml-4 text-fg-orange text-lg leading-none" aria-hidden="true">{openFaq === i ? '−' : '+'}</span>
+                  <span className="ml-4 text-fg-bronze text-lg leading-none" aria-hidden="true">{openFaq === i ? '−' : '+'}</span>
                 </button>
                 <div hidden={openFaq !== i} className="px-5 pb-4 text-sm text-gray-700 leading-relaxed">{item.a}</div>
               </div>
             ))}
           </div>
           <div className="mt-6">
-            <Link to="/perguntas-frequentes/" className="text-fg-orange font-semibold text-sm hover:underline">
+            <Link to="/perguntas-frequentes/" className="text-fg-bronze font-semibold text-sm hover:underline">
               Ver todas as perguntas →
             </Link>
           </div>
@@ -223,8 +221,8 @@ export default function ModalidadeNova({ mod }: { mod: Mod }) {
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <BotaoWhatsApp texto={p.ctaPrimario} claro />
             <a href={p.formularioHref}
-              className="inline-flex items-center justify-center min-h-[48px] px-6 py-3 font-semibold rounded-lg border-2 border-white text-white hover:bg-white hover:text-fg-navy transition-colors">
-              Prefiro preencher um formulário
+              className="fg-btn fg-btn--contorno-claro">
+              <CtaMiolo texto="Prefiro preencher um formulário" />
             </a>
           </div>
         </div>

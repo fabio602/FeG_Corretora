@@ -21,7 +21,7 @@ export default function FAQPage() {
                 <button onClick={() => setOpen(open === i ? null : i)} aria-expanded={open === i}
                   className="w-full text-left px-5 py-4 flex justify-between items-center font-medium text-fg-navy text-sm">
                   {item.q}
-                  <span className="ml-4 text-fg-orange text-xl leading-none shrink-0">{open === i ? '−' : '+'}</span>
+                  <span className="ml-4 text-fg-bronze text-xl leading-none shrink-0">{open === i ? '−' : '+'}</span>
                 </button>
                 <div hidden={open !== i} className="px-5 pb-5 text-sm text-gray-600 leading-relaxed">{item.a}</div>
               </div>
