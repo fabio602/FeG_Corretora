@@ -45,7 +45,7 @@ export default function Modalidade() {
           <h1 className="text-3xl md:text-4xl font-extrabold text-fg-navy leading-tight mb-4">
             {mod.heading} <span className="text-fg-orange">{mod.headingHighlight}</span>
           </h1>
-          <p className="text-base text-gray-600 leading-relaxed mb-8">{mod.fullDesc}</p>
+          <p className={`text-base text-gray-600 leading-relaxed mb-8 ${'pontos' in mod ? 'max-w-[72ch]' : ''}`}>{mod.fullDesc}</p>
           <div className="flex flex-wrap items-center gap-3">
             {'cta' in mod && mod.cta && (
               <a href={mod.cta.href} target="_blank" rel="noopener noreferrer"
@@ -60,6 +60,25 @@ export default function Modalidade() {
           </div>
         </div>
       </section>
+
+      {/* PONTOS: o texto longo quebrado em blocos curtos */}
+      {'pontos' in mod && mod.pontos && (
+        <section className="py-16 bg-white border-b border-gray-100">
+          <div className="container max-w-3xl">
+            <h2 className="text-2xl font-bold text-fg-navy mb-8">{mod.pontosTitulo}</h2>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {mod.pontos.map((p, i) => (
+                <div key={p.titulo} className="bg-fg-bg rounded-xl p-5">
+                  <div className="text-xs font-bold text-fg-orange mb-2 tabular-nums">{String(i + 1).padStart(2, '0')}</div>
+                  <h3 className="font-bold text-fg-navy mb-1.5">{p.titulo}</h3>
+                  <p className="text-sm text-gray-600 leading-relaxed">{p.texto}</p>
+                </div>
+              ))}
+            </div>
+            {mod.pontosNota && <p className="text-sm text-gray-500 leading-relaxed mt-6">{mod.pontosNota}</p>}
+          </div>
+        </section>
+      )}
 
       {/* BENEFÍCIOS */}
       <section className="py-16 bg-white">

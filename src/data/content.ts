@@ -324,7 +324,17 @@ export const MODALIDADES = [
     seoDesc: 'Seguro garantia de solvência trabalhista para serventias extrajudiciais, uma das garantias aceitas pelo art. 13 do Provimento CNJ 227/2026. F&G Corretora.',
     heading: 'Seguro Garantia para',
     headingHighlight: 'Cartórios',
-    fullDesc: 'O Provimento 227/2026 do CNJ obriga o titular da serventia extrajudicial a declarar todo ano, até 31 de março, o passivo trabalhista e a demonstrar que tem bens e direitos livres suficientes para cobri-lo. Quando os bens não alcançam o passivo, o titular é notificado e tem 60 dias para escolher um caminho: regularizar a solvência, indicando mais bens ou aportando recursos, ou apresentar garantia idônea no valor do déficit (art. 13). O seguro garantia de seguradora habilitada pela SUSEP é uma das duas garantias aceitas, ao lado da fiança bancária (art. 13, § 1º). A garantia precisa cobrir 100% do déficit e valer por pelo menos um ano, com renovação 30 dias antes do vencimento e atualização anual (art. 13, § 2º), e é liberada quando uma nova declaração mostra que os bens voltaram a cobrir o passivo (art. 13, § 3º). A regra não alcança as serventias da Classe 1 do Provimento 213/2026 nem as que estão sob interinidade (art. 19). A F&G cuida do questionário de risco, da cotação com as seguradoras e da emissão; a aceitação depende da análise de risco e de crédito de cada seguradora.',
+    fullDesc: 'O Provimento 227/2026 do CNJ obriga o titular da serventia extrajudicial a declarar todo ano o passivo trabalhista e a mostrar que tem bens livres para cobri-lo. Quando falta, o seguro garantia é uma das formas aceitas de cobrir o déficit.',
+    pontosTitulo: 'O que diz o Provimento',
+    pontos: [
+      { titulo: 'Declaração todo ano', texto: 'Até 31 de março o titular declara o passivo trabalhista e os bens e direitos livres que tem para cobri-lo.' },
+      { titulo: '60 dias se houver déficit', texto: 'Quando os bens não alcançam o passivo, o titular é notificado e escolhe: regularizar a solvência, com mais bens ou aporte, ou apresentar garantia no valor do déficit (art. 13).' },
+      { titulo: 'Duas garantias aceitas', texto: 'Seguro garantia de seguradora habilitada pela SUSEP ou fiança bancária (art. 13, § 1º).' },
+      { titulo: '100% do déficit, por um ano ou mais', texto: 'A garantia é renovada 30 dias antes do vencimento e atualizada todo ano (art. 13, § 2º).' },
+      { titulo: 'Quando é liberada', texto: 'Quando uma nova declaração mostra que os bens voltaram a cobrir o passivo (art. 13, § 3º).' },
+      { titulo: 'Quem fica de fora', texto: 'Serventias da Classe 1 do Provimento 213/2026 e as que estão sob interinidade (art. 19).' },
+    ],
+    pontosNota: 'A F&G cuida do questionário de risco, da cotação com as seguradoras e da emissão. A aceitação depende da análise de risco e de crédito de cada seguradora.',
     benefits: ['Garantia aceita pelo art. 13 do Provimento CNJ 227/2026', 'Cobre 100% do déficit apurado', 'Alternativa a indicar mais bens ou aportar recursos próprios', 'Não consome limite de crédito no banco, ao contrário da fiança', 'Valor atualizado todo ano, junto com a nova declaração', 'Questionário online em cerca de 15 minutos'],
     steps: [
       { icon: '📋', title: 'Responda o questionário', desc: 'Dados da serventia, quadro de empregados e indicadores financeiros. Os documentos podem ser enviados depois.' },
