@@ -11,14 +11,17 @@ import { routePath } from '../data/routes'
 type Mod = { slug: string; title: string; badge?: string; desc: string }
 type Detalhe = { quando: string; quanto: string; vigencia: string }
 
-const FOTO: Record<string, string> = {
-  'execucao-contrato': 'construction', licitante: 'carimbo', locaticia: 'blueprint',
-  judicial: 'justice', 'judicial-trabalhista': 'handshake', adicional: 'cranes',
-  energia: 'welder', aduaneiro: 'bridge', loteamento: 'blueprint',
-  'adiantamento-pagamento': 'calc', 'trabalhista-previdenciario': 'cleaner', cartorios: 'carimbo',
-}
+/* Uma foto por modalidade, em public/modalidades/<slug>.webp (1600 px de largura). */
+const COM_FOTO = new Set([
+  'execucao-contrato', 'licitante', 'locaticia', 'judicial', 'judicial-trabalhista', 'adicional',
+  'energia', 'aduaneiro', 'loteamento', 'adiantamento-pagamento', 'trabalhista-previdenciario', 'cartorios',
+])
+// Fotos em que o assunto fica no alto do quadro: o corte largo ancora pelo topo.
+const FOCO: Record<string, string> = { 'trabalhista-previdenciario': 'center 22%' }
+const chave = (slug: string) => slug.replace(/^\/seguro-garantia-|\/$/g, '')
 const foto = (slug: string) =>
-  `/hero/hero-${FOTO[slug.replace(/^\/seguro-garantia-|\/$/g, '')] ?? 'construction'}.webp`
+  `/modalidades/${COM_FOTO.has(chave(slug)) ? chave(slug) : 'execucao-contrato'}.webp`
+const foco = (slug: string) => ({ objectPosition: FOCO[chave(slug)] ?? 'center' })
 
 const telaLarga = () => window.matchMedia('(min-width: 1024px)').matches
 const temMouse = () => window.matchMedia('(hover: hover)').matches
@@ -90,7 +93,7 @@ export default function IndiceModalidades(
                   </button>
                   {aberta && (
                     <div className="fg-idx-movel">
-                      <img src={foto(m.slug)} alt="" loading="lazy" width="682" height="454" />
+                      <img src={foto(m.slug)} style={foco(m.slug)} alt="" loading="lazy" width="1600" height="1067" />
                       {d && <Detalhes d={d} />}
                       <Acoes m={m} waUrl={waUrl} />
                     </div>
@@ -102,7 +105,7 @@ export default function IndiceModalidades(
 
           <aside className="fg-idx-painel" aria-live="polite">
             <div className="fg-idx-fotobox">
-              <img key={ativa.slug} className="fg-idx-foto" src={foto(ativa.slug)} alt="" loading="lazy" />
+              <img key={ativa.slug} className="fg-idx-foto" src={foto(ativa.slug)} style={foco(ativa.slug)} alt="" loading="lazy" />
               <span className="fg-idx-num" aria-hidden="true">{String(nAtiva).padStart(2, '0')}</span>
             </div>
             {ativa.badge && <p className="fg-idx-selo fg-idx-selo--painel">{ativa.badge}</p>}
