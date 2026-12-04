@@ -133,3 +133,16 @@ h1, h2, h3, h4 {
   -webkit-mask-image:radial-gradient(circle var(--s) at 0% 100%,transparent 0 99%,#000 99%);
   mask-image:radial-gradient(circle var(--s) at 0% 100%,transparent 0 99%,#000 99%)}
 @media (min-width:768px){.fg-faixa-wedge{--s:8rem}}
+
+/* Páginas de modalidade: blocos com resposta ao mouse */
+.fg-ponto{position:relative;height:100%;background:#F9F9F7;border:1px solid transparent;border-radius:.75rem;padding:1.25rem;overflow:hidden;transition:transform .3s cubic-bezier(.22,.61,.36,1),background .3s ease,border-color .3s ease,box-shadow .3s ease}
+.fg-ponto-topo{position:absolute;left:0;top:0;width:100%;height:3px;background:#E8572A;transform:scaleX(0);transform-origin:left;transition:transform .4s cubic-bezier(.22,.61,.36,1)}
+.fg-ponto-n{font-size:.75rem;font-weight:700;color:#E8572A;margin-bottom:.5rem;font-variant-numeric:tabular-nums;transition:transform .3s cubic-bezier(.22,.61,.36,1)}
+.fg-ponto:hover{background:#fff;border-color:rgba(28,58,94,.16);box-shadow:0 10px 28px -14px rgba(28,58,94,.35);transform:translateY(-3px)}
+.fg-ponto:hover .fg-ponto-topo{transform:scaleX(1)}
+.fg-ponto:hover .fg-ponto-n{transform:translateX(3px)}
+.fg-beneficio{transition:opacity .75s cubic-bezier(.22,.61,.36,1),transform .75s cubic-bezier(.22,.61,.36,1),background .25s ease}
+.fg-beneficio:hover{background:#F3EFE9}
+.fg-passo{transition:transform .3s cubic-bezier(.22,.61,.36,1),box-shadow .3s ease}
+.fg-passo:hover{transform:translateY(-4px);box-shadow:0 14px 30px -16px rgba(28,58,94,.4)}
+@media (prefers-reduced-motion:reduce){.fg-ponto,.fg-ponto-topo,.fg-ponto-n,.fg-passo{transition:none}.fg-ponto:hover,.fg-passo:hover{transform:none}}

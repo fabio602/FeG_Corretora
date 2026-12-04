@@ -68,10 +68,13 @@ export default function Modalidade() {
             <h2 className="text-2xl font-bold text-fg-navy mb-8">{mod.pontosTitulo}</h2>
             <div className={`grid sm:grid-cols-2 gap-4 ${mod.pontos.length === 4 ? 'lg:grid-cols-4' : 'lg:grid-cols-3'}`}>
               {mod.pontos.map((p, i) => (
-                <div key={p.titulo} className="bg-fg-bg rounded-xl p-5">
-                  <div className="text-xs font-bold text-fg-orange mb-2 tabular-nums">{String(i + 1).padStart(2, '0')}</div>
-                  <h3 className="font-bold text-fg-navy mb-1.5">{p.titulo}</h3>
-                  <p className="text-sm text-gray-600 leading-relaxed">{p.texto}</p>
+                <div key={p.titulo} className="reveal" style={{ transitionDelay: `${i * 80}ms` }}>
+                  <div className="fg-ponto">
+                    <span className="fg-ponto-topo" aria-hidden="true" />
+                    <div className="fg-ponto-n">{String(i + 1).padStart(2, '0')}</div>
+                    <h3 className="font-bold text-fg-navy mb-1.5">{p.titulo}</h3>
+                    <p className="text-sm text-gray-600 leading-relaxed">{p.texto}</p>
+                  </div>
                 </div>
               ))}
             </div>
@@ -86,7 +89,7 @@ export default function Modalidade() {
           <h2 className="text-2xl font-bold text-fg-navy mb-8">Por que escolher o Seguro Garantia?</h2>
           <div className="grid sm:grid-cols-2 gap-4">
             {mod.benefits.map(b => (
-              <div key={b} className="flex items-start gap-3 bg-fg-bg rounded-xl p-4">
+              <div key={b} className="reveal fg-beneficio flex items-start gap-3 bg-fg-bg rounded-xl p-4">
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E8572A" strokeWidth="2.5" className="mt-0.5 shrink-0" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
                 <span className="text-sm text-gray-700">{b}</span>
               </div>
@@ -101,10 +104,12 @@ export default function Modalidade() {
           <h2 className="text-2xl font-bold text-fg-navy mb-8">Como funciona</h2>
           <div className="grid sm:grid-cols-3 gap-6">
             {mod.steps.map((s, i) => (
-              <div key={i} className="bg-white rounded-2xl p-6 text-center shadow-sm">
+              <div key={i} className="reveal" style={{ transitionDelay: `${i * 100}ms` }}>
+              <div className="fg-passo bg-white rounded-2xl p-6 text-center shadow-sm h-full">
                 <div className="flex justify-center mb-3"><StepIcon emoji={s.icon} className="w-7 h-7 text-fg-navy" /></div>
                 <h3 className="font-bold text-fg-navy text-sm mb-2">{s.title}</h3>
                 <p className="text-xs text-gray-600 leading-relaxed">{s.desc}</p>
+              </div>
               </div>
             ))}
           </div>
