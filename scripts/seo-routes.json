@@ -133,5 +133,14 @@
     "og_title": "Cobertura de Obrigações Trabalhistas e Previdenciárias",
     "og_description": "Cobertura adicional do Seguro Garantia para verbas trabalhistas e previdenciárias. Lei 14.133/2021, art. 121, § 3º. F&G Corretora.",
     "og_image": "https://fegsegurogarantia.com.br/logo-shield.webp"
+  },
+  "area-do-cliente": {
+    "slug": "area-do-cliente",
+    "title": "Área do Cliente e Portal do Parceiro | F&G Seguro Garantia",
+    "description": "Acesse as apólices, boletos e comprovantes da sua empresa na Área do Cliente da F&G Seguro Garantia, ou entre no Portal do Parceiro.",
+    "canonical": "https://fegsegurogarantia.com.br/area-do-cliente/",
+    "og_title": "Área do Cliente | F&G Seguro Garantia",
+    "og_description": "Apólices, boletos e comprovantes da sua empresa em um só lugar. Parceiros entram pelo Portal do Parceiro.",
+    "og_image": "https://fegsegurogarantia.com.br/logo-shield.webp"
   }
 }

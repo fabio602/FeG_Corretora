@@ -14,6 +14,7 @@ const FAQPage      = lazy(() => import('./pages/FAQ'))
 const Blog         = lazy(() => import('./pages/Blog'))
 const BlogArticle  = lazy(() => import('./pages/BlogArticle'))
 const Cyber        = lazy(() => import('./pages/SeguroCyber'))
+const AreaCliente  = lazy(() => import('./pages/AreaCliente'))
 
 function Spinner() {
   return (
@@ -58,6 +59,7 @@ function AppInner() {
             <Route path="/blog/" element={<Blog />} />
             <Route path="/blog/:slug/" element={<BlogArticle />} />
             <Route path="/seguro-cyber/" element={<Cyber />} />
+            <Route path="/area-do-cliente/" element={<AreaCliente />} />
 
             {/* Modalidades — geradas a partir de MODALIDADES: acrescentar uma
                 modalidade em src/data/content.ts ja cria a rota, sem mexer aqui. */}
