@@ -186,7 +186,7 @@
 
   // ── Links no rodapé (ou botão flutuante discreto se a página não tiver rodapé) ──
   function linksRodape() {
-    if (document.querySelector('.fgck-foot')) return true;
+    if (document.querySelector('.fgck-foot,[data-fgck-foot]')) return true;
     var f = document.querySelector('footer');
     if (!f) return false;
     var d = document.createElement('div');
@@ -200,7 +200,7 @@
   }
 
   function botaoFlutuante() {
-    if (document.querySelector('.fgck-flt') || document.querySelector('.fgck-foot')) return;
+    if (document.querySelector('.fgck-flt') || document.querySelector('.fgck-foot,[data-fgck-foot]')) return;
     css();
     var b = document.createElement('button');
     b.type = 'button';
@@ -221,7 +221,7 @@
     linksRodape();
     new MutationObserver(function () { linksRodape(); })
       .observe(document.body, { childList: true, subtree: true });
-    setTimeout(function () { if (!document.querySelector('.fgck-foot')) botaoFlutuante(); }, 6000);
+    setTimeout(function () { if (!document.querySelector('.fgck-foot,[data-fgck-foot]')) botaoFlutuante(); }, 6000);
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar);
