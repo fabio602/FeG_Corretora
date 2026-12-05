@@ -186,7 +186,8 @@
     .newsletter-inner{max-width:520px;margin:0 auto;text-align:center;padding:0 24px;}
     .newsletter-title{font-family:'Source Serif 4',Georgia,serif;font-size:clamp(22px,3vw,28px);font-weight:700;color:var(--navy);margin-bottom:10px;}
     .newsletter-sub{font-size:15px;color:var(--muted);margin-bottom:24px;}
-    .newsletter-form{display:flex;gap:10px;}
+    .newsletter-form{display:flex;flex-direction:column;gap:10px;}
+    .newsletter-form .nl-lgpd input{flex:none;width:18px;height:18px;padding:0;}
     .newsletter-form input{flex:1;padding:13px 16px;border:1px solid var(--border);border-radius:8px;font-size:15px;outline:none;font-family:'IBM Plex Sans',system-ui,sans-serif;}
     .newsletter-form input:focus{border-color:var(--navy);}
     .newsletter-form button{background:var(--orange);color:#fff;font-weight:600;font-size:14px;padding:13px 22px;border:none;border-radius:8px;cursor:pointer;white-space:nowrap;font-family:'IBM Plex Sans',system-ui,sans-serif;}
@@ -208,7 +209,9 @@
 
     /* RESPONSIVE */
     @media(max-width:1024px){
-      .article-layout{grid-template-columns:1fr;}
+      /* minmax(0,1fr): com 1fr puro, uma tabela larga alargava a coluna e o texto saía da tela */
+      .article-layout{grid-template-columns:minmax(0,1fr);}
+      .article-layout>*{min-width:0;}
       .article-sidebar{display:none;} /* sidebar moves below on tablet - show it */
       .article-sidebar{display:block;}
       .sidebar-sticky{position:static;}
@@ -218,7 +221,8 @@
       .cover-wrap{padding:0 16px;}
       .article-layout{padding:40px 16px 60px;gap:40px;}
       .related-grid{grid-template-columns:1fr;}
-      .newsletter-form{flex-direction:column;}
+      .article-body table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;}
+      .article-body{overflow-wrap:break-word;}
       .footer-inner{grid-template-columns:1fr;}
       .back-top{display:none!important;}
     }
