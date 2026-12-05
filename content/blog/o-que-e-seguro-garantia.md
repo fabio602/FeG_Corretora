@@ -15,7 +15,7 @@ faq:
   - q: "Seguro Garantia e fiança bancária são a mesma coisa?"
     a: "Não. As duas servem para garantir compromissos, mas a fiança é emitida por banco, consome o limite de crédito da empresa e costuma custar mais. O Seguro Garantia é emitido por seguradora, não compromete o crédito bancário e tem custo geralmente menor."
   - q: "Qualquer empresa pode contratar?"
-    a: "Sim, desde que aprovada na análise de crédito da seguradora. Empresas com finanças organizadas, mesmo pequenas, conseguem limites. A análise é gratuita e não gera compromisso."
+    a: "Sim, desde que aprovada na análise de crédito da seguradora. Empresas com finanças organizadas, mesmo pequenas, conseguem limites. A análise não gera compromisso."
   - q: "O Seguro Garantia devolve o dinheiro se nada acontecer?"
     a: "Não há dinheiro a devolver, porque nada foi imobilizado. A empresa paga só o prêmio (o custo do seguro), e é exatamente essa a vantagem sobre a caução em dinheiro."
 cta_titulo: "Serve para o seu caso?"
@@ -153,7 +153,7 @@ cta_texto: "Envie seu edital, contrato ou o número do processo no WhatsApp e re
 
 <details>
 <summary>Qualquer empresa pode contratar?</summary>
-<div class="faq-body"><p>Sim, desde que aprovada na análise de crédito da seguradora. Empresas com finanças organizadas, mesmo pequenas, conseguem limites. A análise é gratuita e não gera compromisso.</p></div>
+<div class="faq-body"><p>Sim, desde que aprovada na análise de crédito da seguradora. Empresas com finanças organizadas, mesmo pequenas, conseguem limites. A análise não gera compromisso.</p></div>
 </details>
 
 <details>

@@ -255,7 +255,7 @@ O adiantamento deixa de ser um favor que você pede e passa a ser uma condição
 
 Se o seu próximo contrato depende de dinheiro para começar, converse sobre a garantia antes de sentar com o cliente. Com a cotação em mãos, você negocia o adiantamento com muito mais segurança.
 
-A F&G é uma corretora registrada na SUSEP, dedicada exclusivamente ao Seguro Garantia, e trabalha com mais de 25 seguradoras. Conheça também a nossa página de [Seguro Garantia de Adiantamento de Pagamento](/seguro-garantia-adiantamento-pagamento/) ou mande o contrato pelo WhatsApp: a análise é gratuita.
+A F&G é uma corretora registrada na SUSEP, dedicada exclusivamente ao Seguro Garantia, e trabalha com mais de 25 seguradoras. Conheça também a nossa página de [Seguro Garantia de Adiantamento de Pagamento](/seguro-garantia-adiantamento-pagamento/) ou mande o contrato pelo WhatsApp para cotar.
 
 <script>
 (function(){

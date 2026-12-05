@@ -101,4 +101,4 @@ Trabalhamos com um painel de mais de 25 seguradoras e nem todas atuam no segment
 
 Nosso trabalho é ler o seu CCVE, levantar os parâmetros exigidos, montar o dossiê de crédito da empresa uma única vez e disputar a cotação entre as seguradoras certas para o seu perfil. Com a documentação completa, a análise de crédito costuma sair em 1 a 3 dias úteis, e a emissão acompanha o prazo que o seu contrato exige.
 
-Se você ainda está conhecendo o produto, comece pelo nosso guia [O que é Seguro Garantia](/blog/o-que-e-seguro-garantia/). Se o contrato já está na mesa, manda pra gente que a análise é gratuita.
+Se você ainda está conhecendo o produto, comece pelo nosso guia [O que é Seguro Garantia](/blog/o-que-e-seguro-garantia/). Se o contrato já está na mesa, manda pra gente que a gente cota.
