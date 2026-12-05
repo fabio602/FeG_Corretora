@@ -269,10 +269,10 @@ export default function Home() {
     <>
       <Helmet>
         <title>Seguro Garantia | Emissão em até 2h | F&G Corretora Boituva SP</title>
-        <meta name="description" content="Corretora de Seguro Garantia para licitações, contratos e processos judiciais. Cotação com várias seguradoras e atendimento em todo o Brasil. Boituva, SP." />
+        <meta name="description" content="Corretora especializada em Seguro Garantia para licitações e contratos. Analisamos o edital e emitimos a apólice em até 2 horas. Boituva, SP. Atendemos todo o Brasil." />
         <link rel="canonical" href="https://fegsegurogarantia.com.br/" />
         <meta property="og:title" content="Seguro Garantia | Emissão em até 2h | F&G Corretora" />
-        <meta property="og:description" content="Corretora de Seguro Garantia para licitações, contratos e processos judiciais. Cotação com várias seguradoras e atendimento em todo o Brasil. Boituva, SP." />
+        <meta property="og:description" content="Corretora especializada em Seguro Garantia. Emissão em até 2 horas. Atendemos todo o Brasil." />
         <meta property="og:url" content="https://fegsegurogarantia.com.br/" />
         <meta property="og:type" content="website" />
       </Helmet>
