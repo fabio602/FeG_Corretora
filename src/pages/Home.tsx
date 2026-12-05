@@ -344,7 +344,7 @@ export default function Home() {
         <div className="relative container">
           <div className="max-w-2xl reveal py-20 md:py-28">
             <h2 className="text-white mb-4">
-              A garantia que o edital exige, sem tirar dinheiro do seu caixa.
+              O Seguro Garantia é a melhor solução financeira para atender às exigências de garantia.
             </h2>
             <p className="text-blue-100 leading-relaxed prose-limit">
               Analisamos a exigência, cotamos com mais de 25 seguradoras e emitimos a apólice em até 2 horas.
