@@ -21,6 +21,14 @@ export type PaginaModalidade = {
   tituloBeneficios: string
   beneficios?: string[]   // quando ausente, usa os benefits da modalidade
   prazo?: { valor: string; frase: string }   // padrão: até 2h / Emissão em até 2 horas.
+  guia?: {   // seção educativa opcional (só aparece nas modalidades que a definem)
+    sobretitulo: string
+    titulo: string
+    intro: string
+    blocos: { titulo: string; texto: string }[]
+    exemplo?: { titulo: string; texto: string }
+    nota?: string
+  }
   passos: Passo[]
   faq: Pergunta[]
   ctaFinal: string
@@ -187,8 +195,34 @@ export default function ModalidadeNova({ mod }: { mod: Mod }) {
         </div>
       </section>
 
+      {/* GUIA EDUCATIVO (opcional) */}
+      {p.guia && (
+        <section id="guia" className="py-14 bg-white">
+          <div className="container">
+            <p className="text-xs font-semibold text-fg-bronze uppercase tracking-wide mb-2">{p.guia.sobretitulo}</p>
+            <h2 className="fg-h2 text-fg-navy mb-3">{p.guia.titulo}</h2>
+            <p className="text-base text-gray-700 leading-relaxed mb-8 max-w-2xl">{p.guia.intro}</p>
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {p.guia.blocos.map(b => (
+                <div key={b.titulo} className="bg-fg-bg rounded-2xl p-6">
+                  <h3 className="font-bold text-fg-navy text-lg mb-2">{b.titulo}</h3>
+                  <p className="text-sm text-gray-700 leading-relaxed">{b.texto}</p>
+                </div>
+              ))}
+            </div>
+            {p.guia.exemplo && (
+              <div className="mt-6 bg-fg-bg rounded-xl p-5">
+                <h3 className="font-bold text-fg-navy mb-2">{p.guia.exemplo.titulo}</h3>
+                <p className="text-sm text-gray-700 leading-relaxed">{p.guia.exemplo.texto}</p>
+              </div>
+            )}
+            {p.guia.nota && <p className="text-xs text-gray-500 mt-4">{p.guia.nota}</p>}
+          </div>
+        </section>
+      )}
+
       {/* PERGUNTAS FREQUENTES */}
-      <section className="py-14 bg-white">
+      <section className={`py-14 ${p.guia ? 'bg-fg-bg' : 'bg-white'}`}>
         <div className="container">
           <h2 className="fg-h2 text-fg-navy mb-2">Perguntas frequentes</h2>
           <p className="text-sm text-gray-600 mb-8">Não achou sua dúvida? Me chama no WhatsApp.</p>

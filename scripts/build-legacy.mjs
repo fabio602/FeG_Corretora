@@ -65,7 +65,7 @@ mkdirSync(join(DIST, 'assets'), { recursive: true })
 
 // ── 2. Copia bundle antigo ──────────────────────────────────────────────────
 console.log('📦 Copiando bundle legado…')
-copyFileSync(join(LEGACY, 'assets', 'index-DyjBbyok.js'),  join(DIST, 'assets', 'index-DyjBbyok.js'))
+copyFileSync(join(LEGACY, 'assets', 'index-Byf_DC5l.js'),  join(DIST, 'assets', 'index-Byf_DC5l.js'))
 copyFileSync(join(LEGACY, 'assets', 'index-BxIZkJ0N.css'), join(DIST, 'assets', 'index-BxIZkJ0N.css'))
 
 // ── 3. Copia scripts de injeção ─────────────────────────────────────────────
@@ -111,7 +111,7 @@ const routes = JSON.parse(readFileSync(join(__dirname, 'seo-routes.json'), 'utf-
 // scroll-top.js, hero-v4.js, reviews.js e ui-fixes.js sairam daqui:
 // os arquivos nao existem no repositorio e davam 404 em toda pagina interna.
 // O bundle React ja faz o que eles faziam (ScrollToTop, carrossel de avaliacoes).
-const ASSET_BLOCK = `  <script type="module" crossorigin src="/assets/index-DyjBbyok.js"></script>
+const ASSET_BLOCK = `  <script type="module" crossorigin src="/assets/index-Byf_DC5l.js"></script>
   <link rel="preload" as="style" href="/assets/index-BxIZkJ0N.css">
   <link rel="stylesheet" crossorigin href="/assets/index-BxIZkJ0N.css">`
 
@@ -420,6 +420,11 @@ const MODALITY_FAQS = {
     { q: 'E se eu ganhar a licitação?', a: 'A garantia de proposta encerra ali. Para assinar o contrato, normalmente é exigida uma nova apólice, a garantia de execução, e eu cuido dela também.' },
     { q: 'Quanto custa?', a: 'Depende do perfil da sua empresa, do valor e do prazo. Por isso a cotação é feita com várias seguradoras, para achar a melhor taxa para o seu caso.' },
     { q: 'Minha empresa nunca fez Seguro Garantia. Consigo?', a: 'Na maioria dos casos, sim. A primeira apólice exige um cadastro na seguradora, e eu te guio nos documentos.' },
+    { q: 'A garantia de proposta é obrigatória em toda licitação?', a: 'Não. A Lei 14.133/21 (art. 58) permite que o órgão exija a garantia de proposta, mas é o edital que define se ela será pedida. Se o seu edital não exigir, não há apólice para emitir nessa fase.' },
+    { q: 'Quais formas de garantia a lei aceita?', a: 'A garantia de proposta pode ser prestada nas formas do art. 96, § 1º da Lei 14.133/21: caução em dinheiro ou títulos da dívida pública, seguro garantia, fiança bancária ou título de capitalização. Eu cuido da opção por seguro garantia.' },
+    { q: 'Quando a garantia de proposta é devolvida?', a: 'A lei prevê a devolução aos licitantes em 10 dias úteis, contados da assinatura do contrato ou da declaração de que a licitação fracassou (art. 58, § 2º). No seguro garantia, a apólice tem a sua própria vigência, e eu confiro no edital qual é a exigida.' },
+    { q: 'E se eu ganhar e não assinar o contrato?', a: 'A lei prevê que a recusa em assinar o contrato, ou a não apresentação dos documentos exigidos para contratar, implica a execução do valor integral da garantia de proposta (art. 58, § 3º). Por isso vale conferir os documentos exigidos antes da sessão.' },
+    { q: 'Garantia de proposta e garantia de execução são a mesma coisa?', a: 'Não. A garantia de proposta vale durante a licitação e tem limite de 1% do valor estimado. A garantia de execução é a do contrato, exigida quando prevista no edital, e a lei a limita a 5% do valor inicial do contrato, podendo chegar a 10% com justificativa técnica e de riscos (art. 98). São apólices diferentes.' },
   ],
   // Mesmas perguntas visíveis na página (pagina.faq da Execução em content.ts)
   'seguro-garantia-execucao-contrato': [
