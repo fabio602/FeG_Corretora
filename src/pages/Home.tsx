@@ -13,7 +13,8 @@ const STATS = [
   { to: 2,   suffix: 'h',            label: 'Para emitir a apólice' },
   { to: 25,  suffix: '+',            label: 'Seguradoras parceiras' },
   { to: 100, prefix: 'R$', suffix: 'M+', label: 'Volume já garantido' },
-  { to: 5,   decimals: 1, suffix: ' ★',  label: '24 avaliações Google' },
+  // No celular a nota do Google já aparece logo abaixo do botão do início
+  { to: 5,   decimals: 1, suffix: ' ★',  label: '24 avaliações Google', soDesk: true },
 ]
 
 const REVIEWS = [
@@ -279,7 +280,7 @@ export default function Home() {
       {/* HERO: foto de obra em movimento (ver HeroCena.tsx) */}
       <HeroCena>
         <div className="container">
-          <div className="fg-cena-selo">
+          <div className="fg-cena-selo fg-so-desk">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
             Registrada na SUSEP · Emissão em até 2h
           </div>
@@ -288,8 +289,9 @@ export default function Home() {
             <em>travar caixa</em>
           </h1>
           <p className="fg-cena-p">
-            Analisamos o edital ou termo de contrato, estruturamos a garantia contratual exigida pelo órgão público e emitimos a apólice em até 2 horas.{' '}
-            <span className="fg-so-desk">Atendemos construtoras, fornecedores e prestadores de serviço em contratações públicas em todo o Brasil.</span>
+            {/* No celular o texto é curto; o completo fica para telas maiores */}
+            <span className="fg-so-cel">Analisamos o edital ou o contrato e emitimos a apólice em até 2 horas.</span>
+            <span className="fg-so-desk">Analisamos o edital ou termo de contrato, estruturamos a garantia contratual exigida pelo órgão público e emitimos a apólice em até 2 horas.{' '}Atendemos construtoras, fornecedores e prestadores de serviço em contratações públicas em todo o Brasil.</span>
           </p>
           <div className="fg-cena-acoes">
             <Cta href={WA_URL} target="_blank" rel="noopener noreferrer">Solicitar análise gratuita</Cta>
@@ -299,7 +301,7 @@ export default function Home() {
             </a>
             <a href="#como-funciona"
                   onClick={e => { e.preventDefault(); document.getElementById('como-funciona')?.scrollIntoView({behavior:'smooth'}) }}
-                  className="fg-btn fg-btn--contorno-claro fg-cena-como">
+                  className="fg-btn fg-btn--contorno-claro fg-cena-como fg-so-desk">
                   <CtaMiolo texto="Como funciona" />
                 </a>
           </div>
@@ -315,7 +317,7 @@ export default function Home() {
       <div className="w-full bg-fg-navy">
         <div className="fg-stats flex divide-x divide-white/10">
           {STATS.map(s => (
-            <div key={s.label} className="flex-1 py-5 px-4 text-center">
+            <div key={s.label} className={`flex-1 py-5 px-4 text-center${s.soDesk ? ' fg-so-desk' : ''}`}>
               <div className="text-xl font-bold leading-none tabular-nums" style={{color:'#EAC8AC'}}>
                 <CountUp to={s.to} decimals={s.decimals} prefix={s.prefix} suffix={s.suffix} />
               </div>
