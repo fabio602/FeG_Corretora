@@ -12,7 +12,7 @@ author: "Fábio Lima"
 keywords: "garantia de proposta, lei 14133, licitação, seguro garantia proposta, artigo 58"
 lead: "Se o edital da sua licitação exige garantia de proposta e você ainda não sabe qual modalidade escolher nem quanto vai custar, este artigo responde essas perguntas com base no artigo 58 da Lei 14.133/2021."
 cta_titulo: "Precisa de garantia de proposta com prazo apertado?"
-cta_texto: "A F&G emite Seguro Garantia de Proposta em até 2 horas. Envie o edital no WhatsApp e receba a análise gratuita em minutos."
+cta_texto: "A F&G emite Seguro Garantia de Proposta em até 2 horas. Envie o edital no WhatsApp e receba a cotação em minutos."
 faq:
   - q: "A garantia de proposta é obrigatória em todas as licitações?"
     a: "Não. O artigo 58 da Lei 14.133/2021 autoriza, mas não obriga, a exigência. A decisão cabe ao órgão licitante, que deve justificar no edital."
