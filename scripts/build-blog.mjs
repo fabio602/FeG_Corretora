@@ -704,10 +704,11 @@ function buildBlogListing(articles) {
     .load-more-btn { background:#fff; border:1.5px solid var(--navy); color:var(--navy); font-size:14px; font-weight:600; padding:12px 32px; border-radius:8px; cursor:pointer; transition:all .15s; }
     .load-more-btn:hover { background:var(--navy); color:#fff; }
     .newsletter-section { background:#F3F4F6; padding:56px 0; }
-    .newsletter-inner { max-width:520px; margin:0 auto; text-align:center; }
+    .newsletter-inner { max-width:520px; margin:0 auto; text-align:center; padding:0 24px; }
     .newsletter-title { font-family:'Source Serif 4',Georgia,serif; font-size:clamp(22px,3vw,28px); font-weight:700; color:var(--navy); margin-bottom:10px; }
     .newsletter-sub { font-size:15px; color:var(--muted); margin-bottom:24px; }
-    .newsletter-form { display:flex; gap:10px; }
+    .newsletter-form { display:flex; flex-direction:column; gap:10px; }
+    .newsletter-form .nl-lgpd input { flex:none; width:18px; height:18px; padding:0; }
     .newsletter-form input { flex:1; padding:13px 16px; border:1px solid var(--border); border-radius:8px; font-size:15px; outline:none; }
     .newsletter-form input:focus { border-color:var(--navy); }
     .newsletter-form button { background:var(--orange); color:#fff; font-weight:600; font-size:14px; padding:13px 22px; border:none; border-radius:8px; cursor:pointer; white-space:nowrap; }
