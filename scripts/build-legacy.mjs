@@ -98,7 +98,10 @@ function snapshot(nome) {
 
 let homeHtml = readFileSync(join(LEGACY, 'index.html'), 'utf-8')
 const homeSnap = snapshot('home')
-if (homeSnap) homeHtml = homeHtml.replace('<div id="root"></div>', `<div id="root">${homeSnap}</div>`)
+// O snapshot traz as tags do Helmet (description, og:description) dentro do <body>,
+// duplicando as do <head> de legacy/index.html. Tira so essas duas daqui.
+const semMetaDuplicada = (html) => html.replace(/<meta (?:name="description"|property="og:description") [^>]*>/g, '')
+if (homeSnap) homeHtml = homeHtml.replace('<div id="root"></div>', `<div id="root">${semMetaDuplicada(homeSnap)}</div>`)
 writeFileSync(join(DIST, 'index.html'), injectGA4(homeHtml))
 console.log('✅ dist/index.html (home)')
 
