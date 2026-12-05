@@ -35,30 +35,35 @@ export default function AreaCliente() {
         <meta name="description" content="Escolha em qual portal da F&G Seguro Garantia você quer entrar: Área do Cliente, Portal do Parceiro ou Portal do Corretor." />
         <link rel="canonical" href="https://fegsegurogarantia.com.br/area-do-cliente/" />
       </Helmet>
-      <section className="pt-32 pb-20 bg-fg-bg min-h-screen">
+      <section className="pt-28 lg:pt-32 pb-20 bg-fg-bg min-h-screen">
         <div className="container">
           <h1 className="fg-h1 text-fg-navy mb-2">Em qual portal você quer entrar?</h1>
-          <p className="text-gray-600 mb-10 max-w-2xl">Escolha o seu acesso. Cada portal mostra só o que é seu.</p>
+          <p className="text-gray-600 mb-6 lg:mb-10 max-w-2xl">Escolha o seu acesso. Cada portal mostra só o que é seu.</p>
 
-          <div className="grid gap-5 lg:grid-cols-3">
+          {/* No celular cada portal é uma linha (ícone, nome e seta), para os três
+              caberem na primeira tela. De 1024px para cima voltam a ser cartões. */}
+          <div className="grid gap-3 lg:gap-5 lg:grid-cols-3">
             {PORTAIS.map(p => (
               <a key={p.titulo} href={p.href}
-                className="group relative flex flex-col gap-4 rounded-2xl bg-white border border-gray-200 p-8 min-h-[280px]
+                className="group relative flex items-center gap-4 rounded-2xl bg-white border border-gray-200 p-4
+                           lg:flex-col lg:items-stretch lg:p-8 lg:min-h-[280px]
                            transition-all duration-200 ease-out motion-reduce:transition-none
                            hover:-translate-y-1 hover:border-fg-navy hover:shadow-xl
                            focus-visible:-translate-y-1 focus-visible:border-fg-navy focus-visible:shadow-xl">
-                <span className="w-16 h-16 rounded-2xl flex items-center justify-center bg-fg-navy/5 text-fg-navy
+                <span className="w-12 h-12 lg:w-16 lg:h-16 shrink-0 rounded-xl lg:rounded-2xl flex items-center justify-center bg-fg-navy/5 text-fg-navy
                                  transition-colors duration-200 group-hover:bg-fg-navy group-hover:text-white
                                  group-focus-visible:bg-fg-navy group-focus-visible:text-white">
-                  <svg className="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6"
+                  <svg className="w-6 h-6 lg:w-8 lg:h-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6"
                     strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{p.icone}</svg>
                 </span>
-                <span className="text-sm font-semibold text-gray-500">{p.para}</span>
-                <span className="text-2xl font-extrabold text-fg-navy leading-tight -mt-2">{p.titulo}</span>
-                <span className="text-[15px] leading-relaxed text-gray-600">{p.texto}</span>
-                <span className="mt-auto inline-flex items-center gap-2 text-[15px] font-semibold text-fg-bronze">
-                  Entrar
-                  <svg className="w-4 h-4 transition-transform duration-200 motion-reduce:transition-none group-hover:translate-x-1.5 group-focus-visible:translate-x-1.5"
+                <span className="flex flex-col flex-1 min-w-0 lg:contents">
+                  <span className="text-xs lg:text-sm font-semibold text-gray-500">{p.para}</span>
+                  <span className="text-lg lg:text-2xl font-extrabold text-fg-navy leading-tight lg:-mt-2">{p.titulo}</span>
+                  <span className="hidden lg:block text-[15px] leading-relaxed text-gray-600">{p.texto}</span>
+                </span>
+                <span className="shrink-0 lg:mt-auto inline-flex items-center gap-2 text-[15px] font-semibold text-fg-bronze">
+                  <span className="sr-only lg:not-sr-only">Entrar</span>
+                  <svg className="w-5 h-5 lg:w-4 lg:h-4 transition-transform duration-200 motion-reduce:transition-none group-hover:translate-x-1.5 group-focus-visible:translate-x-1.5"
                     viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                     <path d="M5 12h14M13 6l6 6-6 6"/>
                   </svg>
