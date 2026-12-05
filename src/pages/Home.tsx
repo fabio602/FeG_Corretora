@@ -432,7 +432,7 @@ export default function Home() {
               className="rounded-full object-cover mx-auto mb-4 shadow-md" style={{width:'72px',height:'72px'}} />
             <span className="text-xs font-semibold text-fg-bronze uppercase tracking-widest">Fale conosco</span>
             <h2 className="fg-h2 text-fg-navy mt-2">Cotar Seguro Garantia</h2>
-            <p className="text-gray-500 mt-2 text-sm">Quem responde é o Fábio, pelo WhatsApp ou e-mail. No WhatsApp, a resposta sai em minutos.</p>
+            <p className="text-gray-500 mt-2 text-sm">Conte um pouco do que você precisa e vamos atender você com excelência. O retorno é rápido!</p>
           </div>
           <div className="bg-white rounded-2xl shadow-sm p-8">
             <ContactForm />
