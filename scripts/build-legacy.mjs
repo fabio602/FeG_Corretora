@@ -158,7 +158,7 @@ const MODALIDADES_CONTENT = {
 
 function buildPrerender(slug) {
   const snap = snapshot(slug)
-  if (snap) return `<div id="root">${snap}</div>`
+  if (snap) return `<div id="root">${semMetaDuplicada(snap)}</div>`
   // Sem snapshot: cai no resumo escrito a mao abaixo (so as 6 modalidades antigas).
   const m = MODALIDADES_CONTENT['/' + slug] || MODALIDADES_CONTENT[slug]
   if (!m) return '<div id="root"></div>'
