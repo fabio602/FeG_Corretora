@@ -65,7 +65,7 @@ mkdirSync(join(DIST, 'assets'), { recursive: true })
 
 // ── 2. Copia bundle antigo ──────────────────────────────────────────────────
 console.log('📦 Copiando bundle legado…')
-copyFileSync(join(LEGACY, 'assets', 'index-Byf_DC5l.js'),  join(DIST, 'assets', 'index-Byf_DC5l.js'))
+copyFileSync(join(LEGACY, 'assets', 'index-UpvNugSA.js'),  join(DIST, 'assets', 'index-UpvNugSA.js'))
 copyFileSync(join(LEGACY, 'assets', 'index-BxIZkJ0N.css'), join(DIST, 'assets', 'index-BxIZkJ0N.css'))
 
 // ── 3. Copia scripts de injeção ─────────────────────────────────────────────
@@ -111,7 +111,7 @@ const routes = JSON.parse(readFileSync(join(__dirname, 'seo-routes.json'), 'utf-
 // scroll-top.js, hero-v4.js, reviews.js e ui-fixes.js sairam daqui:
 // os arquivos nao existem no repositorio e davam 404 em toda pagina interna.
 // O bundle React ja faz o que eles faziam (ScrollToTop, carrossel de avaliacoes).
-const ASSET_BLOCK = `  <script type="module" crossorigin src="/assets/index-Byf_DC5l.js"></script>
+const ASSET_BLOCK = `  <script type="module" crossorigin src="/assets/index-UpvNugSA.js"></script>
   <link rel="preload" as="style" href="/assets/index-BxIZkJ0N.css">
   <link rel="stylesheet" crossorigin href="/assets/index-BxIZkJ0N.css">`
 
@@ -433,6 +433,10 @@ const MODALITY_FAQS = {
     { q: 'A apólice cobre obrigações trabalhistas?', a: 'Só se o contrato exigir. Quando exige, a cobertura trabalhista e previdenciária entra na apólice. Quando não exige, não acrescentamos.' },
     { q: 'E se o contrato for aditivado?', a: 'Emitimos o endosso da apólice para acompanhar o novo valor ou o novo prazo.' },
     { q: 'Quanto custa?', a: 'Depende do perfil da sua empresa, do valor e do prazo. Por isso a cotação é feita com várias seguradoras, para achar a melhor taxa para o seu caso.' },
+    { q: 'A garantia de execução é obrigatória?', a: 'Não necessariamente. Pela Lei 14.133/21 (art. 96), a autoridade competente pode exigir a garantia, a critério dela em cada caso, desde que o edital preveja. O que vale é a cláusula de garantia do seu contrato.' },
+    { q: 'Posso usar seguro garantia no lugar da caução em dinheiro?', a: 'Sim. A lei diz que o contratado escolhe a forma da garantia entre caução em dinheiro ou títulos da dívida pública, seguro garantia, fiança bancária ou título de capitalização (art. 96, § 1º).' },
+    { q: 'Quanto tempo tenho para contratar a apólice depois de vencer a licitação?', a: 'Quando o contratado opta pelo seguro garantia, o edital deve fixar um prazo mínimo de 1 mês, contado da homologação e anterior à assinatura do contrato (art. 96, § 3º). Eu confiro o prazo exato do seu edital.' },
+    { q: 'O que é a cláusula de retomada?', a: 'Em obras e serviços de engenharia de grande vulto, a lei permite exigir seguro garantia com cláusula de retomada, em até 30% do valor inicial do contrato (art. 99). Ela permite que a seguradora assuma a execução se o contratado descumprir o contrato.' },
   ],
   'seguro-garantia-judicial': [
     { q: 'O Seguro Garantia Judicial substitui o depósito recursal em processos trabalhistas?', a: 'Sim. O art. 835, III do CPC e a Súmula 417 do TST reconhecem o Seguro Garantia como substituto do depósito recursal em ações trabalhistas. A apólice é apresentada nos autos e o valor em dinheiro fica disponível para a empresa.' },
