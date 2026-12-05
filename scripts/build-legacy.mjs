@@ -486,6 +486,50 @@ function injectModalityFAQSchemas() {
 }
 injectModalityFAQSchemas()
 
+// ── 11b. BreadcrumbList + Service para páginas de modalidade ─────────────────
+// Textos vêm de scripts/seo-routes.json (o mesmo title/description publicado),
+// então o schema nunca diverge do que a página já diz. Sem preço, nota nem
+// disponibilidade: só o que o site já afirma.
+function injectModalityBreadcrumbService() {
+  const SITE = 'https://fegsegurogarantia.com.br'
+  const rotas = JSON.parse(readFileSync(join(__dirname, 'seo-routes.json'), 'utf-8'))
+  const fora = new Set(['home', 'perguntas-frequentes', 'blog', 'area-do-cliente'])
+  for (const [chave, r] of Object.entries(rotas)) {
+    if (fora.has(chave) || !r.slug) continue
+    const p = join(DIST, r.slug, 'index.html')
+    if (!existsSync(p)) continue
+    let html = readFileSync(p, 'utf-8')
+    if (html.includes('"BreadcrumbList"')) continue
+    const nome = r.title.split(' | ')[0].trim()
+    const url = `${SITE}/${r.slug}/`
+    const breadcrumb = {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      'itemListElement': [
+        { '@type': 'ListItem', 'position': 1, 'name': 'Início', 'item': `${SITE}/` },
+        { '@type': 'ListItem', 'position': 2, 'name': nome, 'item': url }
+      ]
+    }
+    const service = {
+      '@context': 'https://schema.org',
+      '@type': 'Service',
+      'name': nome,
+      'serviceType': 'Seguro Garantia',
+      'description': r.description,
+      'url': url,
+      'areaServed': { '@type': 'Country', 'name': 'Brasil' },
+      'provider': { '@type': 'InsuranceAgency', 'name': 'F&G Seguro Garantia', 'url': `${SITE}/` }
+    }
+    const tags = [breadcrumb, service].map(s =>
+      `  <script type="application/ld+json">\n${JSON.stringify(s, null, 2)}\n  </script>`
+    ).join('\n')
+    html = html.replace('</head>', tags + '\n</head>')
+    writeFileSync(p, html)
+    console.log(`✅ BreadcrumbList + Service → /${r.slug}/`)
+  }
+}
+injectModalityBreadcrumbService()
+
 // ── Blog from Markdown ──────────────────────────────────────────────────────
 buildBlogFromMarkdown()
 
