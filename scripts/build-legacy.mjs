@@ -65,7 +65,7 @@ mkdirSync(join(DIST, 'assets'), { recursive: true })
 
 // ── 2. Copia bundle antigo ──────────────────────────────────────────────────
 console.log('📦 Copiando bundle legado…')
-copyFileSync(join(LEGACY, 'assets', 'index-DyjBbyok.js'),  join(DIST, 'assets', 'index-DyjBbyok.js'))
+copyFileSync(join(LEGACY, 'assets', 'index-C5IlfmhP.js'),  join(DIST, 'assets', 'index-C5IlfmhP.js'))
 copyFileSync(join(LEGACY, 'assets', 'index-BxIZkJ0N.css'), join(DIST, 'assets', 'index-BxIZkJ0N.css'))
 
 // ── 3. Copia scripts de injeção ─────────────────────────────────────────────
@@ -98,7 +98,10 @@ function snapshot(nome) {
 
 let homeHtml = readFileSync(join(LEGACY, 'index.html'), 'utf-8')
 const homeSnap = snapshot('home')
-if (homeSnap) homeHtml = homeHtml.replace('<div id="root"></div>', `<div id="root">${homeSnap}</div>`)
+// O snapshot traz as tags do Helmet (description, og:description) dentro do <body>,
+// duplicando as do <head> de legacy/index.html. Tira so essas duas daqui.
+const semMetaDuplicada = (html) => html.replace(/<meta (?:name="description"|property="og:description") [^>]*>/g, '')
+if (homeSnap) homeHtml = homeHtml.replace('<div id="root"></div>', `<div id="root">${semMetaDuplicada(homeSnap)}</div>`)
 writeFileSync(join(DIST, 'index.html'), injectGA4(homeHtml))
 console.log('✅ dist/index.html (home)')
 
@@ -108,7 +111,7 @@ const routes = JSON.parse(readFileSync(join(__dirname, 'seo-routes.json'), 'utf-
 // scroll-top.js, hero-v4.js, reviews.js e ui-fixes.js sairam daqui:
 // os arquivos nao existem no repositorio e davam 404 em toda pagina interna.
 // O bundle React ja faz o que eles faziam (ScrollToTop, carrossel de avaliacoes).
-const ASSET_BLOCK = `  <script type="module" crossorigin src="/assets/index-DyjBbyok.js"></script>
+const ASSET_BLOCK = `  <script type="module" crossorigin src="/assets/index-C5IlfmhP.js"></script>
   <link rel="preload" as="style" href="/assets/index-BxIZkJ0N.css">
   <link rel="stylesheet" crossorigin href="/assets/index-BxIZkJ0N.css">`
 

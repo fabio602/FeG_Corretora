@@ -1,7 +1,7 @@
 ---
 slug: o-que-e-seguro-garantia
 title: "O que é Seguro Garantia? Entenda de forma simples como funciona"
-description: "Guia simples e direto: o que é Seguro Garantia, para que serve, quem são as partes, quanto custa e quando sua empresa precisa de um. Explicado por especialistas."
+description: "Guia simples: o que é Seguro Garantia, para que serve, quem são as partes, quanto custa e quando sua empresa precisa de um."
 canonical: https://fegsegurogarantia.com.br/blog/o-que-e-seguro-garantia/
 date: 2026-07-08
 category: "Para o seu negócio"
