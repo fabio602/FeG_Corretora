@@ -294,7 +294,7 @@ export default function Home() {
             <span className="fg-so-desk">Analisamos o edital ou termo de contrato, estruturamos a garantia contratual exigida pelo órgão público e emitimos a apólice em até 2 horas.{' '}Atendemos construtoras, fornecedores e prestadores de serviço em contratações públicas em todo o Brasil.</span>
           </p>
           <div className="fg-cena-acoes">
-            <Cta href={WA_URL} target="_blank" rel="noopener noreferrer">Solicitar análise gratuita</Cta>
+            <Cta href={WA_URL} target="_blank" rel="noopener noreferrer">Cotar Seguro Garantia</Cta>
             {/* Só no celular: a nota do Google logo abaixo do botão principal */}
             <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" className="fg-cena-nota fg-so-cel">
               <strong>5,0 <span aria-hidden="true">★</span></strong> no Google · 24 avaliações
@@ -434,7 +434,7 @@ export default function Home() {
             <img src="/fabio-avatar.webp" alt="Fábio Lima" width="72" height="72" loading="lazy"
               className="rounded-full object-cover mx-auto mb-4 shadow-md" style={{width:'72px',height:'72px'}} />
             <span className="text-xs font-semibold text-fg-bronze uppercase tracking-widest">Fale conosco</span>
-            <h2 className="fg-h2 text-fg-navy mt-2">Solicitar análise gratuita</h2>
+            <h2 className="fg-h2 text-fg-navy mt-2">Cotar Seguro Garantia</h2>
             <p className="text-gray-500 mt-2 text-sm">Quem responde é o Fábio, em até 2 horas pelo WhatsApp ou e-mail.</p>
           </div>
           <div className="bg-white rounded-2xl shadow-sm p-8">

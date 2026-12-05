@@ -26,7 +26,7 @@ function carimba(caminho) {
   return `${caminho}?v=${h}`
 }
 
-const WA_URL    = 'https://wa.me/5515998618659?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20uma%20an%C3%A1lise%20gratuita%20de%20Seguro%20Garantia.'
+const WA_URL    = 'https://wa.me/5515998618659?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20cota%C3%A7%C3%A3o%20de%20Seguro%20Garantia.'
 const BASE_URL  = 'https://fegsegurogarantia.com.br'
 
 // ── Autores (edite aqui para ajustar bio) ────────────────────────────────────
@@ -493,7 +493,7 @@ function renderArticle(parsed, allArticles, template) {
     .replace(/\{\{TOC\}\}/g,             toc)
     .replace(/\{\{BODY\}\}/g,            bodyWithIds)
     .replace(/\{\{CTA_TITULO\}\}/g,      fm.cta_titulo || 'Precisa de Seguro Garantia?')
-    .replace(/\{\{CTA_TEXTO\}\}/g,       fm.cta_texto  || 'Analise gratuita e emissao em ate 2 horas.')
+    .replace(/\{\{CTA_TEXTO\}\}/g,       fm.cta_texto  || 'Cotação e emissão em até 2 horas.')
     .replace(/\{\{CTA_BOTOES\}\}/g,      ctaBotoes(fm))
     .replace(/\{\{SIDEBAR_CTA_BOTOES\}\}/g, sidebarCtaBotoes(fm))
     .replace(/\{\{WA_URL\}\}/g,          WA_URL)
@@ -749,7 +749,7 @@ function buildBlogListing(articles) {
       <div class="nav-logo-box"><img src="/logo-nav.webp" alt="" width="30" height="30"/></div>
       <div><div class="nav-brand-name">F&amp;G</div><div class="nav-brand-sub">Seguro Garantia</div></div>
     </a>
-    <a href="${WA_URL}" class="nav-cta" target="_blank" rel="noopener">Analise gratuita</a>
+    <a href="${WA_URL}" class="nav-cta" target="_blank" rel="noopener">Cotar agora</a>
   </div>
 </nav>
 <header class="blog-header">
@@ -860,7 +860,7 @@ function buildMaterialPage(mat) {
   const SB_KEY = SUPABASE.anonKey
   const BASE_URL = 'https://fegsegurogarantia.com.br'
   const canonical = `${BASE_URL}/materiais/${mat.slug}/`
-  const WA_URL    = 'https://wa.me/5515998618659?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20uma%20an%C3%A1lise%20gratuita%20de%20Seguro%20Garantia.'
+  const WA_URL    = 'https://wa.me/5515998618659?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20cota%C3%A7%C3%A3o%20de%20Seguro%20Garantia.'
 
   const previewIcon = mat.tipo === 'pdf'
     ? `<svg viewBox="0 0 64 80" xmlns="http://www.w3.org/2000/svg" style="width:72px;height:90px">
@@ -998,7 +998,7 @@ function buildMaterialPage(mat) {
       <div class="nav-logo-box"><img src="/logo-nav.webp" alt="" width="30" height="30" aria-hidden="true"/></div>
       <div><div class="nav-brand-name">F&amp;G</div><div class="nav-brand-sub">Seguro Garantia</div></div>
     </a>
-    <a href="${WA_URL}" class="nav-cta" target="_blank" rel="noopener">Analise gratuita</a>
+    <a href="${WA_URL}" class="nav-cta" target="_blank" rel="noopener">Cotar agora</a>
   </div>
 </nav>
 

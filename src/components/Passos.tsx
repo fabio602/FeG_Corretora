@@ -106,7 +106,7 @@ export default function Passos({ passos, waUrl }: { passos: Passo[]; waUrl: stri
           ))}
         </ol>
         <div className="mt-12">
-          <Cta href={waUrl} target="_blank" rel="noopener noreferrer" variante="claro">Solicitar análise gratuita</Cta>
+          <Cta href={waUrl} target="_blank" rel="noopener noreferrer" variante="claro">Cotar Seguro Garantia</Cta>
         </div>
       </div>
     </section>

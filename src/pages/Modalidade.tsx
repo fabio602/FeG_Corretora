@@ -51,7 +51,7 @@ export default function Modalidade() {
             {'cta' in mod && mod.cta && (
               <Cta href={mod.cta.href} target="_blank" rel="noopener noreferrer" variante="navy">{mod.cta.texto}</Cta>
             )}
-            <Cta href={WA_URL} target="_blank" rel="noopener noreferrer">Solicitar análise gratuita</Cta>
+            <Cta href={WA_URL} target="_blank" rel="noopener noreferrer">Cotar Seguro Garantia</Cta>
           </div>
         </div>
       </section>
@@ -140,7 +140,7 @@ export default function Modalidade() {
       <section className="py-16 bg-fg-navy text-white text-center">
         <div className="container max-w-xl">
           <h2 className="fg-h2 mb-3">Pronto para emitir sua apólice?</h2>
-          <p className="text-blue-200 mb-6 text-sm">Análise gratuita. Resposta em minutos pelo WhatsApp.</p>
+          <p className="text-blue-200 mb-6 text-sm">Cotação e resposta em minutos pelo WhatsApp.</p>
           <Cta href={WA_URL} target="_blank" rel="noopener noreferrer" variante="claro">Falar pelo WhatsApp</Cta>
         </div>
       </section>

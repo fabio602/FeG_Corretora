@@ -12,7 +12,7 @@ author: "Fábio Lima"
 keywords: "seguro garantia energia, seguro garantia mercado livre de energia, seguro garantia CCVE, garantia financeira contrato de energia, seguro garantia compra e venda de energia, garantia contrato de energia, CCVE, mercado livre de energia, garantia CCEE, garantia de pagamento energia"
 lead: "Sua empresa comprou energia no mercado livre e o fornecedor pediu garantia de pagamento? No fim do ano, com os contratos renovando para janeiro, esse pedido chega em bloco. Veja como atender a exigência sem travar o caixa."
 cta_titulo: "Seu contrato de energia renova em janeiro?"
-cta_texto: "A F&G cota a garantia do seu contrato de energia em nossa rede de 25+ seguradoras e entrega a apólice no prazo que o vendedor exige. Mande o contrato no WhatsApp e receba a análise gratuita."
+cta_texto: "A F&G cota a garantia do seu contrato de energia em nossa rede de 25+ seguradoras e entrega a apólice no prazo que o vendedor exige. Mande o contrato no WhatsApp e receba a cotação."
 faq:
   - q: "Quem paga o seguro garantia no contrato de energia?"
     a: "O comprador da energia, que é o tomador da apólice. O segurado é o vendedor (gerador ou comercializadora), que recebe a indenização da seguradora se as faturas não forem pagas."

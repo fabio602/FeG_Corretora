@@ -11,7 +11,7 @@ author: "Fábio Lima"
 keywords: "seguro garantia adiantamento de pagamento, como receber adiantamento do cliente, adiantamento de contrato, pagamento antecipado contrato privado, garantia de adiantamento, adiantamento a fornecedor, capital de giro para iniciar contrato, sinal em contrato de prestação de serviço"
 lead: "Você fechou o contrato, mas para começar precisa comprar material, mobilizar equipe e pagar fornecedor. O cliente até aceita adiantar uma parte, desde que tenha segurança. É para esse momento que existe o Seguro Garantia de Adiantamento de Pagamento."
 cta_titulo: "Seu contrato prevê adiantamento?"
-cta_texto: "Envie o contrato ou a proposta comercial pelo WhatsApp e receba a cotação do Seguro Garantia de Adiantamento de Pagamento. A F&G consulta mais de 25 seguradoras para a sua empresa, e a análise é gratuita."
+cta_texto: "Envie o contrato ou a proposta comercial pelo WhatsApp e receba a cotação do Seguro Garantia de Adiantamento de Pagamento. A F&G consulta mais de 25 seguradoras para a sua empresa."
 faq:
   - q: "O que é o Seguro Garantia de Adiantamento de Pagamento?"
     a: "É a modalidade de Seguro Garantia que protege quem adiantou um valor em um contrato. Se a empresa que recebeu o adiantamento não cumprir o que foi combinado e não devolver o valor, a seguradora indeniza o contratante, até o limite e nas condições da apólice."
@@ -188,7 +188,7 @@ E o custo? Como o Seguro Garantia não é uma operação bancária, o preço del
 
 <div class="ap-cta">
 <div class="ap-cta-text"><strong>Quer comparar com os números do seu contrato?</strong>Mande o contrato ou a proposta e a F&amp;G cota em mais de 25 seguradoras.</div>
-<a class="ap-btn" href="https://wa.me/5515998618659?text=Ol%C3%A1%2C%20quero%20uma%20cota%C3%A7%C3%A3o%20de%20Seguro%20Garantia%20de%20Adiantamento%20de%20Pagamento." target="_blank" rel="noopener">Pedir cotação gratuita</a>
+<a class="ap-btn" href="https://wa.me/5515998618659?text=Ol%C3%A1%2C%20quero%20uma%20cota%C3%A7%C3%A3o%20de%20Seguro%20Garantia%20de%20Adiantamento%20de%20Pagamento." target="_blank" rel="noopener">Pedir cotação</a>
 </div>
 
 ## Adiantamento de pagamento é o mesmo que garantia de execução?

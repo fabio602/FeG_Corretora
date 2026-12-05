@@ -1,5 +1,5 @@
 export const WA_NUMBER = '5515998618659'
-export const WA_URL = `https://wa.me/${WA_NUMBER}?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20uma%20an%C3%A1lise%20gratuita%20de%20Seguro%20Garantia.`
+export const WA_URL = `https://wa.me/${WA_NUMBER}?text=Ol%C3%A1%2C%20gostaria%20de%20uma%20cota%C3%A7%C3%A3o%20de%20Seguro%20Garantia.`
 export const FORM_EMAIL = 'fabio@fegsegurogarantia.com.br'
 
 export const MODALIDADES = [
