@@ -203,7 +203,7 @@ function ReviewCarousel() {
           <div className="flex justify-center gap-1 my-2">
             {[...Array(5)].map((_, i) => <span key={i} className="text-yellow-400 text-xl">★</span>)}
           </div>
-          <p className="text-sm text-gray-500">Baseado em {total} avaliações no Google</p>
+          <p className="text-sm text-gray-500">Avaliações de clientes no Google</p>
           <Cta href={MAPS_URL} target="_blank" rel="noopener noreferrer" variante="navy" compacto className="mt-4">Ver no Google Maps</Cta>
         </div>
 
