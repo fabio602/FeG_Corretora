@@ -70,6 +70,31 @@ function sidebarCtaBotoes(fm) {
     `        <a href="${escAttr(wa)}" class="sidebar-cta-alt" target="_blank" rel="noopener">ou fale pelo WhatsApp</a>`
 }
 
+// ── Página da modalidade ligada a cada artigo (link interno) ─────────────────
+// Cada artigo aponta para a página de modalidade do mesmo assunto, dentro do
+// quadro de CTA. Ajuda o Google a entender qual página do site responde por
+// cada tema. Artigo sem entrada aqui fica sem o link.
+const MODALIDADE_DO_ARTIGO = {
+  'aditivo-de-contrato-endosso-seguro-garantia':          ['/seguro-garantia-execucao-contrato/', 'Seguro Garantia de Execução de Contrato'],
+  'cobertura-trabalhista-previdenciaria-seguro-garantia': ['/seguro-garantia-trabalhista-previdenciario/', 'Obrigações Trabalhistas e Previdenciárias'],
+  'garantia-adicional-lei-14133':                         ['/seguro-garantia-adicional/', 'Seguro Garantia Adicional'],
+  'garantia-de-execucao-contrato-lei-14133':              ['/seguro-garantia-execucao-contrato/', 'Seguro Garantia de Execução de Contrato'],
+  'garantia-de-proposta-lei-14133':                       ['/seguro-garantia-licitante/', 'Seguro Garantia Licitante'],
+  'seguro-fianca-locaticia-lei-inquilinato':              ['/seguro-garantia-locaticia/', 'Garantia Locatícia'],
+  'seguro-garantia-adiantamento-de-pagamento':            ['/seguro-garantia-adiantamento-pagamento/', 'Seguro Garantia de Adiantamento de Pagamento'],
+  'seguro-garantia-compra-e-venda-de-energia':            ['/seguro-garantia-energia/', 'Seguro Garantia de Compra e Venda de Energia'],
+  'seguro-garantia-contratos-privados':                   ['/seguro-garantia-execucao-contrato/', 'Seguro Garantia de Execução de Contrato'],
+  'seguro-garantia-deposito-recursal':                    ['/seguro-garantia-judicial-trabalhista/', 'Seguro Garantia Judicial Trabalhista'],
+  'seguro-garantia-judicial-trabalhista':                 ['/seguro-garantia-judicial-trabalhista/', 'Seguro Garantia Judicial Trabalhista'],
+  'seguro-garantia-judicial':                             ['/seguro-garantia-judicial/', 'Seguro Garantia Judicial'],
+  'seguro-garantia-solvencia-trabalhista-cartorios':      ['/seguro-garantia-cartorios/', 'Seguro Garantia para Cartórios'],
+}
+function linkModalidade(fm) {
+  const m = MODALIDADE_DO_ARTIGO[fm.slug]
+  if (!m) return ''
+  return `      <a href="${m[0]}" class="article-cta-modalidade">Conheça a página de ${m[1]}</a>`
+}
+
 // ── Categorias validas ────────────────────────────────────────────────────────
 export const VALID_CATEGORIES = [
   'Licitação',
@@ -495,6 +520,7 @@ function renderArticle(parsed, allArticles, template) {
     .replace(/\{\{CTA_TITULO\}\}/g,      fm.cta_titulo || 'Precisa de Seguro Garantia?')
     .replace(/\{\{CTA_TEXTO\}\}/g,       fm.cta_texto  || 'Cotação e emissão em até 2 horas.')
     .replace(/\{\{CTA_BOTOES\}\}/g,      ctaBotoes(fm))
+    .replace(/\{\{MODALIDADE_LINK\}\}/g, linkModalidade(fm))
     .replace(/\{\{SIDEBAR_CTA_BOTOES\}\}/g, sidebarCtaBotoes(fm))
     .replace(/\{\{WA_URL\}\}/g,          WA_URL)
     .replace(/\{\{SIDEBAR_CTA_TITULO\}\}/g, SIDEBAR_CTA.titulo)
