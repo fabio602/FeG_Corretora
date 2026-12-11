@@ -1,10 +1,9 @@
 import { useEffect, useRef, type ReactNode } from 'react'
-import Atmosfera from './Atmosfera'
 
-/* Topo da home: foto de obra em movimento.
+/* Topo da home: foto do executivo com a caneta, em zoom lento.
    O CSS (.fg-cena em index.css) entrega a cena parada e legível, com ou sem JS.
-   A névoa, a poeira e a luz vêm de Atmosfera; aqui fica o deslocamento da foto
-   com o mouse e com a rolagem. */
+   Aqui fica o deslocamento da foto com o mouse e com a rolagem.
+   No celular entra um recorte em pé da mesma foto (hero-caneta-cel). */
 
 export default function HeroCena({ children }: { children: ReactNode }) {
   const secRef = useRef<HTMLElement>(null)
@@ -30,9 +29,11 @@ export default function HeroCena({ children }: { children: ReactNode }) {
 
   return (
     <section ref={secRef} className="fg-cena">
-      <img ref={fotoRef} className="fg-cena-foto" src="/hero/hero-cranes.webp" width="1024" height="768"
-        fetchPriority="high" alt="" aria-hidden="true" />
-      <Atmosfera escurecer className="fg-cena-ar" />
+      <picture>
+        <source media="(max-width: 767px)" srcSet="/hero/hero-caneta-cel.webp" width="590" height="954" />
+        <img ref={fotoRef} className="fg-cena-foto" src="/hero/hero-caneta.webp" width="2000" height="741"
+          fetchPriority="high" alt="" aria-hidden="true" />
+      </picture>
       {children}
     </section>
   )
