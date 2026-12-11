@@ -59,8 +59,12 @@ export default function Footer() {
               <li>Boituva, SP</li>
             </ul>
             <div className="fg-rod-redes">
-              <a href="https://www.instagram.com/fgsegurogarantia" target="_blank" rel="noopener noreferrer" aria-label="Instagram da F&G">Instagram</a>
-              <a href="https://www.linkedin.com/in/fabio-lima-30161327/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn do Fábio Lima">LinkedIn</a>
+              <a href="https://www.instagram.com/fgsegurogarantia" target="_blank" rel="noopener noreferrer" aria-label="Instagram da F&G">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/in/fabio-lima-30161327/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn do Fábio Lima">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="3" y="9" width="4" height="12"/><circle cx="5" cy="5" r="2.2"/><path d="M10 9h3.8v1.7c.6-1.1 2-2 3.9-2 3.3 0 4.3 2 4.3 5.2V21h-4v-6.3c0-1.5-.5-2.5-1.9-2.5s-2.1 1-2.1 2.5V21h-4z"/></svg>
+              </a>
             </div>
           </div>
         </div>
