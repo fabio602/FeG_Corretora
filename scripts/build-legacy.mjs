@@ -65,8 +65,8 @@ mkdirSync(join(DIST, 'assets'), { recursive: true })
 
 // ── 2. Copia bundle antigo ──────────────────────────────────────────────────
 console.log('📦 Copiando bundle legado…')
-copyFileSync(join(LEGACY, 'assets', 'index-FcuTu74h.js'),  join(DIST, 'assets', 'index-FcuTu74h.js'))
-copyFileSync(join(LEGACY, 'assets', 'index-B2ve2U69.css'), join(DIST, 'assets', 'index-B2ve2U69.css'))
+copyFileSync(join(LEGACY, 'assets', 'index-VbsF1oAN.js'),  join(DIST, 'assets', 'index-VbsF1oAN.js'))
+copyFileSync(join(LEGACY, 'assets', 'index-CeQVOu0w.css'), join(DIST, 'assets', 'index-CeQVOu0w.css'))
 
 // ── 3. Copia scripts de injeção ─────────────────────────────────────────────
 // Scripts de injeção JS eliminados — substituídos pelo React (scroll, reviews, ui-fixes).
@@ -100,7 +100,12 @@ let homeHtml = readFileSync(join(LEGACY, 'index.html'), 'utf-8')
 const homeSnap = snapshot('home')
 // O snapshot traz as tags do Helmet (description, og:description) dentro do <body>,
 // duplicando as do <head> de legacy/index.html. Tira so essas duas daqui.
-const semMetaDuplicada = (html) => html.replace(/<meta (?:name="description"|property="og:description") [^>]*>/g, '')
+// O snapshot comeca com as tags que o React/Helmet iça para o <head> no navegador
+// (preload de imagens, <title>, <meta>, canonical). Dentro do <body> elas so duplicam
+// o <head> real, e o <title> duplicado vinha com texto diferente. Tira o bloco inteiro.
+const semMetaDuplicada = (html) => html
+  .replace(/^(?:\s*(?:<link\b[^>]*>|<meta\b[^>]*>|<title>[^<]*<\/title>))+/, '')
+  .replace(/<meta (?:name="description"|property="og:description") [^>]*>/g, '')
 if (homeSnap) homeHtml = homeHtml.replace('<div id="root"></div>', `<div id="root">${semMetaDuplicada(homeSnap)}</div>`)
 writeFileSync(join(DIST, 'index.html'), injectGA4(homeHtml))
 console.log('✅ dist/index.html (home)')
@@ -111,9 +116,9 @@ const routes = JSON.parse(readFileSync(join(__dirname, 'seo-routes.json'), 'utf-
 // scroll-top.js, hero-v4.js, reviews.js e ui-fixes.js sairam daqui:
 // os arquivos nao existem no repositorio e davam 404 em toda pagina interna.
 // O bundle React ja faz o que eles faziam (ScrollToTop, carrossel de avaliacoes).
-const ASSET_BLOCK = `  <script type="module" crossorigin src="/assets/index-FcuTu74h.js"></script>
-  <link rel="preload" as="style" href="/assets/index-B2ve2U69.css">
-  <link rel="stylesheet" crossorigin href="/assets/index-B2ve2U69.css">`
+const ASSET_BLOCK = `  <script type="module" crossorigin src="/assets/index-VbsF1oAN.js"></script>
+  <link rel="preload" as="style" href="/assets/index-CeQVOu0w.css">
+  <link rel="stylesheet" crossorigin href="/assets/index-CeQVOu0w.css">`
 
 
 // ── Conteúdo das modalidades para pré-renderização (SEO) ─────────────────────
@@ -172,7 +177,9 @@ function buildPrerender(slug) {
 </div></div>`
 }
 
-function buildRouteHtml({ title, description, canonical, og_title, og_description, og_image, slug }) {
+const escAttr = (t) => String(t).replace(/&/g, '&amp;').replace(/"/g, '&quot;')
+function buildRouteHtml({ title, description, canonical, og_title, og_description, og_image, og_image_alt, slug }) {
+  const alt = escAttr(og_image_alt || 'F&G Seguro Garantia')
   return `<!DOCTYPE html>
 <html lang="pt-br">
 <head>
@@ -184,7 +191,17 @@ function buildRouteHtml({ title, description, canonical, og_title, og_descriptio
   <meta property="og:url" content="${canonical}" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="F&amp;G Seguro Garantia" />
+  <meta property="og:locale" content="pt_BR" />
   <meta property="og:image" content="${og_image}" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="${alt}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="${og_title}" />
+  <meta name="twitter:description" content="${og_description}" />
+  <meta name="twitter:image" content="${og_image}" />
+  <meta name="twitter:image:alt" content="${alt}" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#243444" />
@@ -583,6 +600,18 @@ function injectHomeSchemas() {
   let html = readFileSync(p, 'utf-8')
   if (html.includes('"InsuranceAgency"')) { console.log('✅ Home schemas já presentes'); return }
   const schemas = JSON.parse("[{\"@context\": \"https://schema.org\", \"@type\": \"InsuranceAgency\", \"name\": \"F&G Seguro Garantia\", \"alternateName\": \"F&G Corretora de Seguros\", \"description\": \"Corretora especializada em Seguro Garantia para licita\u00e7\u00f5es, execu\u00e7\u00e3o de contratos e processos judiciais. Emiss\u00e3o em at\u00e9 2 horas. Atendemos todo o Brasil.\", \"url\": \"https://fegsegurogarantia.com.br\", \"telephone\": \"+55-15-99861-8659\", \"address\": {\"@type\": \"PostalAddress\", \"addressLocality\": \"Boituva\", \"addressRegion\": \"SP\", \"addressCountry\": \"BR\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"Brasil\"}, \"knowsAbout\": [\"Seguro Garantia Licitante\", \"Seguro Garantia de Execu\u00e7\u00e3o de Contrato\", \"Seguro Garantia Judicial\", \"Garantia Locat\u00edcia\", \"Lei 14.133/2021\"]}, {\"@context\": \"https://schema.org\", \"@type\": \"Organization\", \"name\": \"F&G Seguro Garantia\", \"url\": \"https://fegsegurogarantia.com.br\", \"logo\": \"https://fegsegurogarantia.com.br/logo-shield.png\", \"contactPoint\": {\"@type\": \"ContactPoint\", \"telephone\": \"+55-15-99861-8659\", \"contactType\": \"customer service\", \"areaServed\": \"BR\", \"availableLanguage\": \"pt-BR\"}}, {\"@context\": \"https://schema.org\", \"@type\": \"WebSite\", \"name\": \"F&G Seguro Garantia\", \"url\": \"https://fegsegurogarantia.com.br\"}]")
+  // sameAs: so perfis da empresa ja linkados no rodape do site. Sem endereco de rua,
+  // CEP, geo nem horario: o atendimento e online (so cidade-base e areaServed Brasil).
+  const SAME_AS = ['https://www.instagram.com/fgsegurogarantia']
+  for (const sc of schemas) {
+    if (sc['@type'] === 'InsuranceAgency' || sc['@type'] === 'Organization') sc.sameAs = SAME_AS
+    if (sc['@type'] === 'InsuranceAgency') {
+      sc.url = 'https://fegsegurogarantia.com.br/'
+      sc.image = 'https://fegsegurogarantia.com.br/og/home.jpg'
+      sc.logo = 'https://fegsegurogarantia.com.br/logo-shield.png'
+    }
+    if (sc['@type'] === 'WebSite') sc.inLanguage = 'pt-BR'
+  }
   const tags = schemas.map(s =>
     `  <script type="application/ld+json">\n${JSON.stringify(s, null, 2)}\n  </script>`
   ).join('\n')
@@ -598,16 +627,36 @@ function injectFAQPrerender() {
   if (!existsSync(p)) return
   let html = readFileSync(p, 'utf-8')
   if (!html.includes('"FAQPage"')) {
-    const faqSchema = JSON.parse("{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"O que \u00e9 Seguro Garantia?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Seguro Garantia \u00e9 uma ap\u00f3lice emitida por uma seguradora que garante ao benefici\u00e1rio (contratante, \u00f3rg\u00e3o p\u00fablico ou credor) que o tomador (contratado, licitante ou devedor) vai cumprir suas obriga\u00e7\u00f5es. Se o tomador n\u00e3o cumprir, a seguradora indeniza o benefici\u00e1rio. \u00c9 diferente de seguro de danos: o objetivo \u00e9 garantir o cumprimento de uma obriga\u00e7\u00e3o, n\u00e3o cobrir acidentes ou perdas.\"}}, {\"@type\": \"Question\", \"name\": \"Qual a diferen\u00e7a entre Seguro Garantia e cau\u00e7\u00e3o em dinheiro?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Com cau\u00e7\u00e3o em dinheiro, a empresa deposita o valor exigido e o dinheiro fica bloqueado durante toda a vig\u00eancia do contrato. Com Seguro Garantia, a empresa paga apenas um pr\u00eamio (percentual sobre o valor garantido) e mant\u00e9m o capital dispon\u00edvel para o neg\u00f3cio. Para contratos longos e de alto valor, a diferen\u00e7a financeira \u00e9 muito significativa.\"}}, {\"@type\": \"Question\", \"name\": \"Qual a diferen\u00e7a entre Seguro Garantia e carta fian\u00e7a banc\u00e1ria?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"A carta fian\u00e7a banc\u00e1ria tamb\u00e9m \u00e9 aceita como garantia, mas ela consome o limite de cr\u00e9dito da empresa junto ao banco, o que pode impedir outros financiamentos. O Seguro Garantia n\u00e3o consome limite banc\u00e1rio e costuma ter pr\u00eamio menor do que os encargos cobrados pelos bancos. Para empresas que precisam manter cr\u00e9dito dispon\u00edvel, o Seguro Garantia \u00e9 estrategicamente mais vantajoso.\"}}, {\"@type\": \"Question\", \"name\": \"Em quantas horas a ap\u00f3lice de Seguro Garantia \u00e9 emitida?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Para contratos padr\u00e3o, emitimos em at\u00e9 2 horas ap\u00f3s o recebimento do edital ou contrato e das informa\u00e7\u00f5es da empresa. Contratos de valores elevados ou alta complexidade podem demandar um dia a mais para an\u00e1lise de risco pela seguradora. Urg\u00eancias s\u00e3o tratadas com prioridade. Fale conosco pelo WhatsApp.\"}}, {\"@type\": \"Question\", \"name\": \"Quais documentos s\u00e3o necess\u00e1rios para contratar o Seguro Garantia?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Na maioria dos casos, pedimos: CNPJ, contrato social, balan\u00e7o patrimonial dos \u00faltimos dois anos, DRE e o edital ou contrato objeto da garantia. Para empresas menores ou contratos de baixo valor, a documenta\u00e7\u00e3o pode ser simplificada. Tratamos cada caso individualmente.\"}}, {\"@type\": \"Question\", \"name\": \"O \u00f3rg\u00e3o p\u00fablico pode recusar o Seguro Garantia?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Quando o edital exige garantia do contrato, a Lei 14.133/21 (art. 96, \u00a7 1\u00ba) deixa a escolha da modalidade com a empresa contratada: cau\u00e7\u00e3o em dinheiro ou t\u00edtulos, seguro-garantia, fian\u00e7a banc\u00e1ria ou t\u00edtulo de capitaliza\u00e7\u00e3o. Antes de contratar, conferimos no edital as condi\u00e7\u00f5es pedidas para a ap\u00f3lice.\"}}, {\"@type\": \"Question\", \"name\": \"O que acontece se a empresa n\u00e3o cumprir o contrato?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"A seguradora paga a indeniza\u00e7\u00e3o ao benefici\u00e1rio (contratante) at\u00e9 o limite da ap\u00f3lice. Depois, a seguradora tem o direito de cobrar esse valor da empresa tomadora. O Seguro Garantia n\u00e3o elimina a responsabilidade da empresa. Ele garante que o contratante receber\u00e1 a indeniza\u00e7\u00e3o.\"}}, {\"@type\": \"Question\", \"name\": \"Empresa pequena pode contratar Seguro Garantia?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sim. Trabalhamos com empresas de todos os portes, desde MEIs at\u00e9 grandes corpora\u00e7\u00f5es. Para empresas menores, o Seguro Garantia pode ser ainda mais estrat\u00e9gico, pois abre portas para contratos que antes eram imposs\u00edveis por falta de capital para cau\u00e7\u00e3o.\"}}, {\"@type\": \"Question\", \"name\": \"O Seguro Garantia Judicial \u00e9 aceito em execu\u00e7\u00e3o fiscal?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Sim. A Lei de Execu\u00e7\u00e3o Fiscal (Lei 6.830/80, art. 9\u00ba, II) admite o seguro garantia para garantir a execu\u00e7\u00e3o, com os mesmos efeitos da penhora (art. 9\u00ba, \u00a7 3\u00ba). Para d\u00e9bitos federais, a Portaria PGFN 2.044/2024 define os requisitos da ap\u00f3lice, e estados e munic\u00edpios podem ter regras pr\u00f3prias. Eu confiro as exig\u00eancias do seu caso antes de emitir.\"}}, {\"@type\": \"Question\", \"name\": \"Voc\u00eas atendem fora de Boituva (SP)?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Atendemos todo o Brasil de forma 100% digital. Editais, contratos, documentos e ap\u00f3lices de Seguro Garantia s\u00e3o enviados eletronicamente. N\u00e3o \u00e9 necess\u00e1rio nenhum deslocamento. Fale conosco pelo WhatsApp e resolvemos tudo remotamente.\"}}]}")
-    const tag = `  <script type="application/ld+json">\n${JSON.stringify(faqSchema, null, 2)}\n  </script>`
-    html = html.replace('</head>', tag + '\n</head>')
+    // Perguntas e respostas saem do proprio HTML da pagina (snapshot de src/pages/FAQ.tsx),
+    // para o schema bater palavra por palavra com o que o visitante ve.
+    const texto = (t) => stripHtmlTags(t)
+    const pares = []
+    // Cada item do acordeao: <button aria-expanded>Pergunta<span>+</span></button><div hidden>Resposta</div>.
+    // [^<]+ na pergunta deixa de fora o botao "Modalidades" do menu, que tambem tem aria-expanded.
+    const re = /<button[^>]*aria-expanded="[^"]*"[^>]*>([^<]+)<span[^>]*>[^<]*<\/span><\/button><div hidden=""[^>]*>([\s\S]*?)<\/div>/g
+    let m
+    while ((m = re.exec(html)) !== null) {
+      const q = texto(m[1]), a = texto(m[2])
+      if (q && a) pares.push({ q, a })
+    }
+    if (pares.length) {
+      const faqSchema = {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: pares.map(({ q, a }) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+      }
+      const tag = `  <script type="application/ld+json">\n${JSON.stringify(faqSchema, null, 2)}\n  </script>`
+      html = html.replace('</head>', tag + '\n</head>')
+      console.log(`✅ /perguntas-frequentes/: FAQPage com ${pares.length} perguntas visíveis`)
+    } else {
+      console.warn('⚠️  /perguntas-frequentes/: nenhuma pergunta encontrada no HTML; FAQPage não gerado')
+    }
   }
   if (!html.includes('<h1')) {
     const pre = `<div style="font-family:system-ui,sans-serif;padding:4rem 1.5rem 2rem;max-width:900px;margin:0 auto;"><h1 style="font-size:clamp(24px,3vw,38px);font-weight:800;color:#243444;line-height:1.2;margin:0 0 12px;">Perguntas Frequentes sobre Seguro Garantia</h1><p style="font-size:16px;color:#4B5563;line-height:1.65;">Tire suas dúvidas sobre prazos, custos, documentos e como funciona o Seguro Garantia.</p></div>`
     html = html.replace('<div id="root"></div>', `<div id="root">${pre}</div>`)
   }
   writeFileSync(p, html)
-  console.log('✅ /perguntas-frequentes/: H1 + FAQPage schema (10 Q&As)')
 }
 injectFAQPrerender()
 

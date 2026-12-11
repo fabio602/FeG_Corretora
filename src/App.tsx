@@ -1,4 +1,4 @@
-import { lazy, Suspense, useEffect } from 'react'
+import { Suspense, useEffect } from 'react'
 import { BrowserRouter, Routes, Route, useLocation, useNavigate, Navigate } from 'react-router-dom'
 import { HelmetProvider } from 'react-helmet-async'
 import Navbar from './components/Navbar'
@@ -7,13 +7,16 @@ import ScrollToTop from './components/ScrollToTop'
 import WhatsAppButton from './components/WhatsAppButton'
 import { RevealEngine } from './components/Motion'
 import { MODALIDADES } from './data/content'
+// As páginas vão no mesmo pacote (vite.config: manualChunks único), então lazy()
+// não economizava nada e ainda fazia o Suspense trocar o HTML pré-renderizado por
+// uma tela branca com o escudo no primeiro carregamento.
+import Home from './pages/Home'
+import Modalidade from './pages/Modalidade'
+import FAQPage from './pages/FAQ'
+import Blog from './pages/Blog'
+import BlogArticle from './pages/BlogArticle'
+import AreaCliente from './pages/AreaCliente'
 
-const Home         = lazy(() => import('./pages/Home'))
-const Modalidade   = lazy(() => import('./pages/Modalidade'))
-const FAQPage      = lazy(() => import('./pages/FAQ'))
-const Blog         = lazy(() => import('./pages/Blog'))
-const BlogArticle  = lazy(() => import('./pages/BlogArticle'))
-const AreaCliente  = lazy(() => import('./pages/AreaCliente'))
 
 function Spinner() {
   return (
