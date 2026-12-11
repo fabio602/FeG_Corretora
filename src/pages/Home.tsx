@@ -267,10 +267,9 @@ export default function Home() {
         <div className="container">
           <div className="fg-cena-topo">
             <div className="fg-cena-selo fg-so-desk">Corretora dedicada ao Seguro Garantia</div>
-            <h1 className="fg-cena-h1">
-              Seguro Garantia:<br />
-              <em>a estratégia para<br />o seu dinheiro</em>
-            </h1>
+            {/* H1 descritivo para a busca; a frase de marca fica como apoio visual logo abaixo */}
+            <h1 className="fg-cena-h1">Seguro Garantia para licitações, contratos e processos</h1>
+            <p className="fg-cena-lema">A estratégia para o seu dinheiro.</p>
           </div>
           <div className="fg-cena-base">
             <div className="fg-cena-acoes">

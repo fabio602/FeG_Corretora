@@ -194,6 +194,8 @@ h1, h2, h3, h4 {
 .fg-cena-selo{margin-bottom:1.375rem;font-size:.8125rem;font-weight:400;letter-spacing:.24em;text-transform:uppercase;color:#EAC8AC}
 .fg-cena-h1{font-weight:300;font-size:clamp(2.25rem,4.4vw,3.875rem);line-height:1.04;letter-spacing:-.02em;margin:0;color:#fff}
 .fg-cena-h1 em{font-style:italic;color:#EAC8AC}
+.fg-cena-h1{max-width:13.5em;text-wrap:balance}
+.fg-cena-lema{margin:1.25rem 0 0;font-family:'Source Serif 4',Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(1.375rem,2.3vw,2rem);line-height:1.2;color:#EAC8AC}
 .fg-cena-base{display:flex;flex-wrap:wrap;align-items:flex-end;gap:2rem 3.5rem}
 .fg-cena-acoes{flex:0 1 22.5rem;min-width:16.25rem;display:flex;flex-direction:column;gap:.75rem}
 .fg-cena-acoes>.fg-btn{height:3.5rem}
@@ -222,7 +224,8 @@ h1, h2, h3, h4 {
   .fg-cena::before{background:linear-gradient(rgba(8,13,24,.8),rgba(8,13,24,.42) 45%,rgba(8,13,24,.5))}
   .fg-cena::after{height:60%;background:linear-gradient(rgba(8,13,24,0),rgba(8,13,24,.94))}
   .fg-cena>.container{gap:2rem}
-  .fg-cena-h1{font-size:clamp(2.25rem,10.4vw,3rem)}
+  .fg-cena-h1{font-size:clamp(2rem,9.2vw,2.75rem)}
+  .fg-cena-lema{margin-top:.875rem;font-size:1.375rem}
   .fg-cena-base{flex-direction:column;align-items:stretch;gap:1.5rem}
   .fg-cena-info{order:-1;flex:none}
   .fg-cena-p{font-size:1.0625rem;font-weight:400}
