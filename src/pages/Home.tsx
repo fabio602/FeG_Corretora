@@ -186,50 +186,36 @@ function ReviewCarousel() {
   const pct = visible > 0 ? current * (100 / visible) : 0
 
   return (
-    <section id="google-reviews" className="py-16" style={{background:'#F8F9FA'}}>
+    <section id="google-reviews" className="fg-aval bg-fg-bg">
       <div className="container">
         {/* Header */}
-        <div className="text-center mb-8">
-          <div className="flex justify-center mb-3">
-            <svg height="22" viewBox="0 0 272 92" xmlns="http://www.w3.org/2000/svg" aria-label="Google">
-              <path fill="#EA4335" d="M115.75 47.18c0 12.77-9.99 22.18-22.25 22.18s-22.25-9.41-22.25-22.18C71.25 34.32 81.24 25 93.5 25s22.25 9.32 22.25 22.18zm-9.74 0c0-7.98-5.79-13.44-12.51-13.44S80.99 39.2 80.99 47.18c0 7.9 5.79 13.44 12.51 13.44s12.51-5.55 12.51-13.44z"/>
-              <path fill="#FBBC05" d="M163.75 47.18c0 12.77-9.99 22.18-22.25 22.18s-22.25-9.41-22.25-22.18c0-12.85 9.99-22.18 22.25-22.18s22.25 9.32 22.25 22.18zm-9.74 0c0-7.98-5.79-13.44-12.51-13.44s-12.51 5.46-12.51 13.44c0 7.9 5.79 13.44 12.51 13.44s12.51-5.55 12.51-13.44z"/>
-              <path fill="#4285F4" d="M209.75 26.34v39.82c0 16.38-9.66 23.07-21.08 23.07-10.75 0-17.22-7.19-19.66-13.07l8.48-3.53c1.51 3.61 5.21 7.87 11.17 7.87 7.31 0 11.84-4.51 11.84-13v-3.19h-.34c-2.18 2.69-6.38 5.04-11.68 5.04-11.09 0-21.25-9.66-21.25-22.09 0-12.52 10.16-22.26 21.25-22.26 5.29 0 9.49 2.35 11.68 4.96h.34v-3.61h9.25zm-8.56 20.92c0-7.81-5.21-13.52-11.84-13.52-6.72 0-12.35 5.71-12.35 13.52 0 7.73 5.63 13.36 12.35 13.36 6.63 0 11.84-5.63 11.84-13.36z"/>
-              <path fill="#34A853" d="M225 3v65h-9.5V3h9.5z"/>
-              <path fill="#EA4335" d="M255.27 54.04l7.56 5.04c-2.44 3.61-8.32 9.83-18.48 9.83-12.6 0-22.01-9.74-22.01-22.18 0-13.19 9.49-22.18 20.92-22.18 11.51 0 17.14 9.16 18.98 14.11l1.01 2.52-29.65 12.28c2.27 4.45 5.8 6.72 10.75 6.72 4.96 0 8.4-2.44 10.92-6.14zm-23.27-7.98l19.82-8.23c-1.09-2.77-4.37-4.7-8.23-4.7-4.95 0-11.84 4.37-11.59 12.93z"/>
-              <path fill="#4285F4" d="M35.29 41.41V32h31.4c.31 1.64.47 3.58.47 5.68 0 7.06-1.93 15.79-8.15 22.01-6.05 6.3-13.78 9.66-24.02 9.66C15.96 69.35.5 54.4.5 35.28.5 16.16 15.96 1.21 34.99 1.21c10.5 0 17.98 4.12 23.6 9.49l-6.64 6.64c-4.03-3.78-9.49-6.72-16.97-6.72-13.86 0-24.7 11.17-24.7 25.03 0 13.86 10.84 25.03 24.7 25.03 8.99 0 14.11-3.61 17.39-6.89 2.66-2.66 4.41-6.46 5.1-11.65l-22.18.27z"/>
-            </svg>
+        <div className="fg-aval-topo reveal">
+          <div>
+            <span className="text-xs font-semibold text-fg-bronze uppercase tracking-widest">Quem já contratou</span>
+            <h2 className="fg-h2 text-fg-navy mt-2">Avaliações de clientes no Google</h2>
           </div>
-          <div className="text-5xl font-extrabold text-fg-navy">5.0</div>
-          <div className="flex justify-center gap-1 my-2">
-            {[...Array(5)].map((_, i) => <span key={i} className="text-yellow-400 text-xl">★</span>)}
+          <div className="fg-aval-nota">
+            <p><strong>5,0</strong><span role="img" aria-label="5 estrelas">★★★★★</span></p>
+            <Cta href={MAPS_URL} target="_blank" rel="noopener noreferrer" variante="contorno" compacto>Ver no Google Maps</Cta>
           </div>
-          <p className="text-sm text-gray-500">Avaliações de clientes no Google</p>
-          <Cta href={MAPS_URL} target="_blank" rel="noopener noreferrer" variante="navy" compacto className="mt-4">Ver no Google Maps</Cta>
         </div>
 
         {/* Carousel */}
         <div className="relative"
           onMouseEnter={stopAuto}
           onMouseLeave={startAuto}>
-          <div className="overflow-hidden rounded">
+          <div className="overflow-hidden rounded py-4 -my-4">
             <div className="flex transition-transform duration-500 ease-out"
               style={{ transform: `translateX(-${pct}%)` }}>
               {REVIEWS.map(r => (
                 <div key={r.name} className="flex-shrink-0 px-2.5 box-border"
                   style={{ width: `${100 / visible}%` }}>
-                  <div className="bg-white rounded-xl p-5 shadow-sm h-full flex flex-col gap-2.5">
-                    <div className="flex items-center gap-2.5">
-                      <div className="w-10 h-10 rounded-full flex items-center justify-center text-white font-bold text-sm flex-shrink-0"
-                        style={{ background: r.color }}>{r.initials}</div>
-                      <div>
-                        <div className="font-semibold text-fg-navy text-sm">{r.name}</div>
-                        <div className="text-xs text-gray-400">{r.time}</div>
-                      </div>
+                  <div className="fg-aval-card">
+                    <div className="flex items-center gap-3">
+                      <div className="fg-aval-ini" aria-hidden="true">{r.initials}</div>
+                      <div className="font-semibold text-fg-navy text-sm">{r.name}</div>
                     </div>
-                    <div className="flex gap-0.5">
-                      {[...Array(r.rating)].map((_, i) => <span key={i} className="text-yellow-400 text-sm">★</span>)}
-                    </div>
+                    <div className="fg-aval-estrelas" role="img" aria-label={`${r.rating} estrelas`}>{'★'.repeat(r.rating)}</div>
                     <p className="text-sm text-gray-600 leading-relaxed flex-1">"{r.text}"</p>
                   </div>
                 </div>
@@ -333,6 +319,24 @@ export default function Home() {
         </div>
       </div>
 
+      {/* PARCEIROS: logo abaixo da capa e dos números */}
+      <section className="py-10 bg-white overflow-hidden fg-partners">
+        <div className="container mb-6 text-center reveal">
+          <span className="text-xs font-semibold text-gray-500 uppercase tracking-widest">Mais de 25 seguradoras parceiras</span>
+        </div>
+        {/* A fila se repete 6 vezes e anda exatamente uma repetição por volta
+            (1/6 da largura, no index.css). Com só duas repetições a fila ficava
+            mais curta que a tela em monitor largo e sobrava um vão em branco. */}
+        <div className="fg-partners-track">
+          {Array.from({ length: 6 }, (_, volta) => PARTNERS.map(p => (
+            <img key={`${volta}-${p.src}`} src={p.src} title={p.name}
+              alt={volta === 0 ? p.name : ''} aria-hidden={volta === 0 ? undefined : true}
+              className="fg-partners-logo"
+              width="120" height="40" decoding="async" />
+          )))}
+        </div>
+      </section>
+
       {/* MODALIDADES: índice em linhas com painel (ver IndiceModalidades.tsx) */}
       <IndiceModalidades mods={MODALIDADES} detalhes={DETALHES} waUrl={WA_URL} />
 
@@ -435,24 +439,6 @@ export default function Home() {
               <Cta href={WA_URL} target="_blank" rel="noopener noreferrer" variante="navy" className="mt-6">Falar direto comigo</Cta>
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* PARCEIROS */}
-      <section className="py-12 bg-white overflow-hidden fg-partners">
-        <div className="container mb-6 text-center reveal">
-          <span className="text-xs font-semibold text-gray-400 uppercase tracking-widest">Seguradoras parceiras</span>
-        </div>
-        {/* A fila se repete 6 vezes e anda exatamente uma repetição por volta
-            (1/6 da largura, no index.css). Com só duas repetições a fila ficava
-            mais curta que a tela em monitor largo e sobrava um vão em branco. */}
-        <div className="fg-partners-track">
-          {Array.from({ length: 6 }, (_, volta) => PARTNERS.map(p => (
-            <img key={`${volta}-${p.src}`} src={p.src} title={p.name}
-              alt={volta === 0 ? p.name : ''} aria-hidden={volta === 0 ? undefined : true}
-              className="fg-partners-logo"
-              width="120" height="40" decoding="async" />
-          )))}
         </div>
       </section>
 
