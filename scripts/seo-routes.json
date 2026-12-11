@@ -6,7 +6,8 @@
     "canonical": "https://fegsegurogarantia.com.br/",
     "og_title": "Seguro Garantia | Emissão em até 2h | F&G Corretora",
     "og_description": "Emitimos Seguro Garantia em até 2 horas. 11 modalidades. Parceiros: Tokio, AXA, Pottencial. F&G Corretora, Boituva SP.",
-    "og_image": "https://fegsegurogarantia.com.br/logo-shield.webp"
+    "og_image": "https://fegsegurogarantia.com.br/og/home.jpg",
+    "og_image_alt": "F&G Seguro Garantia: Seguro Garantia para licitações, contratos e processos, com emissão em até 2h"
   },
   "seguro-garantia-licitante": {
     "slug": "seguro-garantia-licitante",
@@ -15,7 +16,8 @@
     "canonical": "https://fegsegurogarantia.com.br/seguro-garantia-licitante/",
     "og_title": "Seguro Garantia Licitante | Lei 14.133/2021 | F&G",
     "og_description": "Emitimos Seguro Garantia Licitante em até 2 horas. Para licitações públicas sob a Lei 14.133/2021.",
-    "og_image": "https://fegsegurogarantia.com.br/logo-shield.webp"
+    "og_image": "https://fegsegurogarantia.com.br/og/seguro-garantia-licitante.jpg",
+    "og_image_alt": "Seguro Garantia Licitante: emissão em até 2h com a F&G Seguro Garantia"
   },
   "seguro-garantia-execucao-contrato": {
     "slug": "seguro-garantia-execucao-contrato",
@@ -24,7 +26,8 @@
     "canonical": "https://fegsegurogarantia.com.br/seguro-garantia-execucao-contrato/",
     "og_title": "Seguro Garantia Execução de Contrato | Performance Bond | F&G",
     "og_description": "Garantia de Execução de Contrato para obras e serviços. Emissão em até 2 horas. F&G Corretora.",
-    "og_image": "https://fegsegurogarantia.com.br/logo-shield.webp"
+    "og_image": "https://fegsegurogarantia.com.br/og/seguro-garantia-execucao-contrato.jpg",
+    "og_image_alt": "Seguro Garantia de Execução de Contrato: emissão em até 2h com a F&G Seguro Garantia"
   },
   "seguro-garantia-judicial": {
     "slug": "seguro-garantia-judicial",
@@ -33,7 +36,8 @@
     "canonical": "https://fegsegurogarantia.com.br/seguro-garantia-judicial/",
     "og_title": "Seguro Garantia Judicial | Execução Fiscal e Ações Cíveis | F&G",
     "og_description": "Substitua a penhora e o depósito judicial por Seguro Garantia Judicial em execuções fiscais e ações cíveis.",
-    "og_image": "https://fegsegurogarantia.com.br/logo-shield.webp"
+    "og_image": "https://fegsegurogarantia.com.br/og/seguro-garantia-judicial.jpg",
+    "og_image_alt": "Seguro Garantia Judicial: emissão em até 2h com a F&G Seguro Garantia"
   },
   "seguro-garantia-locaticia": {
     "slug": "seguro-garantia-locaticia",
@@ -42,7 +46,8 @@
     "canonical": "https://fegsegurogarantia.com.br/seguro-garantia-locaticia/",
     "og_title": "Garantia Locatícia | Sem Fiador, Sem Caução | F&G",
     "og_description": "Substitua fiador e caução pelo Seguro Garantia Locatício. Aprovação rápida. F&G Corretora.",
-    "og_image": "https://fegsegurogarantia.com.br/logo-shield.webp"
+    "og_image": "https://fegsegurogarantia.com.br/og/seguro-garantia-locaticia.jpg",
+    "og_image_alt": "Garantia Locatícia: emissão em até 2h com a F&G Seguro Garantia"
   },
   "seguro-garantia-adicional": {
     "slug": "seguro-garantia-adicional",
@@ -51,7 +56,8 @@
     "canonical": "https://fegsegurogarantia.com.br/seguro-garantia-adicional/",
     "og_title": "Seguro Garantia Adicional | Art. 59 § 5º Lei 14.133 | F&G",
     "og_description": "Garantia Adicional para propostas abaixo de 85% do valor de referência. Emissão expressa. F&G Corretora.",
-    "og_image": "https://fegsegurogarantia.com.br/logo-shield.webp"
+    "og_image": "https://fegsegurogarantia.com.br/og/seguro-garantia-adicional.jpg",
+    "og_image_alt": "Seguro Garantia Adicional: emissão em até 2h com a F&G Seguro Garantia"
   },
   "seguro-garantia-energia": {
     "slug": "seguro-garantia-energia",
@@ -60,7 +66,8 @@
     "canonical": "https://fegsegurogarantia.com.br/seguro-garantia-energia/",
     "og_title": "Seguro Garantia de Energia | CCEE Mercado Livre | F&G",
     "og_description": "Garantia para operações de compra e venda de energia no mercado livre. Substitui depósito de margem.",
-    "og_image": "https://fegsegurogarantia.com.br/logo-shield.webp"
+    "og_image": "https://fegsegurogarantia.com.br/og/seguro-garantia-energia.jpg",
+    "og_image_alt": "Seguro Garantia Compra e Venda de Energia: emissão em até 2h com a F&G Seguro Garantia"
   },
   "perguntas-frequentes": {
     "slug": "perguntas-frequentes",
@@ -69,7 +76,8 @@
     "canonical": "https://fegsegurogarantia.com.br/perguntas-frequentes/",
     "og_title": "FAQ Seguro Garantia | Perguntas e Respostas | F&G",
     "og_description": "Dúvidas sobre Seguro Garantia respondidas. Custo, prazo, modalidades e como contratar. F&G Corretora.",
-    "og_image": "https://fegsegurogarantia.com.br/logo-shield.webp"
+    "og_image": "https://fegsegurogarantia.com.br/og/home.jpg",
+    "og_image_alt": "F&G Seguro Garantia: Seguro Garantia para licitações, contratos e processos, com emissão em até 2h"
   },
   "blog": {
     "slug": "blog",
@@ -78,7 +86,8 @@
     "canonical": "https://fegsegurogarantia.com.br/blog/",
     "og_title": "Blog F&G Corretora | Seguro Garantia",
     "og_description": "Artigos sobre Seguro Garantia, licitações e Lei 14.133/21. F&G Corretora.",
-    "og_image": "https://fegsegurogarantia.com.br/logo-shield.webp"
+    "og_image": "https://fegsegurogarantia.com.br/og/home.jpg",
+    "og_image_alt": "F&G Seguro Garantia: Seguro Garantia para licitações, contratos e processos, com emissão em até 2h"
   },
   "seguro-garantia-judicial-trabalhista": {
     "slug": "seguro-garantia-judicial-trabalhista",
@@ -87,7 +96,8 @@
     "canonical": "https://fegsegurogarantia.com.br/seguro-garantia-judicial-trabalhista/",
     "og_title": "Seguro Garantia Judicial Trabalhista | Depósito Recursal",
     "og_description": "Substitua o depósito recursal por Seguro Garantia Judicial Trabalhista, no padrão do Ato Conjunto TST 1/2019. Emissão em até 2 horas. F&G Corretora.",
-    "og_image": "https://fegsegurogarantia.com.br/logo-shield.webp"
+    "og_image": "https://fegsegurogarantia.com.br/og/seguro-garantia-judicial-trabalhista.jpg",
+    "og_image_alt": "Seguro Garantia Judicial Trabalhista: emissão em até 2h com a F&G Seguro Garantia"
   },
   "seguro-garantia-aduaneiro": {
     "slug": "seguro-garantia-aduaneiro",
@@ -96,7 +106,8 @@
     "canonical": "https://fegsegurogarantia.com.br/seguro-garantia-aduaneiro/",
     "og_title": "Seguro Garantia Aduaneiro | Trânsito e Tributos Suspensos",
     "og_description": "Seguro aduaneiro para o regime de trânsito: garante os tributos suspensos no TRTA perante a Receita Federal. F&G Corretora.",
-    "og_image": "https://fegsegurogarantia.com.br/logo-shield.webp"
+    "og_image": "https://fegsegurogarantia.com.br/og/seguro-garantia-aduaneiro.jpg",
+    "og_image_alt": "Seguro Garantia Aduaneiro: emissão em até 2h com a F&G Seguro Garantia"
   },
   "seguro-garantia-loteamento": {
     "slug": "seguro-garantia-loteamento",
@@ -105,7 +116,8 @@
     "canonical": "https://fegsegurogarantia.com.br/seguro-garantia-loteamento/",
     "og_title": "Seguro Garantia de Loteamento | Obras de Infraestrutura",
     "og_description": "Garantia de execução das obras de infraestrutura exigida para registrar o loteamento (Lei 6.766/79, art. 18, V). F&G Corretora.",
-    "og_image": "https://fegsegurogarantia.com.br/logo-shield.webp"
+    "og_image": "https://fegsegurogarantia.com.br/og/seguro-garantia-loteamento.jpg",
+    "og_image_alt": "Seguro Garantia de Loteamento: emissão em até 2h com a F&G Seguro Garantia"
   },
   "seguro-garantia-adiantamento-pagamento": {
     "slug": "seguro-garantia-adiantamento-pagamento",
@@ -114,7 +126,8 @@
     "canonical": "https://fegsegurogarantia.com.br/seguro-garantia-adiantamento-pagamento/",
     "og_title": "Seguro Garantia de Adiantamento de Pagamento",
     "og_description": "Garantia do valor adiantado em contratos de obra e fornecimento. Lei 14.133/2021, art. 145. F&G Corretora.",
-    "og_image": "https://fegsegurogarantia.com.br/logo-shield.webp"
+    "og_image": "https://fegsegurogarantia.com.br/og/seguro-garantia-adiantamento-pagamento.jpg",
+    "og_image_alt": "Seguro Garantia Adiantamento de Pagamento: emissão em até 2h com a F&G Seguro Garantia"
   },
   "seguro-garantia-trabalhista-previdenciario": {
     "slug": "seguro-garantia-trabalhista-previdenciario",
@@ -123,7 +136,8 @@
     "canonical": "https://fegsegurogarantia.com.br/seguro-garantia-trabalhista-previdenciario/",
     "og_title": "Cobertura de Obrigações Trabalhistas e Previdenciárias",
     "og_description": "Cobertura adicional do Seguro Garantia para verbas trabalhistas e previdenciárias. Lei 14.133/2021, art. 121, § 3º. F&G Corretora.",
-    "og_image": "https://fegsegurogarantia.com.br/logo-shield.webp"
+    "og_image": "https://fegsegurogarantia.com.br/og/seguro-garantia-trabalhista-previdenciario.jpg",
+    "og_image_alt": "Seguro Garantia Obrigações Trabalhistas e Previdenciárias: emissão em até 2h com a F&G Seguro Garantia"
   },
   "area-do-cliente": {
     "slug": "area-do-cliente",
@@ -132,7 +146,8 @@
     "canonical": "https://fegsegurogarantia.com.br/area-do-cliente/",
     "og_title": "Fazer login | F&G Seguro Garantia",
     "og_description": "Área do Cliente, Portal do Parceiro e Portal do Corretor da F&G Seguro Garantia.",
-    "og_image": "https://fegsegurogarantia.com.br/logo-shield.webp"
+    "og_image": "https://fegsegurogarantia.com.br/og/home.jpg",
+    "og_image_alt": "F&G Seguro Garantia: Seguro Garantia para licitações, contratos e processos, com emissão em até 2h"
   },
   "seguro-garantia-cartorios": {
     "slug": "seguro-garantia-cartorios",
@@ -141,6 +156,7 @@
     "canonical": "https://fegsegurogarantia.com.br/seguro-garantia-cartorios/",
     "og_title": "Seguro Garantia para Cartórios | F&G",
     "og_description": "Garantia de solvência trabalhista para serventias extrajudiciais, conforme o Provimento CNJ 227/2026.",
-    "og_image": "https://fegsegurogarantia.com.br/logo-shield.webp"
+    "og_image": "https://fegsegurogarantia.com.br/og/seguro-garantia-cartorios.jpg",
+    "og_image_alt": "Seguro Garantia para Cartórios: emissão em até 2h com a F&G Seguro Garantia"
   }
 }

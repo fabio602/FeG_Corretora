@@ -254,14 +254,12 @@ export default function Home() {
 
   return (
     <>
+      {/* Mesmos textos do <head> estático (legacy/index.html): o que o Google lê no
+          HTML inicial é o que fica depois que o JavaScript carrega. */}
       <Helmet>
-        <title>Seguro Garantia | Emissão em até 2h | F&G Corretora Boituva SP</title>
+        <title>Seguro Garantia | Emissão em até 2h | F&G Corretora, Boituva SP</title>
         <meta name="description" content="Corretora especializada em Seguro Garantia para licitações e contratos. Analisamos o edital e emitimos a apólice em até 2 horas. Boituva, SP. Atendemos todo o Brasil." />
         <link rel="canonical" href="https://fegsegurogarantia.com.br/" />
-        <meta property="og:title" content="Seguro Garantia | Emissão em até 2h | F&G Corretora" />
-        <meta property="og:description" content="Corretora especializada em Seguro Garantia. Emissão em até 2 horas. Atendemos todo o Brasil." />
-        <meta property="og:url" content="https://fegsegurogarantia.com.br/" />
-        <meta property="og:type" content="website" />
       </Helmet>
 
       {/* HERO: título no alto, botões e nota do Google na base (ver HeroCena.tsx) */}
@@ -332,7 +330,7 @@ export default function Home() {
             <img key={`${volta}-${p.src}`} src={p.src} title={p.name}
               alt={volta === 0 ? p.name : ''} aria-hidden={volta === 0 ? undefined : true}
               className="fg-partners-logo"
-              width="120" height="40" decoding="async" />
+              width="120" height="40" decoding="async" loading="lazy" />
           )))}
         </div>
       </section>

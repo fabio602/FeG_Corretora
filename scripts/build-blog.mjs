@@ -626,7 +626,12 @@ function buildBlogListing(articles) {
   <meta property="og:description" content="Artigos e guias sobre Seguro Garantia para licitacoes e contratos publicos." />
   <meta property="og:url" content="https://fegsegurogarantia.com.br/blog/" />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="https://fegsegurogarantia.com.br/og-image.jpg" />
+  <meta property="og:image" content="https://fegsegurogarantia.com.br/og/home.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="F&amp;G Seguro Garantia: emissão em até 2h" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://fegsegurogarantia.com.br/og/home.jpg" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#243444" />
