@@ -3,7 +3,7 @@ import type { AnchorHTMLAttributes, ButtonHTMLAttributes } from 'react'
 /* Botão padrão do site: pílula com a seta dentro de um círculo.
    No hover o texto rola e a seta gira. Estilos em index.css (.fg-btn). */
 
-type Variante = 'bronze' | 'navy' | 'contorno' | 'claro'
+type Variante = 'bronze' | 'navy' | 'contorno' | 'claro' | 'vidro'
 type Extra = { children: string; variante?: Variante; compacto?: boolean; bloco?: boolean }
 
 function classes(variante: Variante, compacto?: boolean, bloco?: boolean, extra = '') {

@@ -185,38 +185,49 @@ h1, h2, h3, h4 {
 @media (prefers-reduced-motion:reduce){.fg-btn,.fg-btn-t>span,.fg-btn-a,.fg-btn-a svg{transition:none}}
 
 /* ── Topo da home: foto de obra em movimento (HeroCena.tsx) ───────────── */
-.fg-cena{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;min-height:clamp(35rem,84vh,52rem);padding:7.5rem 0 4.5rem;color:#fff;background:#1A2733 linear-gradient(#16202E,#243444 45%,#7A5246 80%,#E2A86C)}
-.fg-cena-foto{position:absolute;left:-5%;top:-5%;width:110%;height:110%;max-width:none;object-fit:cover;z-index:-3;pointer-events:none;filter:saturate(.75) brightness(.82);animation:fg-cena-kb 36s ease-in-out infinite alternate;transition:translate .6s ease-out}
+.fg-cena{position:relative;isolation:isolate;overflow:hidden;display:flex;min-height:clamp(38rem,92vh,54rem);padding:8.5rem 0 3.5rem;color:#fff;background:#0B1220}
+.fg-cena-foto{position:absolute;left:-5%;top:-5%;width:110%;height:110%;max-width:none;object-fit:cover;object-position:22% 50%;z-index:-3;pointer-events:none;animation:fg-cena-kb 36s ease-in-out infinite alternate;transition:translate .6s ease-out}
 @keyframes fg-cena-kb{from{transform:scale(1)}to{transform:scale(1.12) translate(-2%,-1.5%)}}
-.fg-cena::before{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;background:linear-gradient(rgba(22,32,46,.9),rgba(36,52,68,.62) 45%,rgba(122,82,70,.44) 78%,rgba(226,168,108,.4))}
-.fg-cena::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,rgba(16,24,35,.66),rgba(16,24,35,0) 68%)}
-.fg-cena>.container{width:100%}
-.fg-cena-selo{display:inline-flex;align-items:center;gap:.5rem;margin-bottom:1.5rem;font-size:.6875rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#EAC8AC}
-.fg-cena-h1{font-weight:400;font-size:clamp(2.5rem,5vw,4.75rem);line-height:1.02;letter-spacing:-.02em;max-width:20ch;margin-bottom:1.5rem;color:#fff;text-wrap:balance}
+.fg-cena::before{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;background:linear-gradient(90deg,rgba(8,13,24,.82),rgba(8,13,24,.45) 38%,rgba(8,13,24,0) 68%)}
+.fg-cena::after{content:"";position:absolute;left:0;right:0;bottom:0;height:46%;z-index:-1;pointer-events:none;background:linear-gradient(rgba(8,13,24,0),rgba(8,13,24,.9))}
+.fg-cena>.container{width:100%;display:flex;flex-direction:column;justify-content:space-between;gap:3.5rem}
+.fg-cena-selo{margin-bottom:1.375rem;font-size:.8125rem;font-weight:400;letter-spacing:.24em;text-transform:uppercase;color:#EAC8AC}
+.fg-cena-h1{font-weight:300;font-size:clamp(2.25rem,4.4vw,3.875rem);line-height:1.04;letter-spacing:-.02em;margin:0;color:#fff}
 .fg-cena-h1 em{font-style:italic;color:#EAC8AC}
-.fg-cena-p{max-width:58ch;margin-bottom:2rem;font-size:1.0625rem;line-height:1.65;color:rgba(255,255,255,.88)}
-.fg-cena-acoes{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;margin-bottom:1.25rem}
-.fg-cena-nota{font-size:.9375rem;color:rgba(255,255,255,.9)}
-.fg-cena-nota strong{color:#EAC8AC;font-weight:700}
+.fg-cena-base{display:flex;flex-wrap:wrap;align-items:flex-end;gap:2rem 3.5rem}
+.fg-cena-acoes{flex:0 1 22.5rem;min-width:16.25rem;display:flex;flex-direction:column;gap:.75rem}
+.fg-cena-acoes>.fg-btn{height:3.5rem}
+.fg-btn--vidro{background:rgba(246,241,234,.13);box-shadow:inset 0 0 0 1px rgba(246,241,234,.22);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font-size:.9375rem;font-weight:500;letter-spacing:0;text-transform:none}
+.fg-btn--vidro:hover{background:rgba(246,241,234,.26)}
+.fg-btn--vidro .fg-btn-a{background:rgba(246,241,234,.16)}
+.fg-btn--vidro:hover .fg-btn-a{background:#fff;color:var(--fg-navy)}
+.fg-cena-info{flex:1 1 24rem;min-width:0;max-width:45rem;display:flex;flex-direction:column;gap:.875rem}
+.fg-cena-nota{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;font-size:.875rem;font-weight:600;color:#EAC8AC;text-decoration:none}
+.fg-cena-nota:hover{color:#fff}
+.fg-cena-nota-selo{padding:.25rem .5625rem;border-radius:4px;background:#F6F1EA;color:#0B1220;font-size:.6875rem;letter-spacing:.12em;text-transform:uppercase}
+.fg-cena-p{margin:0;font-size:1.125rem;font-weight:300;line-height:1.6;color:rgba(246,241,234,.92)}
+.fg-cena-tags{display:flex;flex-wrap:wrap;gap:.5rem 1.125rem;margin:0;font-size:.875rem;color:rgba(246,241,234,.8)}
+.fg-cena-tags a{color:inherit;text-decoration:underline;text-underline-offset:4px}
+.fg-cena-tags a:hover{color:#fff}
+.fg-cena-nota-cel{font-size:.9375rem;color:rgba(255,255,255,.9)}
+.fg-cena-nota-cel strong{color:#EAC8AC;font-weight:700}
 .fg-so-cel{display:none}
 /* Celular: só título, uma frase, o botão em largura total e a nota do Google.
    Sem selo e sem "Como funciona"; os três números fecham a primeira tela. */
 @media (max-width:767px){
   .fg-so-desk{display:none!important}
   .fg-so-cel{display:block}
-  .fg-cena{align-items:flex-start;min-height:min(40rem,80svh);padding:6.75rem 0 3rem}
-  .fg-cena-foto{object-position:58% 50%;filter:saturate(.8) brightness(.95)}
-  .fg-cena::before{background:linear-gradient(rgba(22,32,46,.92),rgba(30,44,60,.72) 48%,rgba(122,82,70,.28) 76%,rgba(226,168,108,.26))}
-  .fg-cena::after{background:none}
-  .fg-cena-selo{font-size:.625rem;letter-spacing:.14em;margin-bottom:1.1rem}
-  .fg-cena-h1{font-size:clamp(2.25rem,10.4vw,3rem);margin-bottom:1.1rem}
-  .fg-cena-p{margin-bottom:1.5rem}
-  .fg-cena-acoes{flex-direction:column;align-items:stretch;gap:.9rem}
-  .fg-cena-acoes>.fg-btn--bronze{display:flex;width:100%;height:3.5rem}
-  .fg-cena-nota{text-align:center}
-  .fg-cena-como{align-self:center;height:auto;padding:.25rem 0;background:none!important;box-shadow:none;color:#fff!important;text-decoration:underline;text-underline-offset:5px}
-  .fg-cena-como .fg-btn-a{display:none}
-  .fg-cena-como .fg-btn-t{margin:0}
+  .fg-cena{min-height:min(40rem,80svh);padding:6.75rem 0 2.5rem}
+  .fg-cena-foto{object-position:50% 50%}
+  .fg-cena::before{background:linear-gradient(rgba(8,13,24,.8),rgba(8,13,24,.42) 45%,rgba(8,13,24,.5))}
+  .fg-cena::after{height:60%;background:linear-gradient(rgba(8,13,24,0),rgba(8,13,24,.94))}
+  .fg-cena>.container{gap:2rem}
+  .fg-cena-h1{font-size:clamp(2.25rem,10.4vw,3rem)}
+  .fg-cena-base{flex-direction:column;align-items:stretch;gap:1.5rem}
+  .fg-cena-info{order:-1;flex:none}
+  .fg-cena-p{font-size:1.0625rem;font-weight:400}
+  .fg-cena-acoes{flex:none;gap:.9rem}
+  .fg-cena-nota-cel{text-align:center}
   .fg-stats{display:grid!important;grid-template-columns:repeat(3,1fr)}
   .fg-stats>*{padding-left:.5rem;padding-right:.5rem}
 }
