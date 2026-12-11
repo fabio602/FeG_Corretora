@@ -355,3 +355,16 @@ h1, h2, h3, h4 {
 @keyframes fg-jornada-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .fg-jornada-painel:not([hidden]){animation:fg-jornada-in .35s ease-out}
 @media (prefers-reduced-motion:reduce){.fg-jornada-painel:not([hidden]){animation:none}}
+
+/* Home: seção Área do cliente (tela real do portal numa moldura de navegador) */
+.fg-portal{padding:5rem 0}
+.fg-portal-grade{display:grid;gap:2.5rem;align-items:center}
+.fg-portal-ok{display:grid;place-items:center;flex:none;width:1.25rem;height:1.25rem;border-radius:50%;background:var(--fg-bronze);color:#fff}
+.fg-portal-tela{position:relative;display:block;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 30px 60px rgba(36,52,68,.22);transition:transform .4s ease,box-shadow .4s ease}
+.fg-portal-tela:hover{transform:translateY(-6px);box-shadow:0 38px 70px rgba(36,52,68,.28)}
+.fg-portal-tela img{display:block;width:100%;height:auto}
+.fg-portal-barra{display:flex;align-items:center;gap:7px;padding:11px 14px;background:#E7E1D8}
+.fg-portal-barra i{width:10px;height:10px;border-radius:50%;background:#B9AFA2}
+.fg-portal-barra b{margin-left:12px;flex:1;max-width:22rem;padding:4px 14px;border-radius:999px;background:#F6F1EA;font:400 12px/1.4 'IBM Plex Sans',system-ui,sans-serif;color:#4A5562;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (min-width:768px){.fg-portal{padding:6.5rem 0}.fg-portal-grade{grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:4rem}}
+@media (prefers-reduced-motion:reduce){.fg-portal-tela{transition:none}}

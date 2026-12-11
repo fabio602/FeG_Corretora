@@ -26,6 +26,7 @@ const REVIEWS = [
 ]
 
 const MAPS_URL = 'https://share.google/AtTRA9nk7u7cOrOaa'
+const PORTAL_CLIENTE_URL = 'https://hub.fegsegurogarantia.com/apolices.html'
 
 // Conteúdo que abre dentro de cada card. Os percentuais vêm da lei do objeto
 // principal (14.133, CPC, CLT, Lei 8.245), não da regra do seguro.
@@ -378,6 +379,32 @@ export default function Home() {
 
       {/* REVIEWS */}
       <ReviewCarousel />
+
+      {/* ÁREA DO CLIENTE: tela real do portal (hub) e acesso direto */}
+      <section id="area-do-cliente" className="fg-portal bg-fg-bg">
+        <div className="container fg-portal-grade">
+          <div className="reveal">
+            <span className="text-xs font-semibold text-fg-bronze uppercase tracking-widest">Área do cliente</span>
+            <h2 className="fg-h2 text-fg-navy mt-2 mb-5">Suas apólices, boletos e comprovantes na palma da mão.</h2>
+            <p className="text-gray-600 leading-relaxed mb-5 prose-limit">
+              Acesse pelo celular ou pelo computador, só com o seu CNPJ. Enviamos um código para o e-mail cadastrado, sem precisar criar senha.
+            </p>
+            <ul className="space-y-3 mb-8">
+              {['Baixe a apólice sempre que precisar', 'Segunda via de boleto e comprovante de pagamento', 'Acompanhe vigências e peça endosso ou renovação'].map(t => (
+                <li key={t} className="flex items-center gap-3 text-sm text-fg-navy">
+                  <span className="fg-portal-ok" aria-hidden="true"><IconCheck className="w-3 h-3" /></span>{t}
+                </li>
+              ))}
+            </ul>
+            <Cta href={PORTAL_CLIENTE_URL} variante="contorno">Acessar a Área do cliente</Cta>
+          </div>
+          <a href={PORTAL_CLIENTE_URL} className="fg-portal-tela reveal" aria-label="Abrir a Área do cliente">
+            <span className="fg-portal-barra" aria-hidden="true"><i /><i /><i /><b>hub.fegsegurogarantia.com</b></span>
+            <img src="/portal-cliente-tela.webp" width="1057" height="894" loading="lazy"
+              alt="Tela de entrada da Área do cliente da F&G, com acesso pelo CNPJ" />
+          </a>
+        </div>
+      </section>
 
       {/* QUEM SOMOS */}
       <section id="quem-somos" className="relative overflow-hidden py-20 md:py-24 bg-fg-bg">
