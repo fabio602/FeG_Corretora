@@ -65,7 +65,7 @@ mkdirSync(join(DIST, 'assets'), { recursive: true })
 
 // ── 2. Copia bundle antigo ──────────────────────────────────────────────────
 console.log('📦 Copiando bundle legado…')
-copyFileSync(join(LEGACY, 'assets', 'index-CjjmTVdx.js'),  join(DIST, 'assets', 'index-CjjmTVdx.js'))
+copyFileSync(join(LEGACY, 'assets', 'index-CZiAhbWu.js'),  join(DIST, 'assets', 'index-CZiAhbWu.js'))
 copyFileSync(join(LEGACY, 'assets', 'index-Ykea4B2G.css'), join(DIST, 'assets', 'index-Ykea4B2G.css'))
 
 // ── 3. Copia scripts de injeção ─────────────────────────────────────────────
@@ -111,7 +111,7 @@ const routes = JSON.parse(readFileSync(join(__dirname, 'seo-routes.json'), 'utf-
 // scroll-top.js, hero-v4.js, reviews.js e ui-fixes.js sairam daqui:
 // os arquivos nao existem no repositorio e davam 404 em toda pagina interna.
 // O bundle React ja faz o que eles faziam (ScrollToTop, carrossel de avaliacoes).
-const ASSET_BLOCK = `  <script type="module" crossorigin src="/assets/index-CjjmTVdx.js"></script>
+const ASSET_BLOCK = `  <script type="module" crossorigin src="/assets/index-CZiAhbWu.js"></script>
   <link rel="preload" as="style" href="/assets/index-Ykea4B2G.css">
   <link rel="stylesheet" crossorigin href="/assets/index-Ykea4B2G.css">`
 
@@ -493,7 +493,7 @@ const MODALITY_FAQS = {
     { q: "Por quanto tempo a apólice precisa valer?", a: "No mínimo 1 ano, com a renovação comprovada 30 dias antes do vencimento (art. 13, § 2º, II). A renovação não é automática, porque passa por nova análise de risco da seguradora. Por isso é bom começar a renovação bem antes desse prazo." },
     { q: "O valor da garantia muda?", a: "Muda. O valor é atualizado todo ano, junto com a nova declaração. A garantia é liberada quando uma nova declaração mostra que os bens voltaram a cobrir o passivo (art. 13, § 3º)." },
     { q: "Quanto custa?", a: "Depende do valor do déficit, do prazo e da análise de crédito que cada seguradora faz do titular. Depois do questionário de risco, enviamos a cotação das seguradoras que aceitarem o risco." },
-    { q: "O que preciso enviar?", a: "O questionário de risco (dados da serventia, quadro de empregados e indicadores financeiros) e as declarações de passivo e de solvência. Os documentos podem ser enviados depois do questionário." },
+    { q: "O que preciso enviar?", a: "O questionário de risco já mostra tudo o que é preciso: dados da serventia, quadro de empregados, indicadores financeiros e a lista de documentos do titular, além das declarações de passivo e de solvência. Os documentos podem ser enviados depois de responder o questionário." },
     { q: "Se a seguradora pagar, o titular fica livre da dívida?", a: "Não. A contratação inclui um contrato de contragarantia. Depois de pagar, a seguradora pode cobrar do titular o que indenizou." },
     { q: "Meu cartório é Classe 1. Preciso cumprir o Provimento?", a: "Não, a Classe 1 é dispensada (art. 19). Pelo Provimento 243/2026, a Classe 1 é a serventia com receita bruta semestral de até R$ 300.000, valor corrigido todo ano. Confirme a classe atual antes de concluir que a sua serventia está dispensada." },
     { q: "Em São Paulo, onde apresento a garantia?", a: "A CGJ orientou que as providências do Provimento 227 sejam tomadas junto ao Juízo Corregedor Permanente (Comunicado CG nº 724/2026)." },
