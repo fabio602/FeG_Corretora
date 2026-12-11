@@ -492,6 +492,40 @@ export const MODALIDADES = [
       { icon: '📊', title: 'Cotamos com as seguradoras', desc: 'Cada seguradora faz a sua análise de risco antes de aceitar a garantia.' },
       { icon: '✅', title: 'Apólice no valor do déficit', desc: 'Com vigência mínima de um ano, para apresentar no prazo da notificação.' },
     ],
+    // Passo a passo interativo (componente JornadaPassos). Mesmas regras do Provimento citadas acima.
+    jornada: {
+      titulo: 'Do déficit à apólice, passo a passo',
+      intro: 'Escolha uma etapa para ver o que acontece, quem faz e qual é o prazo.',
+      passos: [
+        { titulo: 'Declaração anual', quem: 'Titular e contador', prazo: 'Até 31 de março', texto: 'O titular entrega a declaração de passivo trabalhista (art. 3º) e a declaração de solvência (art. 8º), indicando os bens e direitos livres que tem para cobrir esse passivo.' },
+        { titulo: 'Déficit apontado', quem: 'Titular', prazo: '60 dias após a notificação', texto: 'Quando os bens não alcançam o passivo, o titular é notificado. Ele pode regularizar a solvência, com mais bens ou aporte, ou apresentar garantia no valor do déficit: seguro garantia ou fiança bancária (art. 13).' },
+        { titulo: 'Questionário de risco', quem: 'Titular ou contador, com a F&G', prazo: 'Cerca de 15 minutos', texto: 'Dados da serventia, quadro de empregados e indicadores financeiros, com as declarações de passivo e de solvência. Os documentos podem ser enviados depois.' },
+        { titulo: 'Análise das seguradoras', quem: 'Seguradoras parceiras', prazo: 'Varia em cada caso', texto: 'Cada seguradora faz a sua análise de risco e de crédito do titular antes de aceitar a garantia. A contratação inclui um contrato de contragarantia entre o titular e a seguradora.' },
+        { titulo: 'Apólice emitida', quem: 'F&G e seguradora', prazo: 'Dentro do prazo da notificação', texto: 'A apólice garante 100% do déficit, com vigência mínima de 1 ano (art. 13, § 2º). A F&G confere a apólice contra o art. 13 antes de você apresentar.' },
+        { titulo: 'Renovação e liberação', quem: 'Titular, com a F&G', prazo: 'Renovação 30 dias antes do vencimento', texto: 'O valor é atualizado todo ano, com a nova declaração. A garantia é liberada quando uma nova declaração mostra que os bens voltaram a cobrir o passivo (art. 13, § 3º).' },
+      ],
+    },
+    paraQuemTitulo: 'Para quem é',
+    paraQuem: [
+      { titulo: 'Titular notificado com déficit', texto: 'Você tem 60 dias para regularizar a solvência ou apresentar garantia. A apólice cobre 100% do déficit sem tirar dinheiro do caixa da serventia.' },
+      { titulo: 'Titular que quer preservar o patrimônio', texto: 'Em vez de indicar mais bens ou fazer aporte, você apresenta a apólice no valor do déficit.' },
+      { titulo: 'Contador da serventia', texto: 'Você responde o questionário de risco pelo titular e anexa as declarações de passivo e de solvência. A F&G cota com as seguradoras e confere a apólice contra o art. 13.' },
+    ],
+    // Mesmas perguntas no FAQPage schema (scripts/build-legacy.mjs, MODALITY_FAQS).
+    faq: [
+      { q: 'Todo cartório é obrigado a contratar seguro garantia?', a: 'Não. A garantia só é exigida quando a declaração de solvência mostra déficit. Nesse caso o titular pode regularizar com mais bens ou aporte, ou apresentar seguro garantia ou fiança bancária (art. 13). Serventias da Classe 1 e as que estão sob interinidade ficam fora do Provimento (art. 19).' },
+      { q: 'O seguro garantia substitui a declaração de solvência?', a: 'Não. As declarações de passivo (art. 3º) e de solvência (art. 8º) continuam obrigatórias. A apólice entra só para cobrir o déficit.' },
+      { q: 'Qual deve ser o valor da apólice?', a: '100% do déficit de cobertura apurado (art. 13, § 2º, I).' },
+      { q: 'Por quanto tempo a apólice precisa valer?', a: 'No mínimo 1 ano, com a renovação comprovada 30 dias antes do vencimento (art. 13, § 2º, II). A renovação não é automática, porque passa por nova análise de risco da seguradora. Por isso é bom começar a renovação bem antes desse prazo.' },
+      { q: 'O valor da garantia muda?', a: 'Muda. O valor é atualizado todo ano, junto com a nova declaração. A garantia é liberada quando uma nova declaração mostra que os bens voltaram a cobrir o passivo (art. 13, § 3º).' },
+      { q: 'Quanto custa?', a: 'Depende do valor do déficit, do prazo e da análise de crédito que cada seguradora faz do titular. Depois do questionário de risco, enviamos a cotação das seguradoras que aceitarem o risco.' },
+      { q: 'O que preciso enviar?', a: 'O questionário de risco (dados da serventia, quadro de empregados e indicadores financeiros) e as declarações de passivo e de solvência. Os documentos podem ser enviados depois do questionário.' },
+      { q: 'Se a seguradora pagar, o titular fica livre da dívida?', a: 'Não. A contratação inclui um contrato de contragarantia. Depois de pagar, a seguradora pode cobrar do titular o que indenizou.' },
+      { q: 'Meu cartório é Classe 1. Preciso cumprir o Provimento?', a: 'Não, a Classe 1 é dispensada (art. 19). Pelo Provimento 243/2026, a Classe 1 é a serventia com receita bruta semestral de até R$ 300.000, valor corrigido todo ano. Confirme a classe atual antes de concluir que a sua serventia está dispensada.' },
+      { q: 'Em São Paulo, onde apresento a garantia?', a: 'A CGJ orientou que as providências do Provimento 227 sejam tomadas junto ao Juízo Corregedor Permanente (Comunicado CG nº 724/2026).' },
+      { q: 'A F&G é a seguradora?', a: 'Não. A F&G é uma corretora registrada na SUSEP (nº 242160653), dedicada exclusivamente a Seguro Garantia. Cotamos com seguradoras parceiras, e a aceitação depende da análise de risco de cada uma.' },
+    ],
+    guiaLink: { texto: 'Leia o guia completo do Provimento 227', href: '/blog/seguro-garantia-solvencia-trabalhista-cartorios/' },
     cta: { texto: 'Responder o questionário', href: 'https://solvencia.fegsegurogarantia.com' },
   },
 ]

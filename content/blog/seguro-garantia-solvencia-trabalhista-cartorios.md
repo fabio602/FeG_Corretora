@@ -22,7 +22,7 @@ faq:
   - q: "Qual deve ser o valor da apólice?"
     a: "100% do déficit de cobertura (art. 13, §2º, I), ou seja, a diferença entre o passivo e os bens identificados (art. 2º, IV). Não é preciso garantir o passivo inteiro."
   - q: "A renovação da apólice é automática?"
-    a: "Não costuma ser. A validade mínima é de 1 ano e a renovação deve ser comprovada 30 dias antes do vencimento (art. 13, §2º, II). No produto da Junto Seguros, por exemplo, a renovação depende de nova análise de risco, e a não renovação não caracteriza sinistro."
+    a: "Não costuma ser. A validade mínima é de 1 ano e a renovação deve ser comprovada 30 dias antes do vencimento (art. 13, §2º, II). Em geral a renovação depende de nova análise de risco da seguradora, e a não renovação não caracteriza sinistro."
   - q: "Meu cartório é Classe 1. Preciso cumprir o Provimento 227?"
     a: "O art. 19 exclui as serventias da Classe I do Provimento 213/2026 e as que estão sob interinidade. Pelo Provimento 243/2026, a Classe 1 tem receita bruta semestral de até R$ 300.000, valor corrigido anualmente. Confirme o enquadramento atual."
   - q: "Se a seguradora pagar, o titular fica livre da dívida?"
@@ -100,7 +100,7 @@ Sem regularização, a serventia pode ser submetida ao Regime Especial de Acompa
 
 ## Como funciona o seguro garantia para cartório?
 
-O seguro garantia tem várias modalidades, cada uma com regras próprias (se o produto é novo para você, veja [o que é seguro garantia e como ele funciona](/blog/o-que-e-seguro-garantia/)). Para o Provimento 227, as seguradoras já lançaram um produto específico. Usamos como referência o guia do **Seguro Garantia de Solvência Trabalhista de Serventias Extrajudiciais da Junto Seguros** (Processo SUSEP nº 15414.661124/2026-19), uma das seguradoras parceiras da F&G. Outras seguradoras podem ter condições diferentes, e o que vale é sempre a apólice e suas Condições Contratuais.
+O seguro garantia tem várias modalidades, cada uma com regras próprias (se o produto é novo para você, veja [o que é seguro garantia e como ele funciona](/blog/o-que-e-seguro-garantia/)). Para o Provimento 227, as seguradoras já lançaram um produto específico. Usamos como referência o guia de produto de uma das seguradoras parceiras da F&G. Outras seguradoras podem ter condições diferentes, e o que vale é sempre a apólice e suas Condições Contratuais.
 
 ### Quem são as partes
 
@@ -115,14 +115,14 @@ Ou seja, o seguro não protege o patrimônio do titular. Ele garante à Correged
 
 O art. 13 define a moldura da apólice:
 
-- **Valor**: 100% do déficit de cobertura (art. 13, §2º, I). No produto da Junto, o Limite Máximo de Garantia (LMG) é exatamente o déficit.
+- **Valor**: 100% do déficit de cobertura (art. 13, §2º, I). No produto que usamos como referência, o Limite Máximo de Garantia (LMG) é exatamente o déficit.
 - **Vigência**: validade mínima de 1 ano (art. 13, §2º, II).
-- **Renovação**: comprovada 30 dias antes do vencimento (art. 13, §2º, II). Atenção: no produto da Junto, a renovação não é automática, depende de nova análise de risco, e a não renovação não caracteriza sinistro. Por isso a análise de renovação precisa começar bem antes desse prazo.
+- **Renovação**: comprovada 30 dias antes do vencimento (art. 13, §2º, II). Atenção: no produto que usamos como referência, a renovação não é automática, depende de nova análise de risco, e a não renovação não caracteriza sinistro. Por isso a análise de renovação precisa começar bem antes desse prazo.
 - **Liberação**: quando nova declaração comprovar que os bens voltaram a cobrir o passivo (art. 13, §3º).
 
 ### O que a apólice cobre
 
-No produto da Junto, a apólice indeniza, até o LMG, o passivo trabalhista não pago pelo tomador durante a vigência, desde que o inadimplemento decorra de um destes eventos:
+No produto que usamos como referência, a apólice indeniza, até o LMG, o passivo trabalhista não pago pelo tomador durante a vigência, desde que o inadimplemento decorra de um destes eventos:
 
 1. **perda da delegação**;
 2. **falecimento do delegatário**;
@@ -194,7 +194,7 @@ O Provimento 227 transformou o passivo trabalhista da serventia em uma questão 
 <details>
 <summary>A renovação da apólice é automática?</summary>
 <div class="faq-body">
-    <p>Não costuma ser. A validade mínima é de 1 ano e a renovação deve ser comprovada 30 dias antes do vencimento (art. 13, §2º, II). No produto da Junto Seguros, por exemplo, a renovação depende de nova análise de risco, e a não renovação não caracteriza sinistro.</p>
+    <p>Não costuma ser. A validade mínima é de 1 ano e a renovação deve ser comprovada 30 dias antes do vencimento (art. 13, §2º, II). Em geral a renovação depende de nova análise de risco da seguradora, e a não renovação não caracteriza sinistro.</p>
 </div>
 </details>
 
@@ -213,5 +213,5 @@ O Provimento 227 transformou o passivo trabalhista da serventia em uma questão 
 </details>
 
 <p style="font-size:13px;color:var(--muted);margin-top:40px;line-height:1.6;">
-<strong>Referências:</strong> Provimento CNJ nº 227/2026 (DJe do CNJ de 11/06/2026); Provimento CNJ nº 213/2026; Provimento CNJ nº 243/2026; Comunicado CG nº 724/2026 (CGJ/SP); Junto Seguros, Guia do Produto Seguro Garantia de Solvência Trabalhista de Serventias Extrajudiciais (Processo SUSEP nº 15414.661124/2026-19).
+<strong>Referências:</strong> Provimento CNJ nº 227/2026 (DJe do CNJ de 11/06/2026); Provimento CNJ nº 213/2026; Provimento CNJ nº 243/2026; Comunicado CG nº 724/2026 (CGJ/SP).
 </p>

@@ -5,6 +5,9 @@ import { useLocation, Link } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
 import { MODALIDADES, WA_URL, FAQ } from '../data/content'
 import ModalidadeNova, { type PaginaModalidade } from './ModalidadeNova'
+import JornadaPassos, { type PassoJornada } from '../components/JornadaPassos'
+
+type Pergunta = { q: string; a: string }
 
 export default function Modalidade() {
   const { pathname } = useLocation()
@@ -93,7 +96,27 @@ export default function Modalidade() {
         </div>
       </section>
 
-      {/* COMO FUNCIONA */}
+      {/* PARA QUEM É (opcional) */}
+      {'paraQuem' in mod && mod.paraQuem && (
+        <section className="py-16 bg-white border-t border-gray-100">
+          <div className="container">
+            <h2 className="fg-h2 text-fg-navy mb-8">{mod.paraQuemTitulo}</h2>
+            <div className={`grid md:grid-cols-2 gap-5 ${mod.paraQuem.length === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-4'}`}>
+              {mod.paraQuem.map(q => (
+                <div key={q.titulo} className="reveal bg-fg-bg rounded-2xl p-6">
+                  <h3 className="font-bold text-fg-navy text-lg mb-2">{q.titulo}</h3>
+                  <p className="text-sm text-gray-700 leading-relaxed">{q.texto}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* COMO FUNCIONA: passo a passo interativo quando a modalidade tem `jornada` */}
+      {'jornada' in mod && mod.jornada ? (
+        <JornadaPassos titulo={mod.jornada.titulo} intro={mod.jornada.intro} passos={mod.jornada.passos as PassoJornada[]} />
+      ) : (
       <section className="py-16 bg-fg-bg">
         <div className="container max-w-3xl">
           <h2 className="fg-h2 text-fg-navy mb-8">Como funciona</h2>
@@ -110,13 +133,14 @@ export default function Modalidade() {
           </div>
         </div>
       </section>
+      )}
 
       {/* FAQ */}
       <section className="py-16 bg-white">
         <div className="container max-w-3xl">
           <h2 className="fg-h2 text-fg-navy mb-8">Perguntas frequentes</h2>
           <div className="space-y-3">
-            {FAQ.slice(0, 5).map((item, i) => (
+            {(('faq' in mod && mod.faq ? mod.faq : FAQ.slice(0, 5)) as Pergunta[]).map((item, i) => (
               <div key={i} className="border border-gray-200 rounded-xl overflow-hidden">
                 <button onClick={() => setOpenFaq(openFaq === i ? null : i)}
                   className="w-full text-left px-5 py-4 flex justify-between items-center font-medium text-fg-navy text-sm"
@@ -128,7 +152,12 @@ export default function Modalidade() {
               </div>
             ))}
           </div>
-          <div className="mt-6 text-center">
+          <div className="mt-6 flex flex-wrap justify-center gap-x-8 gap-y-3">
+            {'guiaLink' in mod && mod.guiaLink && (
+              <a href={mod.guiaLink.href} className="text-fg-bronze font-semibold text-sm hover:underline">
+                {mod.guiaLink.texto} →
+              </a>
+            )}
             <Link to="/perguntas-frequentes/" className="text-fg-bronze font-semibold text-sm hover:underline">
               Ver todas as perguntas →
             </Link>
