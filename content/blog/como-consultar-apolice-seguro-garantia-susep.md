@@ -6,6 +6,7 @@ canonical: https://fegsegurogarantia.com.br/blog/como-consultar-apolice-seguro-g
 date: 2026-12-11
 category: "Licitação"
 readingTime: 7
+image: "/blog/capas/como-consultar-apolice-seguro-garantia-susep.webp"
 featured: false
 author: "Fábio Lima"
 keywords: "consultar apólice seguro garantia, consulta apólice susep, como saber se apólice é verdadeira, validar apólice seguro garantia, número de registro apólice, apólice falsa seguro garantia, conferir seguro garantia licitação, consulta seguradora autorizada susep"
