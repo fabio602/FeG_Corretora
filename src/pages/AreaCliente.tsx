@@ -31,7 +31,7 @@ export default function AreaCliente() {
   return (
     <>
       <Helmet>
-        <title>Fazer login | Área do Cliente e Portais | F&G Seguro Garantia</title>
+        <title>Fazer login | Área do Cliente e Portais | F&G Corretora</title>
         <meta name="description" content="Escolha em qual portal da F&G Seguro Garantia você quer entrar: Área do Cliente, Portal do Parceiro ou Portal do Corretor." />
         <link rel="canonical" href="https://fegsegurogarantia.com.br/area-do-cliente/" />
       </Helmet>

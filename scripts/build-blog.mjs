@@ -619,8 +619,8 @@ function buildBlogListing(articles) {
   return `<!DOCTYPE html>
 <html lang="pt-br">
 <head>
-  <title>Blog | Seguro Garantia, Licitacoes e Lei 14.133 | F&amp;G</title>
-  <meta name="description" content="Artigos e guias sobre Seguro Garantia para empresas em licitacoes, contratos publicos e processos judiciais." />
+  <title>Blog | Seguro Garantia, Licitações e Lei 14.133 | F&amp;G</title>
+  <meta name="description" content="Artigos e guias sobre Seguro Garantia para empresas em licitações, contratos públicos e processos judiciais. Conteúdo da F&amp;G Corretora." />
   <link rel="canonical" href="https://fegsegurogarantia.com.br/blog/" />
   <meta property="og:title" content="Blog F&amp;G | Seguro Garantia" />
   <meta property="og:description" content="Artigos e guias sobre Seguro Garantia para licitacoes e contratos publicos." />
@@ -777,7 +777,7 @@ function buildBlogListing(articles) {
 <nav>
   <div class="nav-inner">
     <a href="/" class="nav-brand">
-      <div class="nav-logo-box"><img src="/logo-nav.webp" alt="" width="30" height="30"/></div>
+      <div class="nav-logo-box"><img src="/logo-nav.webp" alt="Escudo da F&amp;G Seguro Garantia" width="30" height="30" aria-hidden="true"/></div>
       <div><div class="nav-brand-name">F&amp;G</div><div class="nav-brand-sub">Seguro Garantia</div></div>
     </a>
     <a href="${WA_URL}" class="nav-cta" target="_blank" rel="noopener">Cotar agora</a>
@@ -790,7 +790,7 @@ function buildBlogListing(articles) {
       <h1 class="blog-header-title">Blog F&amp;G</h1>
       <p class="blog-header-sub">Tudo sobre Seguro Garantia para empresas usarem seu capital de forma inteligente</p>
       <div class="blog-search"><input type="text" id="blog-search-input" placeholder="Buscar artigos..." aria-label="Buscar artigos" autocomplete="off"/></div>
-      <div class="blog-header-author"><img src="${carimba('/fabio-autor.webp')}" alt="" width="44" height="44"/><span><strong>Fábio Lima</strong>Fundador da F&amp;G Seguro Garantia</span></div>
+      <div class="blog-header-author"><img src="${carimba('/fabio-autor.webp')}" alt="Fábio Lima" width="44" height="44"/><span><strong>Fábio Lima</strong>Fundador da F&amp;G Seguro Garantia</span></div>
     </div>
     <figure class="blog-header-photo">
       <img src="${carimba('/blog/fabio-blog-hero.webp')}" alt="Fábio Lima, fundador da F&amp;G Seguro Garantia" width="880" height="1090" fetchpriority="high"/>
@@ -1026,7 +1026,7 @@ function buildMaterialPage(mat) {
 <nav>
   <div class="nav-inner">
     <a href="/" class="nav-brand" aria-label="F&amp;G Seguro Garantia">
-      <div class="nav-logo-box"><img src="/logo-nav.webp" alt="" width="30" height="30" aria-hidden="true"/></div>
+      <div class="nav-logo-box"><img src="/logo-nav.webp" alt="Escudo da F&amp;G Seguro Garantia" width="30" height="30" aria-hidden="true"/></div>
       <div><div class="nav-brand-name">F&amp;G</div><div class="nav-brand-sub">Seguro Garantia</div></div>
     </a>
     <a href="${WA_URL}" class="nav-cta" target="_blank" rel="noopener">Cotar agora</a>

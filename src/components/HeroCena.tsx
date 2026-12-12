@@ -32,7 +32,8 @@ export default function HeroCena({ children }: { children: ReactNode }) {
       <picture>
         <source media="(max-width: 767px)" srcSet="/hero/hero-caneta-cel.webp" width="590" height="954" />
         <img ref={fotoRef} className="fg-cena-foto" src="/hero/hero-caneta.webp" width="2000" height="741"
-          fetchPriority="high" alt="" aria-hidden="true" />
+          srcSet="/hero/hero-caneta-1200.webp 1200w, /hero/hero-caneta.webp 2000w" sizes="100vw"
+          fetchPriority="high" alt="Executivo de terno com uma caneta na mão, capa da F&G Seguro Garantia" aria-hidden="true" />
       </picture>
       {children}
     </section>
