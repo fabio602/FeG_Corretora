@@ -257,8 +257,8 @@ export default function Home() {
       {/* Mesmos textos do <head> estático (legacy/index.html): o que o Google lê no
           HTML inicial é o que fica depois que o JavaScript carrega. */}
       <Helmet>
-        <title>Seguro Garantia | Emissão em até 2h | F&G Corretora, Boituva SP</title>
-        <meta name="description" content="Corretora especializada em Seguro Garantia para licitações e contratos. Analisamos o edital e emitimos a apólice em até 2 horas. Boituva, SP. Atendemos todo o Brasil." />
+        <title>Seguro Garantia | Emissão em até 2h | F&G Corretora, Boituva</title>
+        <meta name="description" content="Corretora especializada em Seguro Garantia para licitações e contratos. Analisamos o edital e emitimos a apólice em até 2 horas. Atendemos todo o Brasil." />
         <link rel="canonical" href="https://fegsegurogarantia.com.br/" />
       </Helmet>
 
@@ -268,8 +268,8 @@ export default function Home() {
           <div className="fg-cena-topo">
             <div className="fg-cena-selo fg-so-desk">Corretora dedicada ao Seguro Garantia</div>
             <h1 className="fg-cena-h1">
-              Seguro Garantia:<br />
-              <em>a estratégia para<br />o seu dinheiro</em>
+              Seguro Garantia:{' '}<br />
+              <em>a estratégia para{' '}<br />o seu dinheiro</em>
             </h1>
           </div>
           <div className="fg-cena-base">
@@ -328,7 +328,7 @@ export default function Home() {
         <div className="fg-partners-track">
           {Array.from({ length: 6 }, (_, volta) => PARTNERS.map(p => (
             <img key={`${volta}-${p.src}`} src={p.src} title={p.name}
-              alt={volta === 0 ? p.name : ''} aria-hidden={volta === 0 ? undefined : true}
+              alt={`Logo ${p.name}`} aria-hidden={volta === 0 ? undefined : true}
               className="fg-partners-logo"
               width="120" height="40" decoding="async" loading="lazy" />
           )))}
@@ -347,7 +347,8 @@ export default function Home() {
 
       {/* FAIXA FOTOGRÁFICA */}
       <section className="fg-faixa relative overflow-hidden bg-fg-navy">
-        <img src="/faixa-obra.webp" width="1800" height="692" loading="lazy" alt="" className="fg-faixa-foto" />
+        <img src="/faixa-obra.webp" srcSet="/faixa-obra-900.webp 900w, /faixa-obra.webp 1800w" sizes="100vw"
+          width="1800" height="692" loading="lazy" alt="Guindastes em obra de construção, ilustrando o Seguro Garantia de contratos" className="fg-faixa-foto" />
         <Atmosfera />
         <div className="relative container">
           <div className="max-w-2xl reveal py-20 md:py-28">
@@ -402,7 +403,8 @@ export default function Home() {
           </div>
           <a href={PORTAL_CLIENTE_URL} className="fg-portal-tela reveal" aria-label="Abrir a Área do cliente">
             <span className="fg-portal-barra" aria-hidden="true"><i /><i /><i /><b>hub.fegsegurogarantia.com</b></span>
-            <img src="/portal-cliente-tela.webp" width="1057" height="894" loading="lazy"
+            <img src="/portal-cliente-tela.webp" srcSet="/portal-cliente-tela-600.webp 600w, /portal-cliente-tela.webp 1057w"
+              sizes="(min-width: 768px) 50vw, 100vw" width="1057" height="894" loading="lazy"
               alt="Tela de entrada da Área do cliente da F&G, com acesso pelo CNPJ" />
           </a>
         </div>
@@ -413,7 +415,8 @@ export default function Home() {
         <div className="container">
           <div className="grid md:grid-cols-2 gap-10 md:gap-16 items-center">
             <div className="fg-sobre-shot w-full max-w-[360px] mx-auto md:max-w-none">
-              <img src="/fabio-sobre-cena.webp" width="1100" height="1265" loading="lazy"
+              <img src="/fabio-sobre-cena.webp" srcSet="/fabio-sobre-cena-600.webp 600w, /fabio-sobre-cena.webp 1100w"
+                sizes="(min-width: 768px) 50vw, 360px" width="1100" height="1265" loading="lazy"
                 alt="Fábio Lima, corretor de Seguro Garantia da F&G" />
               <span className="fg-wedge fg-sobre-wedge" aria-hidden="true" />
             </div>

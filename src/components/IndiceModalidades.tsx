@@ -21,6 +21,11 @@ const FOCO: Record<string, string> = { 'trabalhista-previdenciario': 'center 22%
 const chave = (slug: string) => slug.replace(/^\/seguro-garantia-|\/$/g, '')
 const foto = (slug: string) =>
   `/modalidades/${COM_FOTO.has(chave(slug)) ? chave(slug) : 'execucao-contrato'}.webp`
+// Versão de 800 px (public/modalidades/<slug>-800.webp) para celular e para o painel.
+const fotoSet = (slug: string) => {
+  const f = foto(slug)
+  return `${f.replace('.webp', '-800.webp')} 800w, ${f} 1600w`
+}
 const foco = (slug: string) => ({ objectPosition: FOCO[chave(slug)] ?? 'center' })
 
 const telaLarga = () => window.matchMedia('(min-width: 1024px)').matches
@@ -93,7 +98,8 @@ export default function IndiceModalidades(
                   </button>
                   {aberta && (
                     <div className="fg-idx-movel">
-                      <img src={foto(m.slug)} style={foco(m.slug)} alt="" loading="lazy" width="1600" height="1067" />
+                      <img src={foto(m.slug)} srcSet={fotoSet(m.slug)} sizes="100vw" style={foco(m.slug)}
+                        alt={`Foto ilustrativa de ${m.title}`} loading="lazy" width="1600" height="1067" />
                       {d && <Detalhes d={d} />}
                       <Acoes m={m} waUrl={waUrl} />
                     </div>
@@ -105,7 +111,9 @@ export default function IndiceModalidades(
 
           <aside className="fg-idx-painel" aria-live="polite">
             <div className="fg-idx-fotobox">
-              <img key={ativa.slug} className="fg-idx-foto" src={foto(ativa.slug)} style={foco(ativa.slug)} alt="" loading="lazy" />
+              <img key={ativa.slug} className="fg-idx-foto" src={foto(ativa.slug)} srcSet={fotoSet(ativa.slug)}
+                sizes="(min-width: 1024px) 45vw, 100vw" style={foco(ativa.slug)}
+                alt={`Foto ilustrativa de ${ativa.title}`} loading="lazy" />
               <span className="fg-idx-num" aria-hidden="true">{String(nAtiva).padStart(2, '0')}</span>
             </div>
             {ativa.badge && <p className="fg-idx-selo fg-idx-selo--painel">{ativa.badge}</p>}

@@ -1,8 +1,8 @@
 {
   "home": {
     "slug": "",
-    "title": "Seguro Garantia | Emissão em até 2h | F&G Corretora, Boituva SP",
-    "description": "F&G Corretora emite Seguro Garantia em até 2 horas. Licitante, Execução, Judicial, Locatícia, Adicional e Energia. Parceiros: Tokio, AXA, Pottencial. Boituva SP.",
+    "title": "Seguro Garantia | Emissão em até 2h | F&G Corretora, Boituva",
+    "description": "Corretora especializada em Seguro Garantia para licitações e contratos. Analisamos o edital e emitimos a apólice em até 2 horas. Atendemos todo o Brasil.",
     "canonical": "https://fegsegurogarantia.com.br/",
     "og_title": "Seguro Garantia | Emissão em até 2h | F&G Corretora",
     "og_description": "Emitimos Seguro Garantia em até 2 horas. 11 modalidades. Parceiros: Tokio, AXA, Pottencial. F&G Corretora, Boituva SP.",
@@ -22,7 +22,7 @@
   "seguro-garantia-execucao-contrato": {
     "slug": "seguro-garantia-execucao-contrato",
     "title": "Seguro Garantia de Execução de Contrato (Performance) | F&G",
-    "description": "Seguro Garantia de Execução de Contrato para obras, fornecimento e serviços. Emissão em até 2 horas. F&G Corretora.",
+    "description": "Seguro Garantia de Execução de Contrato para obras, fornecimento e serviços, em contratos públicos ou privados. Emissão em até 2 horas. F&G Corretora.",
     "canonical": "https://fegsegurogarantia.com.br/seguro-garantia-execucao-contrato/",
     "og_title": "Seguro Garantia Execução de Contrato | Performance Bond | F&G",
     "og_description": "Garantia de Execução de Contrato para obras e serviços. Emissão em até 2 horas. F&G Corretora.",
@@ -31,10 +31,10 @@
   },
   "seguro-garantia-judicial": {
     "slug": "seguro-garantia-judicial",
-    "title": "Seguro Garantia Judicial | Execução Fiscal e Ações Cíveis | F&G",
+    "title": "Seguro Garantia Judicial | Execução Fiscal e Cível | F&G",
     "description": "Substitua a penhora e o depósito judicial por Seguro Garantia Judicial em execuções fiscais e ações cíveis (CPC e Lei 6.830/80). F&G Corretora.",
     "canonical": "https://fegsegurogarantia.com.br/seguro-garantia-judicial/",
-    "og_title": "Seguro Garantia Judicial | Execução Fiscal e Ações Cíveis | F&G",
+    "og_title": "Seguro Garantia Judicial | Execução Fiscal e Cível | F&G",
     "og_description": "Substitua a penhora e o depósito judicial por Seguro Garantia Judicial em execuções fiscais e ações cíveis.",
     "og_image": "https://fegsegurogarantia.com.br/og/seguro-garantia-judicial.jpg",
     "og_image_alt": "Seguro Garantia Judicial: emissão em até 2h com a F&G Seguro Garantia"
@@ -42,7 +42,7 @@
   "seguro-garantia-locaticia": {
     "slug": "seguro-garantia-locaticia",
     "title": "Garantia Locatícia | Seguro Garantia de Aluguel | F&G",
-    "description": "Substitua fiador e caução pelo Seguro Garantia Locatício. Aprovação rápida para locação comercial. F&G Corretora.",
+    "description": "Substitua fiador e caução pelo Seguro Garantia Locatício. Aprovação rápida para locação comercial, sem imobilizar capital. F&G Corretora.",
     "canonical": "https://fegsegurogarantia.com.br/seguro-garantia-locaticia/",
     "og_title": "Garantia Locatícia | Sem Fiador, Sem Caução | F&G",
     "og_description": "Substitua fiador e caução pelo Seguro Garantia Locatício. Aprovação rápida. F&G Corretora.",
@@ -62,7 +62,7 @@
   "seguro-garantia-energia": {
     "slug": "seguro-garantia-energia",
     "title": "Seguro Garantia Compra e Venda de Energia | CCEE | F&G",
-    "description": "Seguro Garantia de Compra e Venda de Energia para agentes da CCEE. Substitui aportes financeiros. F&G Corretora.",
+    "description": "Seguro Garantia de Compra e Venda de Energia para agentes da CCEE no mercado livre. Substitui aportes financeiros. F&G Corretora.",
     "canonical": "https://fegsegurogarantia.com.br/seguro-garantia-energia/",
     "og_title": "Seguro Garantia de Energia | CCEE Mercado Livre | F&G",
     "og_description": "Garantia para operações de compra e venda de energia no mercado livre. Substitui depósito de margem.",
@@ -82,7 +82,7 @@
   "blog": {
     "slug": "blog",
     "title": "Blog | Seguro Garantia e Mercado de Seguros | F&G Corretora",
-    "description": "Artigos e guias sobre Seguro Garantia, licitações, Lei 14.133/21 e mercado de seguros. F&G Corretora, Boituva SP.",
+    "description": "Artigos e guias sobre Seguro Garantia para empresas em licitações, contratos públicos e processos judiciais. Conteúdo da F&G Corretora.",
     "canonical": "https://fegsegurogarantia.com.br/blog/",
     "og_title": "Blog F&G Corretora | Seguro Garantia",
     "og_description": "Artigos sobre Seguro Garantia, licitações e Lei 14.133/21. F&G Corretora.",
@@ -91,7 +91,7 @@
   },
   "seguro-garantia-judicial-trabalhista": {
     "slug": "seguro-garantia-judicial-trabalhista",
-    "title": "Seguro Garantia Judicial Trabalhista | Depósito Recursal | F&G",
+    "title": "Seguro Garantia Judicial Trabalhista | Depósito Recursal",
     "description": "Substitua o depósito recursal por Seguro Garantia Judicial Trabalhista, no padrão do Ato Conjunto TST 1/2019. Emissão em até 2 horas. F&G Corretora.",
     "canonical": "https://fegsegurogarantia.com.br/seguro-garantia-judicial-trabalhista/",
     "og_title": "Seguro Garantia Judicial Trabalhista | Depósito Recursal",
@@ -101,7 +101,7 @@
   },
   "seguro-garantia-aduaneiro": {
     "slug": "seguro-garantia-aduaneiro",
-    "title": "Seguro Garantia Aduaneiro | Trânsito e Tributos Suspensos | F&G",
+    "title": "Seguro Garantia Aduaneiro | Tributos Suspensos | F&G",
     "description": "Seguro aduaneiro para o regime de trânsito: garante os tributos suspensos no TRTA perante a Receita Federal. F&G Corretora.",
     "canonical": "https://fegsegurogarantia.com.br/seguro-garantia-aduaneiro/",
     "og_title": "Seguro Garantia Aduaneiro | Trânsito e Tributos Suspensos",
@@ -111,7 +111,7 @@
   },
   "seguro-garantia-loteamento": {
     "slug": "seguro-garantia-loteamento",
-    "title": "Seguro Garantia de Loteamento | Obras de Infraestrutura | F&G",
+    "title": "Seguro Garantia Loteamento | Obras de Infraestrutura | F&G",
     "description": "Garantia de execução das obras de infraestrutura exigida para registrar o loteamento (Lei 6.766/79, art. 18, V). F&G Corretora.",
     "canonical": "https://fegsegurogarantia.com.br/seguro-garantia-loteamento/",
     "og_title": "Seguro Garantia de Loteamento | Obras de Infraestrutura",
@@ -122,10 +122,10 @@
   "seguro-garantia-adiantamento-pagamento": {
     "slug": "seguro-garantia-adiantamento-pagamento",
     "title": "Seguro Garantia de Adiantamento de Pagamento | F&G",
-    "description": "Garantia do valor adiantado em contratos de obra e fornecimento. Lei 14.133/2021, art. 145. F&G Corretora.",
+    "description": "Garantia do valor adiantado em contratos de obra e fornecimento, públicos ou privados. Lei 14.133/2021, art. 145. F&G Corretora.",
     "canonical": "https://fegsegurogarantia.com.br/seguro-garantia-adiantamento-pagamento/",
     "og_title": "Seguro Garantia de Adiantamento de Pagamento",
-    "og_description": "Garantia do valor adiantado em contratos de obra e fornecimento. Lei 14.133/2021, art. 145. F&G Corretora.",
+    "og_description": "Garantia do valor adiantado em contratos de obra e fornecimento, públicos ou privados. Lei 14.133/2021, art. 145. F&G Corretora.",
     "og_image": "https://fegsegurogarantia.com.br/og/seguro-garantia-adiantamento-pagamento.jpg",
     "og_image_alt": "Seguro Garantia Adiantamento de Pagamento: emissão em até 2h com a F&G Seguro Garantia"
   },
@@ -141,7 +141,7 @@
   },
   "area-do-cliente": {
     "slug": "area-do-cliente",
-    "title": "Fazer login | Área do Cliente e Portais | F&G Seguro Garantia",
+    "title": "Fazer login | Área do Cliente e Portais | F&G Corretora",
     "description": "Escolha em qual portal da F&G Seguro Garantia você quer entrar: Área do Cliente, Portal do Parceiro ou Portal do Corretor.",
     "canonical": "https://fegsegurogarantia.com.br/area-do-cliente/",
     "og_title": "Fazer login | F&G Seguro Garantia",

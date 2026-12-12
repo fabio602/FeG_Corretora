@@ -2,6 +2,10 @@
 
 > Corretora especializada em Seguro Garantia para empresas que participam de licitações públicas, contratos de execução, processos judiciais e locações comerciais. Registrada na SUSEP. Emissão de apólices em até 2 horas. Atendimento digital em todo o Brasil. Sede em Boituva, SP.
 
+## Versão completa
+
+- [llms-full.txt](https://fegsegurogarantia.com.br/llms-full.txt): conteúdo completo das páginas de modalidade, perguntas frequentes e artigos do blog.
+
 ## Contato
 
 - WhatsApp: https://wa.me/5515998618659
@@ -10,7 +14,7 @@
 
 ## Páginas principais
 
-- [Home](https://fegsegurogarantia.com.br/): Apresentação da corretora, as 11 modalidades de Seguro Garantia e como funciona o processo de emissão.
+- [Home](https://fegsegurogarantia.com.br/): Apresentação da corretora, as modalidades de Seguro Garantia e como funciona o processo de emissão.
 - [Seguro Garantia Licitante (Proposta)](https://fegsegurogarantia.com.br/seguro-garantia-licitante): Garantia exigida para participação em licitações públicas (Lei 14.133/2021). Substitui caução em dinheiro ou bens.
 - [Seguro Garantia de Execução de Contrato](https://fegsegurogarantia.com.br/seguro-garantia-execucao-contrato): Garante que o contratado cumprirá as obrigações do contrato público ou privado.
 - [Seguro Garantia Judicial](https://fegsegurogarantia.com.br/seguro-garantia-judicial): Substitui o depósito em dinheiro e a penhora em ações cíveis e execuções fiscais (CPC, arts. 835, § 2º e 848).
@@ -22,6 +26,7 @@
 - [Seguro Garantia de Loteamento](https://fegsegurogarantia.com.br/seguro-garantia-loteamento): Garante à Prefeitura a execução das obras de infraestrutura do loteamento (Lei 6.766/79, art. 18, V).
 - [Seguro Garantia de Adiantamento de Pagamento](https://fegsegurogarantia.com.br/seguro-garantia-adiantamento-pagamento): Garante a devolução do valor adiantado ao contratado (Lei 14.133/2021, art. 145).
 - [Obrigações Trabalhistas e Previdenciárias](https://fegsegurogarantia.com.br/seguro-garantia-trabalhista-previdenciario): Cobertura adicional da garantia de execução para verbas em que o contratante responde subsidiariamente (Lei 14.133/2021, art. 121, § 3º, I).
+- [Seguro Garantia para Cartórios](https://fegsegurogarantia.com.br/seguro-garantia-cartorios/): Seguro garantia de solvência trabalhista para serventias extrajudiciais, uma das garantias aceitas pelo art. 13 do Provimento CNJ 227/2026.
 - [Corretora de Seguro Garantia em São Paulo](https://fegsegurogarantia.com.br/corretora-seguro-garantia-sao-paulo/): Atendimento a empresas de todo o estado de São Paulo (capital, Grande SP, litoral e interior), 100% online. Plataformas de licitação usadas no estado e modalidades mais procuradas.
 - [Perguntas Frequentes](https://fegsegurogarantia.com.br/perguntas-frequentes): Dúvidas comuns sobre Seguro Garantia, prazos, custos e processo de emissão.
 - [Blog](https://fegsegurogarantia.com.br/blog): Artigos e guias sobre Seguro Garantia, licitações e Lei 14.133.
