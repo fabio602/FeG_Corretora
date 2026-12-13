@@ -122,4 +122,58 @@
       transport_type: 'beacon'
     });
   }, true);
+
+  // ── Google Ads: conversão de lead com conversões avançadas ─────────────────
+  // window.FG_ADS_LEAD vem do snippet do build (só existe com o ID do Ads preenchido).
+  // E-mail e telefone só vão junto quando o visitante aceitou cookies de marketing.
+  function aceitouMarketing() {
+    try {
+      var c = JSON.parse(localStorage.getItem('fg_cookie_consent'));
+      return !!(c && c.v === 1 && c.marketing);
+    } catch (e) { return false; }
+  }
+
+  function foneE164(fone) {
+    var d = String(fone || '').replace(/\D/g, '');
+    if (d.indexOf('55') === 0 && d.length >= 12) d = d.slice(2);
+    return (d.length === 10 || d.length === 11) ? '+55' + d : '';
+  }
+
+  window.fgConversaoLead = function (dados) {
+    try {
+      if (typeof gtag !== 'function' || !window.FG_ADS_LEAD) return;
+      dados = dados || {};
+      if (aceitouMarketing()) {
+        var ud = {};
+        var email = String(dados.email || '').trim().toLowerCase();
+        if (/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) ud.email = email;
+        var fone = foneE164(dados.telefone);
+        if (fone) ud.phone_number = fone;
+        if (ud.email || ud.phone_number) gtag('set', 'user_data', ud);
+      }
+      gtag('event', 'conversion', { send_to: window.FG_ADS_LEAD });
+    } catch (e) {}
+  };
+
+  // Formulário "Fale conosco" da home: envia para formsubmit.co pelo React.
+  // Quando o envio dá certo, registra o lead no GA4 e a conversão no Google Ads.
+  if (typeof window.fetch === 'function') {
+    var _fetch = window.fetch;
+    window.fetch = function (entrada, opcoes) {
+      var url = typeof entrada === 'string' ? entrada : (entrada && entrada.url) || '';
+      var resposta = _fetch.apply(this, arguments);
+      if (/formsubmit\.co\/ajax\//i.test(url)) {
+        resposta.then(function (r) {
+          if (!r || !r.ok) return;
+          var corpo = {};
+          try { corpo = JSON.parse((opcoes && opcoes.body) || '{}'); } catch (e) {}
+          if (typeof gtag === 'function') {
+            gtag('event', 'generate_lead', { lead_source: 'site_fale_conosco', form_id: 'home_fale_conosco' });
+          }
+          window.fgConversaoLead({ email: corpo.email, telefone: corpo.phone });
+        }).catch(function () {});
+      }
+      return resposta;
+    };
+  }
 })();
