@@ -46,7 +46,7 @@ const GA4_SNIPPET = `
     gtag('js', new Date());
     gtag('config', '${GA_ID}', {send_page_view: false});${ADS_CONFIG}
   </script>
-  <script src="/ga4-spa.js" defer></script>`
+  <script src="/ga4-spa.js?v=2" defer></script>`
 
 /** Injeta o snippet GA4 antes de </head> em qualquer HTML que ainda não o tenha. */
 function injectGA4(html) {
