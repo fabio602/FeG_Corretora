@@ -231,6 +231,7 @@ $("#f").addEventListener("submit",async e=>{e.preventDefault();const f=e.target;
  try{const r=await fetch(FN,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(dados)});if(!r.ok)throw new Error(r.status)}
  catch(err){b.disabled=false;b.textContent="Quero minha cotação";erro.innerHTML='Não consegui enviar agora. <a href="https://wa.me/'+WA+'?text='+encodeURIComponent("Ol\u00e1, F\u00e1bio! Quero cotar um Seguro Garantia Licitante (garantia de proposta).")+'" target="_blank" rel="noopener">Me chama no WhatsApp</a> que eu te atendo por lá.';return}
  try{const ga=window.gtag;if(typeof ga==="function")ga("event","generate_lead",{lead_source:"lp_"+dados.lp,form_id:"lp_"+dados.lp})}catch(e){}
+ try{if(typeof window.fgConversaoLead==="function")window.fgConversaoLead({email:dados.mail,telefone:dados.fone})}catch(e){}
  const nome=dados.nome.split(" ")[0];const msg="Ol\u00e1, F\u00e1bio! Quero cotar um Seguro Garantia Licitante (garantia de proposta)."+" Sou "+dados.nome+(razao?", da "+razao:"")+" (CNPJ "+dados.cnpj+"). Acabei de preencher o formulário e vou enviar o edital aqui.";
  $("#wa2").href="https://wa.me/"+WA+"?text="+encodeURIComponent(msg);
  f.style.display="none";$("#ok").style.display="block";$("#ok h3").textContent="Recebi, "+nome+"!";

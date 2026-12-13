@@ -27,6 +27,16 @@ const LEGACY  = join(ROOT, 'legacy')
 // Troque G-XXXXXXXXXX pelo seu Measurement ID real e reimplante.
 const GA_ID = 'G-ZER0B8WKQY'
 
+// ── Google Ads: conversão "Lead formulário" com conversões avançadas ─────────
+// Preencha com o ID (AW-...) e o rótulo da ação de conversão criada no Google Ads.
+// Enquanto estiver com X, nada do Google Ads é carregado no site.
+const ADS_ID         = 'AW-XXXXXXXXXX'
+const ADS_LEAD_LABEL = 'XXXXXXXXXX'
+const ADS_ATIVO = /^AW-\d+$/.test(ADS_ID) && !/X{4}/.test(ADS_LEAD_LABEL)
+const ADS_CONFIG = ADS_ATIVO ? `
+    gtag('config', '${ADS_ID}', {allow_enhanced_conversions: true});
+    window.FG_ADS_LEAD = '${ADS_ID}/${ADS_LEAD_LABEL}';` : ''
+
 const GA4_SNIPPET = `
   <!-- Google Analytics 4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=${GA_ID}"></script>
@@ -34,7 +44,7 @@ const GA4_SNIPPET = `
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
-    gtag('config', '${GA_ID}', {send_page_view: false});
+    gtag('config', '${GA_ID}', {send_page_view: false});${ADS_CONFIG}
   </script>
   <script src="/ga4-spa.js" defer></script>`
 
