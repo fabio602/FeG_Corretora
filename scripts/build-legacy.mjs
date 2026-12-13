@@ -30,8 +30,8 @@ const GA_ID = 'G-ZER0B8WKQY'
 // ── Google Ads: conversão "Lead formulário" com conversões avançadas ─────────
 // Preencha com o ID (AW-...) e o rótulo da ação de conversão criada no Google Ads.
 // Enquanto estiver com X, nada do Google Ads é carregado no site.
-const ADS_ID         = 'AW-XXXXXXXXXX'
-const ADS_LEAD_LABEL = 'XXXXXXXXXX'
+const ADS_ID         = 'AW-17525098702'
+const ADS_LEAD_LABEL = 'GNqRCJjpt8sdEM6Rz6RB'
 const ADS_ATIVO = /^AW-\d+$/.test(ADS_ID) && !/X{4}/.test(ADS_LEAD_LABEL)
 const ADS_CONFIG = ADS_ATIVO ? `
     gtag('config', '${ADS_ID}', {allow_enhanced_conversions: true});
