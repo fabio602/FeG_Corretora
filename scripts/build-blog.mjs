@@ -9,6 +9,7 @@ import { join, dirname } from 'path'
 import { fileURLToPath } from 'url'
 import { createRequire } from 'module'
 import { createHash } from 'crypto'
+import { ORG_REF } from './schema-org.mjs'
 
 const require = createRequire(import.meta.url)
 const matter  = require('gray-matter')
@@ -235,8 +236,7 @@ function buildArticleSchema(fm, ogImage) {
     '@context': 'https://schema.org', '@type': 'Article',
     headline: fm.title, description: fm.description,
     author: { '@type': 'Person', name: fm.author, jobTitle: 'Especialista em Seguro Garantia' },
-    publisher: { '@type': 'Organization', name: 'F&G Seguro Garantia', url: BASE_URL,
-      logo: { '@type': 'ImageObject', url: `${BASE_URL}/logo-shield.png` } },
+    publisher: ORG_REF,
     datePublished: isoString(fm.date), dateModified: fm.updated ? isoString(fm.updated) : isoString(fm.date),
     url: fm.canonical, image: ogImage, mainEntityOfPage: fm.canonical,
   }, null, 2)
