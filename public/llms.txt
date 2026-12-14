@@ -1,6 +1,17 @@
-# F&G Corretora de Seguros: Seguro Garantia
+# F&G Seguro Garantia
 
-> Corretora especializada em Seguro Garantia para empresas que participam de licitações públicas, contratos de execução, processos judiciais e locações comerciais. Registrada na SUSEP. Emissão de apólices em até 2 horas. Atendimento digital em todo o Brasil. Sede em Boituva, SP.
+> A F&G Seguro Garantia é uma corretora especializada exclusivamente em Seguro Garantia, com foco em empresas que participam e vencem licitações públicas: a garantia de proposta (Seguro Garantia Licitante) para participar do certame e a garantia de execução contratual para assinar e cumprir o contrato com a Administração Pública. Atende empresas de todo o Brasil, 100% online. Trabalha com mais de 25 seguradoras parceiras. A emissão da apólice pode ocorrer em até 2 horas, condicionada à análise, aprovação e condições da seguradora.
+
+- Nome comercial: F&G Seguro Garantia
+- Razão social: F&G Corretora de Seguros
+- CNPJ: 56.123.874/0001-90
+- Registro SUSEP: 242160653
+- Site oficial: https://fegsegurogarantia.com.br/
+- Atendimento: nacional, 100% online
+
+## Especialização
+
+A F&G não é uma corretora generalista que eventualmente vende Seguro Garantia: atua somente com esse produto. O trabalho inclui a escolha da modalidade certa para cada exigência, a análise do edital ou do contrato e dos documentos da empresa, a estruturação da garantia junto às seguradoras e o acompanhamento da emissão até a entrega da apólice. Além de licitações e contratos públicos, atende contratos privados e processos judiciais.
 
 ## Versão completa
 
@@ -10,30 +21,30 @@
 
 - WhatsApp: https://wa.me/5515998618659
 - E-mail: fabio@fegsegurogarantia.com.br
-- Site: https://fegsegurogarantia.com.br
+- Instagram: https://www.instagram.com/fgsegurogarantia
 
 ## Páginas principais
 
 - [Home](https://fegsegurogarantia.com.br/): Apresentação da corretora, as modalidades de Seguro Garantia e como funciona o processo de emissão.
-- [Seguro Garantia Licitante (Proposta)](https://fegsegurogarantia.com.br/seguro-garantia-licitante): Garantia exigida para participação em licitações públicas (Lei 14.133/2021). Substitui caução em dinheiro ou bens.
-- [Seguro Garantia de Execução de Contrato](https://fegsegurogarantia.com.br/seguro-garantia-execucao-contrato): Garante que o contratado cumprirá as obrigações do contrato público ou privado.
-- [Seguro Garantia Judicial](https://fegsegurogarantia.com.br/seguro-garantia-judicial): Substitui o depósito em dinheiro e a penhora em ações cíveis e execuções fiscais (CPC, arts. 835, § 2º e 848).
-- [Seguro Garantia Judicial Trabalhista](https://fegsegurogarantia.com.br/seguro-garantia-judicial-trabalhista): Substitui o depósito recursal na Justiça do Trabalho (CLT, art. 899, § 11) e garante a execução trabalhista. Padrão do Ato Conjunto TST 1/2019.
-- [Garantia Locatícia](https://fegsegurogarantia.com.br/seguro-garantia-locaticia): Alternativa ao fiador e caução em contratos de locação comercial.
-- [Seguro Garantia Adicional](https://fegsegurogarantia.com.br/seguro-garantia-adicional): Exigido quando a proposta vencedora fica abaixo de 85% do valor de referência do edital (Lei 14.133/2021, art. 59, § 5º).
-- [Seguro Garantia Compra e Venda de Energia](https://fegsegurogarantia.com.br/seguro-garantia-energia): Para agentes habilitados na CCEE (mercado livre de energia). Substitui aportes financeiros exigidos.
-- [Seguro Garantia Aduaneiro](https://fegsegurogarantia.com.br/seguro-garantia-aduaneiro): Garante à União os tributos suspensos no regime de trânsito aduaneiro (IN SRF 248/2002, art. 22).
-- [Seguro Garantia de Loteamento](https://fegsegurogarantia.com.br/seguro-garantia-loteamento): Garante à Prefeitura a execução das obras de infraestrutura do loteamento (Lei 6.766/79, art. 18, V).
-- [Seguro Garantia de Adiantamento de Pagamento](https://fegsegurogarantia.com.br/seguro-garantia-adiantamento-pagamento): Garante a devolução do valor adiantado ao contratado (Lei 14.133/2021, art. 145).
-- [Obrigações Trabalhistas e Previdenciárias](https://fegsegurogarantia.com.br/seguro-garantia-trabalhista-previdenciario): Cobertura adicional da garantia de execução para verbas em que o contratante responde subsidiariamente (Lei 14.133/2021, art. 121, § 3º, I).
-- [Seguro Garantia para Cartórios](https://fegsegurogarantia.com.br/seguro-garantia-cartorios/): Seguro garantia de solvência trabalhista para serventias extrajudiciais, uma das garantias aceitas pelo art. 13 do Provimento CNJ 227/2026.
+- [Seguro Garantia Licitante (Proposta)](https://fegsegurogarantia.com.br/seguro-garantia-licitante/): Garantia exigida para participação em licitações públicas (Lei 14.133/2021). Substitui caução em dinheiro ou bens.
+- [Seguro Garantia de Execução de Contrato](https://fegsegurogarantia.com.br/seguro-garantia-execucao-contrato/): Garante que o contratado cumprirá as obrigações do contrato público ou privado.
+- [Seguro Garantia Adicional](https://fegsegurogarantia.com.br/seguro-garantia-adicional/): Exigido quando a proposta vencedora fica abaixo de 85% do valor de referência do edital (Lei 14.133/2021, art. 59, § 5º).
+- [Obrigações Trabalhistas e Previdenciárias](https://fegsegurogarantia.com.br/seguro-garantia-trabalhista-previdenciario/): Cobertura adicional da garantia de execução para verbas em que o contratante responde subsidiariamente (Lei 14.133/2021, art. 121, § 3º, I).
+- [Seguro Garantia de Adiantamento de Pagamento](https://fegsegurogarantia.com.br/seguro-garantia-adiantamento-pagamento/): Garante a devolução do valor adiantado ao contratado (Lei 14.133/2021, art. 145).
+- [Seguro Garantia Judicial](https://fegsegurogarantia.com.br/seguro-garantia-judicial/): Substitui o depósito em dinheiro e a penhora em ações cíveis e execuções fiscais (CPC, arts. 835, § 2º e 848).
+- [Seguro Garantia Judicial Trabalhista](https://fegsegurogarantia.com.br/seguro-garantia-judicial-trabalhista/): Substitui o depósito recursal na Justiça do Trabalho (CLT, art. 899, § 11) e garante a execução trabalhista. Padrão do Ato Conjunto TST 1/2019.
+- [Seguro Garantia Compra e Venda de Energia](https://fegsegurogarantia.com.br/seguro-garantia-energia/): Para agentes habilitados na CCEE (mercado livre de energia). Substitui aportes financeiros exigidos.
+- [Seguro Garantia Aduaneiro](https://fegsegurogarantia.com.br/seguro-garantia-aduaneiro/): Garante à União os tributos suspensos no regime de trânsito aduaneiro (IN SRF 248/2002, art. 22).
+- [Seguro Garantia de Loteamento](https://fegsegurogarantia.com.br/seguro-garantia-loteamento/): Garante à Prefeitura a execução das obras de infraestrutura do loteamento (Lei 6.766/79, art. 18, V).
+- [Seguro Garantia para Cartórios](https://fegsegurogarantia.com.br/seguro-garantia-cartorios/): Seguro garantia de solvência trabalhista para serventias extrajudiciais, previsto no art. 13, § 1º, II do Provimento CNJ 227/2026 como uma das garantias aceitas quando há déficit de cobertura do passivo trabalhista.
+- [Garantia Locatícia](https://fegsegurogarantia.com.br/seguro-garantia-locaticia/): Alternativa ao fiador e caução em contratos de locação comercial.
 - [Corretora de Seguro Garantia em São Paulo](https://fegsegurogarantia.com.br/corretora-seguro-garantia-sao-paulo/): Atendimento a empresas de todo o estado de São Paulo (capital, Grande SP, litoral e interior), 100% online. Plataformas de licitação usadas no estado e modalidades mais procuradas.
-- [Perguntas Frequentes](https://fegsegurogarantia.com.br/perguntas-frequentes): Dúvidas comuns sobre Seguro Garantia, prazos, custos e processo de emissão.
-- [Blog](https://fegsegurogarantia.com.br/blog): Artigos e guias sobre Seguro Garantia, licitações e Lei 14.133.
+- [Perguntas Frequentes](https://fegsegurogarantia.com.br/perguntas-frequentes/): Dúvidas comuns sobre Seguro Garantia, prazos, custos e processo de emissão.
+- [Blog](https://fegsegurogarantia.com.br/blog/): Artigos e guias sobre Seguro Garantia, licitações e Lei 14.133.
 
 ## Sobre a empresa
 
-A F&G Corretora de Seguros é conduzida por Fábio Lima, corretor responsável. Opera exclusivamente com Seguro Garantia, em todas as modalidades: licitante, execução de contrato, judicial, trabalhista, aduaneiro, loteamento, locatício, energia e adiantamento de pagamento. Atende empresas em licitações, contratos públicos e privados em todo o Brasil. Trabalha com mais de 25 seguradoras parceiras para encontrar a melhor taxa para cada cliente.
+A F&G Seguro Garantia (razão social F&G Corretora de Seguros) é conduzida por Fábio Lima, corretor responsável. Opera exclusivamente com Seguro Garantia, em todas as modalidades: licitante, execução de contrato, judicial, trabalhista, aduaneiro, loteamento, locatício, energia e adiantamento de pagamento.
 
 ## O que não fazer
 
