@@ -1,4 +1,5 @@
 import { buildBlogFromMarkdown, buildMaterialPages } from './build-blog.mjs'
+import { ORG_REF, ORG_FULL, WEBSITE } from './schema-org.mjs'
 /**
  * build-legacy.mjs
  *
@@ -409,12 +410,7 @@ function injectArticleSchema(html) {
       'jobTitle': author.jobTitle,
       'url': author.url
     },
-    'publisher': {
-      '@type': 'Organization',
-      'name': 'F&G Seguro Garantia',
-      'url': 'https://fegsegurogarantia.com.br',
-      'logo': { '@type': 'ImageObject', 'url': 'https://fegsegurogarantia.com.br/logo-shield.png' }
-    },
+    'publisher': ORG_REF,
     'mainEntityOfPage': { '@type': 'WebPage', '@id': canonM ? canonM[1] : '' }
   }, null, 2)
 
@@ -584,7 +580,7 @@ function injectModalityBreadcrumbService() {
       'description': r.description,
       'url': url,
       'areaServed': { '@type': 'Country', 'name': 'Brasil' },
-      'provider': { '@type': 'InsuranceAgency', 'name': 'F&G Seguro Garantia', 'url': `${SITE}/` }
+      'provider': ORG_REF
     }
     const tags = [breadcrumb, service].map(s =>
       `  <script type="application/ld+json">\n${JSON.stringify(s, null, 2)}\n  </script>`
@@ -609,25 +605,14 @@ function injectHomeSchemas() {
   if (!existsSync(p)) return
   let html = readFileSync(p, 'utf-8')
   if (html.includes('"InsuranceAgency"')) { console.log('✅ Home schemas já presentes'); return }
-  const schemas = JSON.parse("[{\"@context\": \"https://schema.org\", \"@type\": \"InsuranceAgency\", \"name\": \"F&G Seguro Garantia\", \"alternateName\": \"F&G Corretora de Seguros\", \"description\": \"Corretora especializada em Seguro Garantia para licita\u00e7\u00f5es, execu\u00e7\u00e3o de contratos e processos judiciais. Emiss\u00e3o em at\u00e9 2 horas. Atendemos todo o Brasil.\", \"url\": \"https://fegsegurogarantia.com.br\", \"telephone\": \"+55-15-99861-8659\", \"address\": {\"@type\": \"PostalAddress\", \"addressLocality\": \"Boituva\", \"addressRegion\": \"SP\", \"addressCountry\": \"BR\"}, \"areaServed\": {\"@type\": \"Country\", \"name\": \"Brasil\"}, \"knowsAbout\": [\"Seguro Garantia Licitante\", \"Seguro Garantia de Execu\u00e7\u00e3o de Contrato\", \"Seguro Garantia Judicial\", \"Garantia Locat\u00edcia\", \"Lei 14.133/2021\"]}, {\"@context\": \"https://schema.org\", \"@type\": \"Organization\", \"name\": \"F&G Seguro Garantia\", \"url\": \"https://fegsegurogarantia.com.br\", \"logo\": \"https://fegsegurogarantia.com.br/logo-shield.png\", \"contactPoint\": {\"@type\": \"ContactPoint\", \"telephone\": \"+55-15-99861-8659\", \"contactType\": \"customer service\", \"areaServed\": \"BR\", \"availableLanguage\": \"pt-BR\"}}, {\"@context\": \"https://schema.org\", \"@type\": \"WebSite\", \"name\": \"F&G Seguro Garantia\", \"url\": \"https://fegsegurogarantia.com.br\"}]")
-  // sameAs: so perfis da empresa ja linkados no rodape do site. Sem endereco de rua,
-  // CEP, geo nem horario: o atendimento e online (so cidade-base e areaServed Brasil).
-  const SAME_AS = ['https://www.instagram.com/fgsegurogarantia']
-  for (const sc of schemas) {
-    if (sc['@type'] === 'InsuranceAgency' || sc['@type'] === 'Organization') sc.sameAs = SAME_AS
-    if (sc['@type'] === 'InsuranceAgency') {
-      sc.url = 'https://fegsegurogarantia.com.br/'
-      sc.image = 'https://fegsegurogarantia.com.br/og/home.jpg'
-      sc.logo = 'https://fegsegurogarantia.com.br/logo-shield.png'
-    }
-    if (sc['@type'] === 'WebSite') sc.inLanguage = 'pt-BR'
-  }
+  // Ficha unica da empresa (scripts/schema-org.mjs) + WebSite apontando para ela.
+  const schemas = [ORG_FULL, WEBSITE]
   const tags = schemas.map(s =>
     `  <script type="application/ld+json">\n${JSON.stringify(s, null, 2)}\n  </script>`
   ).join('\n')
   html = html.replace('</head>', tags + '\n</head>')
   writeFileSync(p, html)
-  console.log('✅ Home schemas: InsuranceAgency + Organization + WebSite')
+  console.log('✅ Home schemas: InsuranceAgency (ficha única) + WebSite')
 }
 injectHomeSchemas()
 
