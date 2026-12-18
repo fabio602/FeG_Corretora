@@ -279,6 +279,7 @@ export default function Home() {
               <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" className="fg-cena-nota-cel fg-so-cel">
                 <strong>5,0 <span aria-hidden="true">★</span></strong> no Google · 24 avaliações
               </a>
+              <Cta href="/simulador/" variante="vidro" bloco>Simular o valor</Cta>
               <Cta href="#modalidades" variante="vidro" bloco className="fg-so-desk"
                 onClick={e => { e.preventDefault(); document.getElementById('modalidades')?.scrollIntoView({behavior:'smooth'}) }}>Ver as modalidades</Cta>
               <Cta href="/area-do-cliente/" variante="vidro" bloco className="fg-so-desk">Área do cliente</Cta>

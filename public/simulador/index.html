@@ -262,6 +262,8 @@ $("#ver").addEventListener("click",async()=>{
 });
 
 $("#nova").addEventListener("click",()=>ir(1));
+// ?tipo=contrato (link da página de Execução) já abre com Contrato escolhido
+try{if(new URLSearchParams(location.search).get("tipo")==="contrato")document.querySelector('.mod[data-mod="contrato"]').click()}catch(e){}
 })();
 </script>
 </body>
