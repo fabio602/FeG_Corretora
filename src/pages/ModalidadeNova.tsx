@@ -42,6 +42,12 @@ type Mod = {
   pagina: PaginaModalidade
 }
 
+// Link do simulador do site (/simulador/) só nas modalidades que ele calcula
+const SIMULADOR: Record<string, string> = {
+  '/seguro-garantia-licitante/': '/simulador/',
+  '/seguro-garantia-execucao-contrato/': '/simulador/?tipo=contrato',
+}
+
 const RESSALVA = '* Prazo após o recebimento dos documentos, sujeito à análise e aceitação da seguradora.'
 
 function Estrelas() {
@@ -91,6 +97,12 @@ export default function ModalidadeNova({ mod }: { mod: Mod }) {
               </a>
             </div>
             <p className="text-sm text-gray-600">Quem responde é o Fábio, corretor dedicado a Seguro Garantia.</p>
+            {SIMULADOR[mod.slug] && (
+              <p className="text-sm text-gray-600 mt-2">
+                Quer ter uma ideia do valor antes?{' '}
+                <a href={SIMULADOR[mod.slug]} className="text-fg-bronze font-semibold underline underline-offset-4 hover:text-fg-navy">Simule agora</a>
+              </p>
+            )}
           </div>
 
           <div className="lg:col-span-5">
