@@ -139,7 +139,7 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop nav — unchanged per spec */}
-          <nav className="hidden lg:flex items-center gap-6" aria-label="Menu principal">
+          <nav className="hidden lg:flex items-center gap-4 xl:gap-6" aria-label="Menu principal">
             <a href="/" onClick={e => handleAnchor(e, '/')}
               className="text-sm font-medium text-gray-600 hover:text-fg-navy transition-colors">
               Início
@@ -151,22 +151,24 @@ export default function Navbar() {
             {/* Hover dropdown — desktop only, desktop unchanged */}
             <div className="relative group">
               <a href="/#modalidades" onClick={e => handleAnchor(e, '/#modalidades')}
-                className="text-sm font-medium text-gray-600 hover:text-fg-navy transition-colors flex items-center gap-1">
+                className="fg-nav-mod text-sm font-semibold text-fg-navy border-2 border-fg-navy rounded-full px-4 py-1.5 transition-colors flex items-center gap-2">
                 Modalidades
-                <svg className="w-3 h-3 opacity-50 transition-transform duration-150 group-hover:rotate-180"
+                <svg className="w-3 h-3 opacity-60 transition-transform duration-150 group-hover:rotate-180"
                   viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M6 8L1 3h10z"/></svg>
               </a>
-              <div className="absolute top-full left-0 mt-2 w-56 bg-white border border-gray-100 rounded-xl shadow-lg
+              {/* Painel largo com todas as modalidades: a capa fica limpa e os links seguem no HTML */}
+              <div className="absolute top-full left-1/2 -translate-x-1/2 pt-3 w-[44rem] max-w-[94vw] z-50
                               opacity-0 invisible group-hover:opacity-100 group-hover:visible
-                              translate-y-1 group-hover:translate-y-0 transition-all duration-150 z-50">
-                {MODALIDADES.filter(m => m.destaqueMenu).map(m => (
-                  <a key={m.slug} href={routePath(m.slug)}
-                    onClick={e => { e.preventDefault(); navigate(routePath(m.slug)) }}
-                    className="block px-4 py-2.5 text-sm text-gray-700 hover:text-fg-navy hover:bg-gray-50
-                               first:rounded-t-xl last:rounded-b-xl transition-colors">
-                    {m.title}
-                  </a>
-                ))}
+                              group-focus-within:opacity-100 group-focus-within:visible transition-opacity duration-150">
+                <div className="bg-white border border-gray-100 rounded-2xl shadow-xl p-3 grid grid-cols-2 gap-1">
+                  {MODALIDADES.map(m => (
+                    <a key={m.slug} href={routePath(m.slug)}
+                      onClick={e => { e.preventDefault(); navigate(routePath(m.slug)) }}
+                      className="px-4 py-3 rounded-xl text-[15px] font-medium text-fg-navy hover:bg-fg-bg focus-visible:bg-fg-bg transition-colors">
+                      {m.title}
+                    </a>
+                  ))}
+                </div>
               </div>
             </div>
             <a href="/#vantagens" onClick={e => handleAnchor(e, '/#vantagens')}
