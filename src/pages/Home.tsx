@@ -275,11 +275,14 @@ export default function Home() {
           <div className="fg-cena-base">
             <div className="fg-cena-acoes">
               <Cta href={WA_URL} target="_blank" rel="noopener noreferrer" bloco>Cotar Seguro Garantia</Cta>
-              {/* Só no celular: a nota do Google logo abaixo do botão principal */}
-              <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" className="fg-cena-nota-cel fg-so-cel">
-                <strong>5,0 <span aria-hidden="true">★</span></strong> no Google · 24 avaliações
-              </a>
-              <Cta href="/simulador/" variante="vidro" bloco>Simular o valor</Cta>
+              {/* Só no celular: simulador e nota do Google numa linha discreta abaixo do botão */}
+              <div className="fg-cena-linha fg-so-cel">
+                <a href="/simulador/" className="fg-cena-simular">Simular o valor</a>
+                <a href={MAPS_URL} target="_blank" rel="noopener noreferrer">
+                  <strong>5,0 <span aria-hidden="true">★</span></strong> no Google
+                </a>
+              </div>
+              <Cta href="/simulador/" variante="vidro" bloco className="fg-so-desk">Simular o valor</Cta>
               <Cta href="#modalidades" variante="vidro" bloco className="fg-so-desk"
                 onClick={e => { e.preventDefault(); document.getElementById('modalidades')?.scrollIntoView({behavior:'smooth'}) }}>Ver as modalidades</Cta>
               <Cta href="/area-do-cliente/" variante="vidro" bloco className="fg-so-desk">Área do cliente</Cta>
@@ -289,7 +292,7 @@ export default function Home() {
                 <span className="fg-cena-nota-selo">Nota 5,0</span>
                 <span><span aria-hidden="true">★★★★★</span> Avaliações de clientes no Google</span>
               </a>
-              <p className="fg-cena-p">
+              <p className="fg-cena-p fg-so-desk">
                 Encontramos soluções em Seguro Garantia para sua empresa participar de licitações, cumprir contratos e preservar seu capital de giro.
               </p>
               <p className="fg-cena-tags fg-so-desk">
