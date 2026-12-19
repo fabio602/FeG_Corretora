@@ -76,6 +76,8 @@ function sidebarCtaBotoes(fm) {
 // quadro de CTA. Ajuda o Google a entender qual página do site responde por
 // cada tema. Artigo sem entrada aqui fica sem o link.
 const MODALIDADE_DO_ARTIGO = {
+  'garantia-de-proposta-pregao-eletronico-quando-entregar-apolice': ['/seguro-garantia-licitante/', 'Seguro Garantia Licitante'],
+  'prazo-entregar-seguro-garantia-contrato-apos-vencer-licitacao':   ['/seguro-garantia-execucao-contrato/', 'Seguro Garantia de Execução de Contrato'],
   'aditivo-de-contrato-endosso-seguro-garantia':          ['/seguro-garantia-execucao-contrato/', 'Seguro Garantia de Execução de Contrato'],
   'cobertura-trabalhista-previdenciaria-seguro-garantia': ['/seguro-garantia-trabalhista-previdenciario/', 'Obrigações Trabalhistas e Previdenciárias'],
   'garantia-adicional-lei-14133':                         ['/seguro-garantia-adicional/', 'Seguro Garantia Adicional'],
