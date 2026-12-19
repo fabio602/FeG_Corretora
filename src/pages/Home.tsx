@@ -331,7 +331,7 @@ export default function Home() {
       {/* COMO FUNCIONA: passos que acendem na rolagem (ver Passos.tsx) */}
       <Passos waUrl={WA_URL} passos={[
         { n: '1', title: 'Analisamos a exigência', desc: 'Identificamos o tipo de Seguro Garantia necessário, o valor e o prazo da apólice conforme a lei.' },
-        { n: '2', title: 'Cotamos com 25+ seguradoras', desc: 'Buscamos a melhor taxa entre nossas seguradoras parceiras para o seu perfil e contrato.' },
+        { n: '2', title: 'Seguradoras autorizadas pela SUSEP', desc: 'Cotamos com nossas seguradoras parceiras para buscar a melhor taxa para o seu perfil e contrato.' },
         { n: '3', title: 'Apólice em até 2 horas', desc: 'Emissão expressa para você não perder prazo, contada do recebimento dos documentos e sujeita à análise e aceitação da seguradora. Enviamos por e-mail e WhatsApp.' },
       ]} />
 
