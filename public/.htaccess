@@ -24,7 +24,9 @@ RewriteCond %{REQUEST_FILENAME} -d
 RewriteRule ^ - [L]
 
 # ── SPA: rotas conhecidas → index.html (200) ─────────────────────────────────
-RewriteRule ^(seguro-garantia-licitante|seguro-garantia-execucao-contrato|seguro-garantia-judicial|seguro-garantia-locaticia|seguro-garantia-adicional|seguro-garantia-energia|perguntas-frequentes|blog)(\/.*)?$ /index.html [L]
+# Só o endereço exato. Antes, qualquer subcaminho inventado (ex.: /blog/xyz/)
+# respondia 200 com a home, o que o Google trata como "soft 404".
+RewriteRule ^(seguro-garantia-licitante|seguro-garantia-execucao-contrato|seguro-garantia-judicial|seguro-garantia-locaticia|seguro-garantia-adicional|seguro-garantia-energia|perguntas-frequentes|blog)/?$ /index.html [L]
 
 # ── #8: qualquer outro caminho inexistente → 404 real ────────────────────────
 ErrorDocument 404 /404.html

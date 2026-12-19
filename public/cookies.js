@@ -105,7 +105,8 @@
     '@media (max-width:640px){.fgck-bar{padding:12px 16px;gap:10px}.fgck-x{display:none}.fgck-txt{flex-basis:100%;font-size:12.5px;line-height:1.45}' +
       '.fgck-acts{width:100%;flex-wrap:nowrap;align-items:center;gap:8px}.fgck-bar .fgck-btn{flex:1 1 0;min-width:0;padding:9px 8px;font-size:13px}.fgck-lnk{font-size:12.5px;padding:8px 2px}}' +
     // Capa da home no celular: sobe os botões enquanto o aviso está aberto
-    '@media (max-width:767px){.fg-cena{padding-bottom:calc(1.5rem + var(--fgck-h,0px));transition:padding-bottom .35s ease}}';
+    // (por transform: mexer no padding empurrava o layout e contava como CLS)
+    '@media (max-width:767px){.fg-cena-base{transform:translateY(calc(-1 * var(--fgck-h,0px)));transition:transform .35s ease}}';
 
   function css() {
     if (document.getElementById('fgck-css')) return;

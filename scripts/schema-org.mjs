@@ -13,6 +13,10 @@ const CNPJ = '56.123.874/0001-90'
 const SUSEP = '242160653'
 const LOGO = `${SITE}/logo-shield.png`
 
+// Perfil profissional do Fabio, o mesmo link do rodape do site. E da pessoa, nao da
+// empresa: por isso fica em founder/author, e nao no sameAs da corretora.
+export const LINKEDIN_FABIO = 'https://www.linkedin.com/in/fabio-lima-30161327/'
+
 // Referencia curta, usada como provider/publisher nas demais paginas.
 export const ORG_REF = {
   '@type': 'InsuranceAgency',
@@ -59,6 +63,7 @@ export const ORG_FULL = {
     'Seguro Garantia Judicial',
     'Lei 14.133/2021'
   ],
+  'founder': { '@type': 'Person', 'name': 'Fábio Lima', 'sameAs': [LINKEDIN_FABIO] },
   'sameAs': ['https://www.instagram.com/fgsegurogarantia']
 }
 

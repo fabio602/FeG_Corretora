@@ -1,6 +1,7 @@
 ---
 slug: garantia-adicional-lei-14133
 title: "Garantia adicional na Lei 14.133: quando o órgão pode exigir e como calcular"
+seoTitle: "Garantia adicional na Lei 14.133: como calcular"
 description: "Quando a garantia adicional é exigida na Lei 14.133, a divergência de cálculo entre TCU e TCE-SP e como atender a exigência sem perder o contrato."
 canonical: https://fegsegurogarantia.com.br/blog/garantia-adicional-lei-14133/
 date: 2026-07-06
