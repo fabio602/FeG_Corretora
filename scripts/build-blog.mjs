@@ -132,7 +132,7 @@ const RICH_CONTENTS = [
   },
   {
     icon: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>',
-    title: 'Qual modalidade voce precisa?',
+    title: 'De qual modalidade você precisa?',
     link: '/blog/o-que-e-seguro-garantia/',
     ativo: true,
   },
@@ -144,7 +144,7 @@ const RICH_CONTENTS = [
   },
   {
     icon: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>',
-    title: 'Planilha de controle de licitacoes',
+    title: 'Planilha de controle de licitações',
     link: '/materiais/planilha-licitacoes/',
     ativo: true,
   },
@@ -164,35 +164,35 @@ const MATERIAIS = [
   {
     slug:      'checklist-licitante',
     titulo:    'Checklist do Licitante: Lei 14.133',
-    subtitulo: 'Tudo que sua empresa precisa conferir antes de entrar numa licitacao.',
-    descricao: 'Lista completa em 8 blocos, do edital ao contrato assinado. PDF de 3 paginas para imprimir e marcar.',
+    subtitulo: 'Tudo que sua empresa precisa conferir antes de entrar numa licitação.',
+    descricao: 'Lista completa em 8 blocos, do edital ao contrato assinado. PDF de 3 páginas para imprimir e marcar.',
     bullets: [
-      'Decisao de participar e leitura do edital',
-      'Habilitacao juridica, fiscal e qualificacao tecnica',
+      'Decisão de participar e leitura do edital',
+      'Habilitação jurídica, fiscal e qualificação técnica',
       'Proposta, garantia de proposta e recursos',
       'Assinatura do contrato e garantia contratual',
     ],
     arquivo:   '/materiais/checklist-do-licitante-FG.pdf',
     tipo:      'pdf',
-    badge:     'PDF - 3 paginas',
-    ogDesc:    'Checklist gratuito com tudo que conferir antes, durante e depois de uma licitacao pela Lei 14.133. Baixe agora.',
+    badge:     'PDF, 3 páginas',
+    ogDesc:    'Checklist gratuito com tudo que conferir antes, durante e depois de uma licitação pela Lei 14.133. Baixe agora.',
     sitemap:   true,
   },
   {
     slug:      'planilha-licitacoes',
-    titulo:    'Planilha de Controle de Licitacoes',
-    subtitulo: 'Gerencie editais, prazos e garantias num unico arquivo Excel.',
-    descricao: 'Controle de editais com status, alertas de prazo, calculo automatico de garantias e aba de resumo com taxa de vitoria.',
+    titulo:    'Planilha de Controle de Licitações',
+    subtitulo: 'Gerencie editais, prazos e garantias num único arquivo Excel.',
+    descricao: 'Controle de editais com status, alertas de prazo, cálculo automático de garantias e aba de resumo com taxa de vitória.',
     bullets: [
       'Controle de editais com status e datas de abertura',
-      'Alerta automatico de prazo de entrega da proposta',
-      'Calculo automatico de garantia de proposta e contratual',
-      'Aba de resumo com taxa de vitoria e total de garantias',
+      'Alerta automático de prazo de entrega da proposta',
+      'Cálculo automático de garantia de proposta e contratual',
+      'Aba de resumo com taxa de vitória e total de garantias',
     ],
     arquivo:   '/materiais/planilha-controle-licitacoes-FG.xlsx',
     tipo:      'xlsx',
-    badge:     'Excel com instrucoes',
-    ogDesc:    'Planilha gratuita para controlar licitacoes, prazos e calcular o valor das garantias exigidas. Baixe agora.',
+    badge:     'Excel com instruções',
+    ogDesc:    'Planilha gratuita para controlar licitações, prazos e calcular o valor das garantias exigidas. Baixe agora.',
     sitemap:   true,
   },
 ]
@@ -316,7 +316,7 @@ function buildNewsletterFooter() {
   return `<section class="newsletter-section">
   <div class="newsletter-inner">
     <h2 class="newsletter-title">Receba os novos artigos</h2>
-    <p class="newsletter-sub">Novidades sobre Seguro Garantia, licitacoes e contratos direto no seu e-mail.</p>
+    <p class="newsletter-sub">Novidades sobre Seguro Garantia, licitações e contratos direto no seu e-mail.</p>
     <form id="nl-form" class="newsletter-form" novalidate>
       <div class="nl-row">
         <input type="text" name="nl_nome" id="nl-nome" placeholder="Seu nome (opcional)" autocomplete="name" class="nl-input"/>
@@ -324,7 +324,7 @@ function buildNewsletterFooter() {
       </div>
       <label class="nl-lgpd">
         <input type="checkbox" name="nl_lgpd" id="nl-lgpd" required/>
-        Aceito receber conteudos da F&amp;G por e-mail
+        Aceito receber conteúdos da F&amp;G por e-mail
       </label>
       <button type="submit" class="nl-btn" id="nl-btn">Cadastrar</button>
     </form>
@@ -395,7 +395,7 @@ function buildNewsletterFooter() {
     }).then(function(r){
       if (r.ok || r.status === 409) {
         form.style.display = 'none';
-        msg.textContent    = 'Pronto, voce recebera os proximos artigos.';
+        msg.textContent    = 'Pronto, você receberá os próximos artigos.';
         msg.style.color    = '#166534';
       } else {
         msg.textContent = 'Erro ao cadastrar. Tente novamente.';
@@ -404,7 +404,7 @@ function buildNewsletterFooter() {
         btn.disabled    = false;
       }
     }).catch(function(){
-      msg.textContent = 'Erro de conexao. Tente novamente.';
+      msg.textContent = 'Erro de conexão. Tente novamente.';
       msg.style.color = '#991B1B';
       btn.textContent = 'Cadastrar';
       btn.disabled    = false;
@@ -639,7 +639,7 @@ function buildBlogListing(articles) {
   <meta name="description" content="Artigos e guias sobre Seguro Garantia para empresas em licitações, contratos públicos e processos judiciais. Conteúdo da F&amp;G Corretora." />
   <link rel="canonical" href="https://fegsegurogarantia.com.br/blog/" />
   <meta property="og:title" content="Blog F&amp;G | Seguro Garantia" />
-  <meta property="og:description" content="Artigos e guias sobre Seguro Garantia para licitacoes e contratos publicos." />
+  <meta property="og:description" content="Artigos e guias sobre Seguro Garantia para licitações e contratos públicos." />
   <meta property="og:url" content="https://fegsegurogarantia.com.br/blog/" />
   <meta property="og:type" content="website" />
   <meta property="og:image" content="https://fegsegurogarantia.com.br/og/home.jpg" />
@@ -672,10 +672,7 @@ function buildBlogListing(articles) {
     nav { background:#fff; border-bottom:1px solid var(--border); position:sticky; top:0; z-index:100; }
     .nav-inner { max-width:1200px; margin:0 auto; padding:0 24px; height:64px; display:flex; align-items:center; justify-content:space-between; }
     .nav-brand { display:flex; align-items:center; gap:10px; }
-    .nav-logo-box { width:38px; height:38px; background:var(--navy); border-radius:7px; display:flex; align-items:center; justify-content:center; }
-    .nav-logo-box img { width:30px; height:30px; object-fit:contain; }
-    .nav-brand-name { font-weight:700; color:var(--navy); font-size:14px; line-height:1; }
-    .nav-brand-sub { font-size:10px; color:var(--muted); font-weight:500; }
+    .nav-brand .nav-logo{width:126px;height:44px;max-width:none;display:block;}
     .nav-cta { background:var(--orange); color:#fff; font-weight:600; font-size:13px; padding:9px 18px; border-radius:7px; }
     .nav-cta:hover { opacity:.88; }
     .blog-header { background:radial-gradient(circle at 80% 62%, rgba(255,255,255,.08), transparent 52%), var(--navy); padding:0 24px; overflow:hidden; }
@@ -793,8 +790,7 @@ function buildBlogListing(articles) {
 <nav>
   <div class="nav-inner">
     <a href="/" class="nav-brand">
-      <div class="nav-logo-box"><img src="/logo-nav.webp" alt="Escudo da F&amp;G Seguro Garantia" width="30" height="30" aria-hidden="true"/></div>
-      <div><div class="nav-brand-name">F&amp;G</div><div class="nav-brand-sub">Seguro Garantia</div></div>
+      <img class="nav-logo" src="/logo-horizontal.svg" alt="F&amp;G Seguro Garantia" width="126" height="44"/>
     </a>
     <a href="${WA_URL}" class="nav-cta" target="_blank" rel="noopener">Cotar agora</a>
   </div>
@@ -972,10 +968,7 @@ function buildMaterialPage(mat) {
     nav{background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100;}
     .nav-inner{max-width:1200px;margin:0 auto;padding:0 24px;height:64px;display:flex;align-items:center;justify-content:space-between;}
     .nav-brand{display:flex;align-items:center;gap:10px;}
-    .nav-logo-box{width:38px;height:38px;background:var(--navy);border-radius:7px;display:flex;align-items:center;justify-content:center;}
-    .nav-logo-box img{width:30px;height:30px;object-fit:contain;}
-    .nav-brand-name{font-weight:700;color:var(--navy);font-size:14px;line-height:1;}
-    .nav-brand-sub{font-size:10px;color:var(--muted);font-weight:500;}
+    .nav-brand .nav-logo{width:126px;height:44px;max-width:none;display:block;}
     .nav-cta{background:var(--orange);color:#fff;font-weight:600;font-size:13px;padding:9px 18px;border-radius:7px;}
     .nav-cta:hover{opacity:.88;}
     .mat-hero{background:var(--navy);padding:56px 24px 64px;text-align:center;}
@@ -983,7 +976,7 @@ function buildMaterialPage(mat) {
     .mat-hero h1{font-family:'Source Serif 4',Georgia,serif;font-size:clamp(26px,4vw,44px);font-weight:700;color:#fff;line-height:1.2;margin-bottom:14px;}
     .mat-hero-sub{color:rgba(255,255,255,.75);font-size:17px;max-width:580px;margin:0 auto;}
     .mat-layout{max-width:1100px;margin:-32px auto 0;padding:0 24px 80px;display:grid;grid-template-columns:1fr 420px;gap:40px;align-items:start;}
-    .mat-left{padding-top:16px;}
+    .mat-left{padding-top:56px;}
     .mat-desc{font-size:16px;color:var(--text);line-height:1.7;margin-bottom:24px;}
     .mat-bullets{list-style:none;padding:0;display:flex;flex-direction:column;gap:12px;margin-bottom:32px;}
     .mat-bullet{display:flex;align-items:flex-start;gap:10px;font-size:15px;color:var(--text);line-height:1.5;}
@@ -1027,7 +1020,7 @@ function buildMaterialPage(mat) {
     .footer-col a{display:block;font-size:13px;color:#94A3B8;margin-bottom:6px;}
     .footer-col a:hover{color:#fff;}
     .footer-bottom{max-width:1200px;margin:28px auto 0;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);font-size:12px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;}
-    @media(max-width:768px){.mat-layout{grid-template-columns:1fr;margin-top:0;}.mat-hero{padding:40px 20px 48px;}.footer-inner{grid-template-columns:1fr;}}
+    @media(max-width:768px){.mat-layout{grid-template-columns:1fr;margin-top:0;}.mat-left{padding-top:16px;}.mat-hero{padding:40px 20px 48px;}.footer-inner{grid-template-columns:1fr;}}
   
 /* Botão padrão do site: pílula com seta no círculo */
 .nav-cta,.nl-btn,.mat-dl-btn{border-radius:999px!important;font-size:12.5px!important;font-weight:600!important;letter-spacing:.14em;text-transform:uppercase;line-height:1.2}
@@ -1042,8 +1035,7 @@ function buildMaterialPage(mat) {
 <nav>
   <div class="nav-inner">
     <a href="/" class="nav-brand" aria-label="F&amp;G Seguro Garantia">
-      <div class="nav-logo-box"><img src="/logo-nav.webp" alt="Escudo da F&amp;G Seguro Garantia" width="30" height="30" aria-hidden="true"/></div>
-      <div><div class="nav-brand-name">F&amp;G</div><div class="nav-brand-sub">Seguro Garantia</div></div>
+      <img class="nav-logo" src="/logo-horizontal.svg" alt="F&amp;G Seguro Garantia" width="126" height="44"/>
     </a>
     <a href="${WA_URL}" class="nav-cta" target="_blank" rel="noopener">Cotar agora</a>
   </div>
@@ -1081,9 +1073,9 @@ function buildMaterialPage(mat) {
     </form>
     <p class="mat-msg" id="mat-msg" aria-live="polite" role="status"></p>
     <div class="mat-success" id="mat-success">
-      <p>Pronto! Seu material esta pronto para download.</p>
+      <p>Pronto! Seu material está pronto para download.</p>
       <a href="${mat.arquivo}" class="mat-dl-btn" id="mat-dl" rel="nofollow" download>Baixar agora</a>
-      <a href="${mat.arquivo}" class="mat-dl-anyway" rel="nofollow" download>Clique aqui se o download nao iniciar</a>
+      <a href="${mat.arquivo}" class="mat-dl-anyway" rel="nofollow" download>Clique aqui se o download não iniciar</a>
     </div>
   </div>
 </div>
@@ -1162,7 +1154,7 @@ ${newsletterFooter}
         msg.after(dl);
       }
     }).catch(function(){
-      msg.textContent = 'Erro de conexao.';
+      msg.textContent = 'Erro de conexão.';
       msg.style.color = '#991B1B';
       btn.textContent = 'Baixar material';
       btn.disabled    = false;
