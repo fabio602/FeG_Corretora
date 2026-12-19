@@ -283,24 +283,10 @@ export default function Home() {
                 </a>
               </div>
               <Cta href="/simulador/" variante="vidro" bloco className="fg-so-desk">Simular o valor</Cta>
-              <Cta href="#modalidades" variante="vidro" bloco className="fg-so-desk"
-                onClick={e => { e.preventDefault(); document.getElementById('modalidades')?.scrollIntoView({behavior:'smooth'}) }}>Ver as modalidades</Cta>
-              <Cta href="/area-do-cliente/" variante="vidro" bloco className="fg-so-desk">Área do cliente</Cta>
             </div>
             <div className="fg-cena-info">
-              <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" className="fg-cena-nota fg-so-desk">
-                <span className="fg-cena-nota-selo">Nota 5,0</span>
-                <span><span aria-hidden="true">★★★★★</span> Avaliações de clientes no Google</span>
-              </a>
               <p className="fg-cena-p fg-so-desk">
                 Encontramos soluções em Seguro Garantia para sua empresa participar de licitações, cumprir contratos e preservar seu capital de giro.
-              </p>
-              <p className="fg-cena-tags fg-so-desk">
-                <a href="/seguro-garantia-licitante/">Licitação</a>
-                <a href="/seguro-garantia-execucao-contrato/">Execução de contrato</a>
-                <a href="/seguro-garantia-judicial/">Judicial</a>
-                <span>25+ seguradoras</span>
-                <span>Atendimento em todo o Brasil</span>
               </p>
             </div>
           </div>

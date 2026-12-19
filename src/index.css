@@ -195,20 +195,15 @@ h1, h2, h3, h4 {
 .fg-cena-h1{font-weight:300;font-size:clamp(2.25rem,4.4vw,3.875rem);line-height:1.04;letter-spacing:-.02em;margin:0;color:#fff}
 .fg-cena-h1 em{font-style:italic;color:#EAC8AC}
 .fg-cena-base{display:flex;flex-wrap:wrap;align-items:flex-end;gap:2rem 3.5rem}
-.fg-cena-acoes{flex:0 1 22.5rem;min-width:16.25rem;display:flex;flex-direction:column;gap:.75rem}
+.fg-cena-acoes{flex:none;display:flex;gap:.75rem}
+@media (min-width:768px){.fg-cena-acoes>.fg-btn--bloco{width:auto}.fg-cena-base{justify-content:space-between}}
 .fg-cena-acoes>.fg-btn{height:3.5rem}
 .fg-btn--vidro{background:rgba(246,241,234,.13);box-shadow:inset 0 0 0 1px rgba(246,241,234,.22);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font-size:.9375rem;font-weight:500;letter-spacing:0;text-transform:none}
 .fg-btn--vidro:hover{background:rgba(246,241,234,.26)}
 .fg-btn--vidro .fg-btn-a{background:rgba(246,241,234,.16)}
 .fg-btn--vidro:hover .fg-btn-a{background:#fff;color:var(--fg-navy)}
-.fg-cena-info{flex:1 1 24rem;min-width:0;max-width:45rem;display:flex;flex-direction:column;gap:.875rem}
-.fg-cena-nota{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;font-size:.875rem;font-weight:600;color:#EAC8AC;text-decoration:none}
-.fg-cena-nota:hover{color:#fff}
-.fg-cena-nota-selo{padding:.25rem .5625rem;border-radius:4px;background:#F6F1EA;color:#0B1220;font-size:.6875rem;letter-spacing:.12em;text-transform:uppercase}
+.fg-cena-info{flex:1 1 24rem;min-width:0;max-width:34rem;display:flex;flex-direction:column;gap:.875rem}
 .fg-cena-p{margin:0;font-size:1.125rem;font-weight:300;line-height:1.6;color:rgba(246,241,234,.92)}
-.fg-cena-tags{display:flex;flex-wrap:wrap;gap:.5rem 1.125rem;margin:0;font-size:.875rem;color:rgba(246,241,234,.8)}
-.fg-cena-tags a{color:inherit;text-decoration:underline;text-underline-offset:4px}
-.fg-cena-tags a:hover{color:#fff}
 .fg-so-cel{display:none}
 /* Celular: só título, uma frase, o botão em largura total e a nota do Google.
    Sem selo e sem "Como funciona"; os três números fecham a primeira tela. */
@@ -223,7 +218,7 @@ h1, h2, h3, h4 {
   .fg-cena-h1{font-size:clamp(2.25rem,10.4vw,3rem)}
   .fg-cena-base{flex-direction:column;align-items:stretch;gap:1.5rem}
   .fg-cena-info{display:none}
-  .fg-cena-acoes{flex:none;gap:.5rem}
+  .fg-cena-acoes{flex-direction:column;gap:.5rem}
   .fg-cena-linha{display:flex;align-items:center;justify-content:space-between;padding:0 .25rem;font-size:.9375rem;color:rgba(255,255,255,.9)}
   .fg-cena-linha a{display:inline-flex;align-items:center;gap:.3em;min-height:2.75rem;color:inherit;text-decoration:none}
   .fg-cena-linha strong{color:#EAC8AC;font-weight:600}
@@ -241,6 +236,9 @@ h1, h2, h3, h4 {
 .fg-nav-sobre{background:transparent!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
 .fg-nav-sobre nav>a,.fg-nav-sobre nav>.group>a{color:rgba(255,255,255,.9)}
 .fg-nav-sobre nav>a:hover,.fg-nav-sobre nav>.group>a:hover{color:#fff}
+.fg-nav-sobre .fg-nav-mod{color:#fff;border-color:rgba(255,255,255,.8)}
+.group:hover>.fg-nav-mod,.group:focus-within>.fg-nav-mod{background:var(--fg-navy);border-color:var(--fg-navy);color:#fff}
+.fg-nav-sobre .group:hover>.fg-nav-mod,.fg-nav-sobre .group:focus-within>.fg-nav-mod{background:#fff;border-color:#fff;color:var(--fg-navy)}
 .fg-nav-sobre .fg-nav-logo{color:#EAC8AC}
 .fg-nav-sobre .fg-nav-login{color:#fff;border-color:rgba(255,255,255,.8);background:transparent}
 .fg-nav-sobre .fg-nav-login:hover,.fg-nav-sobre .fg-nav-login[aria-expanded="true"]{background:#fff;border-color:#fff;color:var(--fg-navy)}
