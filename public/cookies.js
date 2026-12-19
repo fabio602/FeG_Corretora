@@ -103,7 +103,9 @@
     '.fgck-foot a,.fgck-foot button{color:inherit;opacity:.8;background:none;border:0;padding:0;cursor:pointer;font:inherit;text-decoration:underline}' +
     '.fgck-foot a:hover,.fgck-foot button:hover{opacity:1}' +
     '@media (max-width:640px){.fgck-bar{padding:12px 16px;gap:10px}.fgck-x{display:none}.fgck-txt{flex-basis:100%;font-size:12.5px;line-height:1.45}' +
-      '.fgck-acts{width:100%;flex-wrap:nowrap;align-items:center;gap:8px}.fgck-bar .fgck-btn{flex:1 1 0;min-width:0;padding:9px 8px;font-size:13px}.fgck-lnk{font-size:12.5px;padding:8px 2px}}';
+      '.fgck-acts{width:100%;flex-wrap:nowrap;align-items:center;gap:8px}.fgck-bar .fgck-btn{flex:1 1 0;min-width:0;padding:9px 8px;font-size:13px}.fgck-lnk{font-size:12.5px;padding:8px 2px}}' +
+    // Capa da home no celular: sobe os botões enquanto o aviso está aberto
+    '@media (max-width:767px){.fg-cena{padding-bottom:calc(1.5rem + var(--fgck-h,0px));transition:padding-bottom .35s ease}}';
 
   function css() {
     if (document.getElementById('fgck-css')) return;
@@ -115,8 +117,16 @@
 
   var barra = null, overlay = null;
 
+  // Altura do aviso em --fgck-h: a capa da home no celular sobe os botões para não ficarem cobertos
+  function medirBarra() {
+    var r = document.documentElement.style;
+    if (barra) r.setProperty('--fgck-h', barra.offsetHeight + 'px');
+    else r.removeProperty('--fgck-h');
+  }
+  window.addEventListener('resize', medirBarra);
+
   function fecharTudo() {
-    if (barra) { barra.remove(); barra = null; }
+    if (barra) { barra.remove(); barra = null; medirBarra(); }
     if (overlay) { overlay.remove(); overlay = null; }
   }
 
@@ -143,6 +153,7 @@
       else if (a === 'pref') abrirPreferencias();
     });
     document.body.appendChild(barra);
+    medirBarra();
   }
 
   function abrirPreferencias() {
