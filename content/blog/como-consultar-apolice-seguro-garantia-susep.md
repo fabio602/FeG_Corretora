@@ -1,6 +1,7 @@
 ---
 slug: como-consultar-apolice-seguro-garantia-susep
 title: "Como consultar uma apólice de Seguro Garantia na SUSEP e saber se ela é válida"
+seoTitle: "Consulta de apólice de Seguro Garantia na SUSEP"
 description: "Recebeu uma apólice de Seguro Garantia? Veja o passo a passo da consulta na SUSEP, o que conferir no documento e o que fazer se a apólice não aparecer."
 canonical: https://fegsegurogarantia.com.br/blog/como-consultar-apolice-seguro-garantia-susep/
 date: 2026-12-11

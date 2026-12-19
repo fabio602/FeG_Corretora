@@ -9,7 +9,7 @@ import { join, dirname } from 'path'
 import { fileURLToPath } from 'url'
 import { createRequire } from 'module'
 import { createHash } from 'crypto'
-import { ORG_REF } from './schema-org.mjs'
+import { ORG_REF, LINKEDIN_FABIO } from './schema-org.mjs'
 
 const require = createRequire(import.meta.url)
 const matter  = require('gray-matter')
@@ -44,7 +44,7 @@ const AUTHORS = {
 // ── CTA da sidebar (edite aqui) ──────────────────────────────────────────────
 const SIDEBAR_CTA = {
   titulo: 'Precisa de Seguro Garantia?',
-  subtitulo: 'Resposta em ate 2 horas uteis.',
+  subtitulo: 'Resposta em até 2 horas úteis.',
   wa: WA_URL,
 }
 
@@ -235,10 +235,21 @@ function buildArticleSchema(fm, ogImage) {
   return JSON.stringify({
     '@context': 'https://schema.org', '@type': 'Article',
     headline: fm.title, description: fm.description,
-    author: { '@type': 'Person', name: fm.author, jobTitle: 'Especialista em Seguro Garantia' },
+    author: { '@type': 'Person', name: fm.author, jobTitle: 'Especialista em Seguro Garantia', url: `${BASE_URL}/`, sameAs: [LINKEDIN_FABIO], worksFor: { '@id': ORG_REF['@id'] } },
     publisher: ORG_REF,
     datePublished: isoString(fm.date), dateModified: fm.updated ? isoString(fm.updated) : isoString(fm.date),
     url: fm.canonical, image: ogImage, mainEntityOfPage: fm.canonical,
+  }, null, 2)
+}
+
+function buildBreadcrumbSchema(fm) {
+  return JSON.stringify({
+    '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Início', item: `${BASE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'Blog', item: `${BASE_URL}/blog/` },
+      { '@type': 'ListItem', position: 3, name: fm.title, item: fm.canonical },
+    ],
   }, null, 2)
 }
 
@@ -329,16 +340,17 @@ function buildNewsletterFooter() {
     <div class="footer-col">
       <h4>Modalidades</h4>
       <a href="/seguro-garantia-licitante/">Seguro Licitante</a>
-      <a href="/seguro-garantia-execucao-contrato/">Execucao de Contrato</a>
+      <a href="/seguro-garantia-execucao-contrato/">Execução de Contrato</a>
       <a href="/seguro-garantia-judicial/">Seguro Judicial</a>
-      <a href="/seguro-garantia-locaticia/">Garantia Locaticia</a>
+      <a href="/seguro-garantia-locaticia/">Garantia Locatícia</a>
       <a href="/seguro-garantia-adicional/">Garantia Adicional</a>
     </div>
     <div class="footer-col">
       <h4>Links</h4>
-      <a href="/">Inicio</a>
+      <a href="/">Início</a>
       <a href="/blog/">Blog</a>
       <a href="/perguntas-frequentes/">Perguntas Frequentes</a>
+      <a href="/corretora-seguro-garantia-sao-paulo/">Seguro Garantia em São Paulo</a>
     </div>
   </div>
   <div class="footer-bottom">
@@ -475,6 +487,7 @@ function renderArticle(parsed, allArticles, template) {
   const faqSchema = fm.faq && fm.faq.length ? buildFAQSchema(fm.faq) : null
   const schemas = [
     `  <script type="application/ld+json">\n${articleSchema}\n  </script>`,
+    `  <script type="application/ld+json">\n${buildBreadcrumbSchema(fm)}\n  </script>`,
     faqSchema ? `  <script type="application/ld+json">\n${faqSchema}\n  </script>` : '',
   ].filter(Boolean).join('\n')
 
@@ -495,6 +508,7 @@ function renderArticle(parsed, allArticles, template) {
   const articleUrl = `${BASE_URL}/blog/${fm.slug}/`
 
   const html = template
+    .replace(/\{\{SEO_TITLE\}\}/g,       fm.seoTitle || fm.title)
     .replace(/\{\{TITLE\}\}/g,           fm.title)
     .replace(/\{\{DESCRIPTION\}\}/g,     fm.description)
     .replace(/\{\{KEYWORDS\}\}/g,        fm.keywords || '')

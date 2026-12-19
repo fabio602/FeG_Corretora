@@ -21,6 +21,7 @@ O nome do arquivo vira o slug da URL:
 |---|---|---|
 | `slug` | Sim | Igual ao nome do arquivo (sem `.md`) |
 | `title` | Sim | Título do artigo (vira o H1 da página) |
+| `seoTitle` | Não | Título mais curto só para o Google (até 55 caracteres). Se ausente, usa o `title`. O H1 não muda |
 | `description` | Sim | Meta description para o Google (140-160 chars) |
 | `canonical` | Sim | URL completa com barra final: `https://fegsegurogarantia.com.br/blog/seu-slug/` |
 | `date` | Sim | Data no formato `AAAA-MM-DD` |

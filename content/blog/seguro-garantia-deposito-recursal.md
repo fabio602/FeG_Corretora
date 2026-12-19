@@ -1,6 +1,6 @@
 ---
 slug: seguro-garantia-deposito-recursal
-title: "Seguro Garantia para depósito recursal: como funciona | F&amp;G Corretora"
+title: "Seguro Garantia para depósito recursal: como funciona"
 description: "Como substituir o depósito recursal trabalhista por Seguro Garantia Judicial, o que exige o Ato Conjunto TST 1/2019 e a linha do tempo completa do processo."
 canonical: https://fegsegurogarantia.com.br/blog/seguro-garantia-deposito-recursal/
 date: 2026-07-07
