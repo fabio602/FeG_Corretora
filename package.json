@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "node scripts/build-legacy.mjs",
+    "empacotar": "node scripts/empacotar.mjs",
     "lint": "oxlint",
     "preview": "vite preview"
   },

@@ -161,8 +161,8 @@ const MODALIDADES_CONTENT = {
   '/seguro-garantia-adicional': {
     heading: 'Seguro Garantia',
     headingHighlight: 'Adicional',
-    fullDesc: 'Quando a proposta vencedora fica abaixo de 85% do valor de referência do edital, a Lei 14.133/21 art. 59, § 5º exige Seguro Garantia Adicional. A F&G emite em até 2 horas.',
-    benefits: ['Cumpre exigência do art. 59, § 5º', 'Emitido junto com o Licitante', 'Sem perder o contrato', 'Análise expressa'],
+    fullDesc: 'Em obras e serviços de engenharia, quando a proposta vencedora fica abaixo de 85% do valor orçado pela Administração, a Lei 14.133/21 (art. 59, § 5º) exige do vencedor uma garantia adicional, além das demais garantias do contrato. A F&G emite em até 2 horas após o recebimento dos documentos, sujeito à análise da seguradora.',
+    benefits: ['Cumpre exigência do art. 59, § 5º', 'Emitido junto com a garantia de execução', 'Sem perder o contrato', 'Análise expressa'],
   },
   '/seguro-garantia-energia': {
     heading: 'Seguro Garantia de',
@@ -488,7 +488,7 @@ const MODALITY_FAQS = {
   'seguro-garantia-adicional': [
     { q: 'Quando a Lei 14.133/21 exige o Seguro Garantia Adicional?', a: 'Nas contratações de obras e serviços de engenharia, quando a proposta vencedora fica abaixo de 85% do valor orçado pela Administração (Lei 14.133/21, art. 59, § 5º). O edital traz a regra e o prazo para apresentar a garantia.' },
     { q: 'O que acontece se minha proposta ficou abaixo de 85% e eu não contratar o Seguro Garantia Adicional?', a: 'A garantia adicional é exigida pela lei nesses casos, e o edital define o prazo e as consequências de não apresentá-la. Por isso vale providenciar a apólice assim que a proposta for aceita.' },
-    { q: 'O Seguro Garantia Adicional pode ser emitido junto com o Licitante?', a: 'Sim. A F&G Corretora emite o Seguro Garantia Adicional junto com o Licitante, no mesmo processo e prazo de até 2 horas, para que a empresa não perca o prazo de assinatura do contrato.' },
+    { q: 'O Seguro Garantia Adicional pode ser emitido junto com a garantia de execução?', a: 'Sim. A garantia adicional é exigida do licitante vencedor e soma com as demais garantias do contrato (Lei 14.133/21, art. 59, § 5º). Quando o contrato também exige garantia de execução, a F&G cuida das duas juntas. Ela não substitui a garantia de proposta, que cobre só a fase da licitação.' },
     { q: 'Qual o valor do Seguro Garantia Adicional?', a: 'A lei fala na diferença entre o valor orçado pela Administração e o valor da proposta (art. 59, § 5º). A orientação didática do TCU exemplifica o cálculo a partir da linha dos 85%, e o entendimento pode variar conforme o tribunal de contas do órgão. Eu confiro no edital qual conta vale para a sua licitação.' },
   ],
   // Mesmas perguntas visíveis na página (pagina.faq da Energia em content.ts)
