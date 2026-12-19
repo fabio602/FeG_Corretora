@@ -76,8 +76,8 @@ mkdirSync(join(DIST, 'assets'), { recursive: true })
 
 // ── 2. Copia bundle antigo ──────────────────────────────────────────────────
 console.log('📦 Copiando bundle legado…')
-copyFileSync(join(LEGACY, 'assets', 'index-BJIgVSm2.js'),  join(DIST, 'assets', 'index-BJIgVSm2.js'))
-copyFileSync(join(LEGACY, 'assets', 'index-Dcxtof4e.css'), join(DIST, 'assets', 'index-Dcxtof4e.css'))
+copyFileSync(join(LEGACY, 'assets', 'index-Dz_dT_vr.js'),  join(DIST, 'assets', 'index-Dz_dT_vr.js'))
+copyFileSync(join(LEGACY, 'assets', 'index-DC86DHQr.css'), join(DIST, 'assets', 'index-DC86DHQr.css'))
 
 // ── 3. Copia scripts de injeção ─────────────────────────────────────────────
 // Scripts de injeção JS eliminados — substituídos pelo React (scroll, reviews, ui-fixes).
@@ -127,9 +127,9 @@ const routes = JSON.parse(readFileSync(join(__dirname, 'seo-routes.json'), 'utf-
 // scroll-top.js, hero-v4.js, reviews.js e ui-fixes.js sairam daqui:
 // os arquivos nao existem no repositorio e davam 404 em toda pagina interna.
 // O bundle React ja faz o que eles faziam (ScrollToTop, carrossel de avaliacoes).
-const ASSET_BLOCK = `  <script type="module" crossorigin src="/assets/index-BJIgVSm2.js"></script>
-  <link rel="preload" as="style" href="/assets/index-Dcxtof4e.css">
-  <link rel="stylesheet" crossorigin href="/assets/index-Dcxtof4e.css">`
+const ASSET_BLOCK = `  <script type="module" crossorigin src="/assets/index-Dz_dT_vr.js"></script>
+  <link rel="preload" as="style" href="/assets/index-DC86DHQr.css">
+  <link rel="stylesheet" crossorigin href="/assets/index-DC86DHQr.css">`
 
 
 // ── Conteúdo das modalidades para pré-renderização (SEO) ─────────────────────
@@ -507,6 +507,16 @@ const MODALITY_FAQS = {
     { q: "Onde a apólice é apresentada?", a: "Na mesma unidade da Receita Federal em que foi formalizado o Termo de Responsabilidade para Trânsito Aduaneiro (TRTA)." },
     { q: "Qual a vantagem em relação ao depósito ou à fiança?", a: "No depósito, o dinheiro fica parado enquanto houver operações. Na fiança bancária, a garantia consome limite de crédito no banco. Com a apólice, o caixa e o limite bancário ficam livres." },
     { q: "Quanto custa?", a: "Depende do perfil da sua empresa, do valor garantido e do prazo. Por isso a cotação é feita com várias seguradoras, para achar a melhor taxa para o seu caso." },
+  ],
+  // Mesmas perguntas visíveis na página (faq do Loteamento em content.ts)
+  'seguro-garantia-loteamento': [
+    { q: "Posso registrar o loteamento antes de terminar as obras?", a: "Sim. A Lei 6.766/79 (art. 18, V) admite o registro com um cronograma de obras aprovado, acompanhado de instrumento de garantia para a execução dessas obras." },
+    { q: "Qual é o prazo para concluir a infraestrutura?", a: "O cronograma pode ter duração de até 4 anos, prorrogáveis por mais 4 (art. 18, V). Vale o prazo aprovado para o seu projeto." },
+    { q: "Quais obras a garantia precisa cobrir?", a: "As obras exigidas pela legislação municipal. A lei federal traz o mínimo: vias de circulação, demarcação de lotes, quadras e logradouros e escoamento de águas pluviais." },
+    { q: "O seguro garantia pode substituir a caução de lotes?", a: "Depende do que o município aceita. A lei federal pede um instrumento de garantia, e a regra local costuma definir quais são admitidos. Eu confiro a exigência da sua Prefeitura antes de cotar." },
+    { q: "Qual é o valor da garantia?", a: "Depende da exigência do município e do valor das obras no cronograma. Com esses documentos, eu confirmo o valor da apólice." },
+    { q: "O que preciso enviar para cotar?", a: "O cronograma físico-financeiro, a exigência da Prefeitura sobre a garantia e o CNPJ da empresa. A seguradora pode pedir outros documentos na análise." },
+    { q: "Quanto custa?", a: "Depende do perfil da empresa, do valor garantido e do prazo. Por isso a cotação é feita com várias seguradoras." },
   ],
   // Mesmas perguntas visíveis na página (faq de Cartórios em content.ts)
   'seguro-garantia-cartorios': [
