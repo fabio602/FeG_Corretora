@@ -39,6 +39,8 @@ O nome do arquivo vira o slug da URL:
 | `cta_whatsapp` | Não | Link de WhatsApp da segunda opção quando há `cta_link` (padrão: mensagem genérica) |
 | `faq` | Não | Lista de perguntas/respostas para o schema FAQPage do Google |
 
+**Foto da capa: sempre uma foto diferente** (pedido do Fábio em 24/12/2026). Artigo novo não usa foto que já esteja em outro artigo, nem outro recorte dela. As capas ficam em `public/blog/capas/<slug>.webp` e `<slug>-card.webp`, feitas por `scripts/gerar-capas.py` a partir de `public/hero/`. Foto nova vem de banco gratuito com licença de uso comercial (Unsplash, Pexels), sem marca, sem texto legível e sem rosto; anote o endereço da foto no `MAPA`.
+
 **Categorias válidas** (exatamente assim, com acento):
 
 ```
