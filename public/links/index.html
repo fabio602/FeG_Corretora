@@ -28,9 +28,10 @@ h1,h2{font-weight:300;letter-spacing:-.05em;line-height:1}
 svg{display:block;flex:none}
 :focus-visible{outline:3px solid var(--bronze);outline-offset:3px}
 
-.topo{display:flex;align-items:center;justify-content:space-between;padding:16px var(--pad)}
+.topo{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:16px var(--pad)}
 .topo img{display:block;height:42px;width:auto}
-.topo a:last-child{padding:12px 0;font-size:16px}
+.topo a:first-child{grid-column:2}
+.topo a:last-child{justify-self:end;padding:12px 0;font-size:16px}
 .topo a:last-child:hover{text-decoration:underline;text-underline-offset:5px}
 
 .pagina{display:grid;gap:22px;padding:0 var(--pad) clamp(28px,4vw,56px)}
@@ -71,6 +72,7 @@ svg{display:block;flex:none}
 .fim::before{content:"";position:absolute;inset:-40%;background:radial-gradient(38% 46% at 24% 78%,rgba(139,94,60,.95),transparent),radial-gradient(34% 44% at 78% 24%,rgba(52,92,136,.9),transparent);animation:luz 16s ease-in-out infinite alternate}
 @keyframes luz{to{transform:translate(9%,-7%) scale(1.12)}}
 .fim>*{position:relative}
+.fim .escudo{position:absolute;right:var(--pad);top:50%;width:clamp(300px,32vw,480px);aspect-ratio:1;transform:translateY(-50%);background:var(--bege);opacity:.2;-webkit-mask:url(/links/escudo.svg) center/contain no-repeat;mask:url(/links/escudo.svg) center/contain no-repeat}
 .fim h2{font-size:clamp(4rem,11vw,10rem);line-height:.9;letter-spacing:-.06em}
 .redes{display:flex;flex-wrap:wrap;gap:8px;margin:34px 0 26px}
 .redes a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:1px solid currentColor;border-radius:99px;font-size:16px;transition:background .25s,color .25s}
@@ -87,7 +89,7 @@ svg{display:block;flex:none}
   .cartao{padding:28px;min-height:210px}
   .mods summary,.mods div{padding-inline:28px}
 }
-@media(max-width:899px){.direita{display:grid;gap:22px}}
+@media(max-width:899px){.fim .escudo{right:-120px;top:42%;width:330px;opacity:.14}.direita{display:grid;gap:22px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -105,7 +107,7 @@ svg{display:block;flex:none}
   </div>
 
   <div class="direita">
-    <p class="frase">Seguro Garantia para sua empresa participar de licitações, cumprir contratos e preservar o caixa.</p>
+    <p class="frase">Seguro Garantia para sua empresa participar de licitações, cumprir contratos e garantir processos judiciais.</p>
 
     <div class="cartoes">
       <a class="cartao cotar" data-cotacao="capa" href="https://cotacao.fegsegurogarantia.com/">
@@ -140,6 +142,7 @@ svg{display:block;flex:none}
 </main>
 
 <footer class="fim">
+  <span class="escudo" aria-hidden="true"></span>
   <h2>Vamos<br>conversar?</h2>
   <div class="redes">
     <a data-wa-local="links_fechamento" href="https://wa.me/5515998618659?text=Ol%C3%A1%2C%20F%C3%A1bio.%20Vim%20pelo%20Instagram%20e%20gostaria%20de%20uma%20cota%C3%A7%C3%A3o%20de%20Seguro%20Garantia.">WhatsApp</a>
