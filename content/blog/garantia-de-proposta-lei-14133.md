@@ -144,3 +144,5 @@ Se a licitação se estender por recursos ou impugnações, a apólice pode venc
 Recebemos o edital, verificamos o valor estimado, o percentual exigido e o prazo. Com esses dados, submetemos a análise a nossa rede de 25+ seguradoras e encontramos a melhor taxa disponível.
 
 Para a maioria dos contratos, a emissão é concluída em 2 horas. Em contratos de grande vulto ou com características especiais de risco, o prazo pode se estender para 24 a 48 horas.
+
+Sua empresa é paulista ou vai disputar licitações no estado? Veja como funciona o atendimento da nossa [corretora de Seguro Garantia em São Paulo](/corretora-seguro-garantia-sao-paulo/).
