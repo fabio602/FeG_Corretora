@@ -39,7 +39,7 @@ export default function Footer() {
           <nav aria-labelledby="rod-site">
             <h3 id="rod-site" className="fg-rod-t">Site</h3>
             <ul className="fg-rod-lista">
-              <li><Link to="/">Início</Link></li>
+              <li><a href="/">Início</a></li>
               <li><Link to={routePath('/perguntas-frequentes')}>Perguntas frequentes</Link></li>
               <li><Link to={routePath('/blog')}>Blog</Link></li>
               <li><Link to={routePath('/area-do-cliente')}>Fazer login</Link></li>

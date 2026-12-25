@@ -26,7 +26,7 @@ export default function Modalidade() {
   if (!mod) return (
     <div className="pt-32 pb-20 text-center">
       <h1 className="fg-h1 text-fg-navy">Página não encontrada</h1>
-      <Link to="/" className="text-fg-bronze mt-4 inline-block">← Voltar para home</Link>
+      <a href="/" className="text-fg-bronze mt-4 inline-block">← Voltar para home</a>
     </div>
   )
 
@@ -45,7 +45,7 @@ export default function Modalidade() {
       <section className="pt-32 pb-16 bg-fg-bg">
         <div className="container max-w-3xl">
           <nav aria-label="Breadcrumb" className="text-xs text-gray-400 mb-6">
-            <Link to="/">Home</Link> › <Link to="/#modalidades">Modalidades</Link> › <span>{mod.title}</span>
+            <a href="/">Home</a> › <a href="/#modalidades">Modalidades</a> › <span>{mod.title}</span>
           </nav>
           <span className="inline-block bg-fg-bronze/10 text-fg-bronze text-xs font-semibold px-3 py-1 rounded-full mb-4">{mod.badge}</span>
           <h1 className="fg-h1 text-fg-navy mb-4">

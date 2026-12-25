@@ -76,8 +76,8 @@ mkdirSync(join(DIST, 'assets'), { recursive: true })
 
 // ── 2. Copia bundle antigo ──────────────────────────────────────────────────
 console.log('📦 Copiando bundle legado…')
-copyFileSync(join(LEGACY, 'assets', 'index-DSBGw_p0.js'),  join(DIST, 'assets', 'index-DSBGw_p0.js'))
-copyFileSync(join(LEGACY, 'assets', 'index-CikOcqEf.css'), join(DIST, 'assets', 'index-CikOcqEf.css'))
+copyFileSync(join(LEGACY, 'assets', 'index-BPBntCHN.js'),  join(DIST, 'assets', 'index-BPBntCHN.js'))
+copyFileSync(join(LEGACY, 'assets', 'index-BKkBZgy0.css'), join(DIST, 'assets', 'index-BKkBZgy0.css'))
 
 // ── 3. Copia scripts de injeção ─────────────────────────────────────────────
 // Scripts de injeção JS eliminados — substituídos pelo React (scroll, reviews, ui-fixes).
@@ -107,18 +107,14 @@ function snapshot(nome) {
   return existsSync(p) ? readFileSync(p, 'utf-8') : null
 }
 
-let homeHtml = readFileSync(join(LEGACY, 'index.html'), 'utf-8')
-const homeSnap = snapshot('home')
-// O snapshot traz as tags do Helmet (description, og:description) dentro do <body>,
-// duplicando as do <head> de legacy/index.html. Tira so essas duas daqui.
 // O snapshot comeca com as tags que o React/Helmet iça para o <head> no navegador
 // (preload de imagens, <title>, <meta>, canonical). Dentro do <body> elas so duplicam
 // o <head> real, e o <title> duplicado vinha com texto diferente. Tira o bloco inteiro.
 const semMetaDuplicada = (html) => html
   .replace(/^(?:\s*(?:<link\b[^>]*>|<meta\b[^>]*>|<title>[^<]*<\/title>))+/, '')
   .replace(/<meta (?:name="description"|property="og:description") [^>]*>/g, '')
-if (homeSnap) homeHtml = homeHtml.replace('<div id="root"></div>', `<div id="root">${semMetaDuplicada(homeSnap)}</div>`)
-writeFileSync(join(DIST, 'index.html'), injectGA4(homeHtml))
+// A home é uma página própria, sem React: legacy/index.html vai inteiro para o ar.
+writeFileSync(join(DIST, 'index.html'), injectGA4(readFileSync(join(LEGACY, 'index.html'), 'utf-8')))
 console.log('✅ dist/index.html (home)')
 
 // ── 6. Gera dist/<rota>/index.html com SEO + GA4 ───────────────────────────
@@ -127,9 +123,9 @@ const routes = JSON.parse(readFileSync(join(__dirname, 'seo-routes.json'), 'utf-
 // scroll-top.js, hero-v4.js, reviews.js e ui-fixes.js sairam daqui:
 // os arquivos nao existem no repositorio e davam 404 em toda pagina interna.
 // O bundle React ja faz o que eles faziam (ScrollToTop, carrossel de avaliacoes).
-const ASSET_BLOCK = `  <script type="module" crossorigin src="/assets/index-DSBGw_p0.js"></script>
-  <link rel="preload" as="style" href="/assets/index-CikOcqEf.css">
-  <link rel="stylesheet" crossorigin href="/assets/index-CikOcqEf.css">`
+const ASSET_BLOCK = `  <script type="module" crossorigin src="/assets/index-BPBntCHN.js"></script>
+  <link rel="preload" as="style" href="/assets/index-BKkBZgy0.css">
+  <link rel="stylesheet" crossorigin href="/assets/index-BKkBZgy0.css">`
 
 
 // ── Conteúdo das modalidades para pré-renderização (SEO) ─────────────────────
@@ -569,29 +565,6 @@ function injectFAQPrerender() {
 }
 injectFAQPrerender()
 
-// ── 14. Home: H1 pré-renderizado ─────────────────────────────────────────────
-function injectHomeH1() {
-  const p = join(DIST, 'index.html')
-  if (!existsSync(p)) return
-  let html = readFileSync(p, 'utf-8')
-  if (html.includes('<h1')) { console.log('✅ Home H1 já presente'); return }
-  const pre = [
-    '<div style="font-family:system-ui,sans-serif;padding:4rem 1.5rem 1rem;max-width:900px;margin:0 auto;">',
-    '<h1 style="font-size:clamp(26px,3vw,42px);font-weight:800;color:#243444;line-height:1.2;margin:0 0 10px;">',
-    'Seguro Garantia para Licitações e Contratos com Órgãos Públicos',
-    '</h1>',
-    '<p style="font-size:18px;color:#8B5E3C;font-style:italic;margin:0;">',
-    'para quem não pode perder prazo nem travar caixa',
-    '</p>',
-    '</div>',
-  ].join('')
-  html = html.replace('<div id="root"></div>', `<div id="root">${pre}</div>`)
-  writeFileSync(p, html)
-  console.log('✅ Home H1: "Seguro Garantia para Licitações e Contratos com Órgãos Públicos"')
-}
-injectHomeH1()
-
-
 // ── Material pages com captura de lead ────────────────────────────────────────
 buildMaterialPages(DIST, join(DIST, 'sitemap.xml'))
 
@@ -626,7 +599,7 @@ function lastmodDaUrl(url) {
     }
     return dataFonte(`dist/blog/${blog[1]}/index.html`)
   }
-  if (path === '/') return dataFonte('legacy/prerender/home.html', 'legacy/index.html', 'src/pages/Home.tsx')
+  if (path === '/') return dataFonte('legacy/index.html')
   if (path === '/blog/') {
     const datas = readdirSync(join(ROOT, 'content', 'blog')).filter(f => f.endsWith('.md'))
       .map(f => (/^date:\s*["']?(\d{4}-\d{2}-\d{2})/m.exec(readFileSync(join(ROOT, 'content', 'blog', f), 'utf-8')) || [])[1]).filter(Boolean)
@@ -695,6 +668,19 @@ function injectConsentInDir(dir) {
   return n
 }
 // ── 17. Confere os links para o blog nas páginas de modalidade ───────────────
+// Home: links internos, imagens e fontes têm de existir, e as perguntas do JSON-LD
+// têm de ser as mesmas que aparecem na página.
+{
+  const home = readFileSync(join(DIST, 'index.html'), 'utf-8')
+  for (const [, alvo] of home.matchAll(/(?:href|src)="(\/[^"#?]*)/g)) {
+    if (!existsSync(join(DIST, alvo, alvo.endsWith('/') ? 'index.html' : ''))) throw new Error(`A home aponta para ${alvo}, que não existe`)
+  }
+  const visivel = stripHtmlTags(home.slice(home.indexOf('<body')))
+  const faq = [...home.matchAll(/ld\+json">([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1])).find(d => d['@type'] === 'FAQPage')
+  for (const q of faq.mainEntity) {
+    for (const t of [q.name, q.acceptedAnswer.text]) if (!visivel.includes(t)) throw new Error(`Home: o JSON-LD diz algo que não está na página: ${t.slice(0, 60)}`)
+  }
+}
 for (const slug of Object.keys(routes).filter(k => k.startsWith('seguro-garantia-'))) {
   const p = join(DIST, slug, 'index.html')
   if (!existsSync(p)) continue

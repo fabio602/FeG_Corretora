@@ -1,7 +1,7 @@
 /**
  * prerender.mjs
  *
- * Gera o HTML estatico das rotas da SPA (home, modalidades, FAQ) em
+ * Gera o HTML estatico das rotas da SPA (modalidades, FAQ, área do cliente) em
  * legacy/prerender/<slug>.html, a partir de src/ via Vite SSR + renderToString.
  *
  * Roda na maquina de quem publica, junto com a regeneracao do bundle:
@@ -9,7 +9,7 @@
  *   npx vite build                       # bundle novo em dist/assets
  *   # troque os arquivos de legacy/assets/ pelos de dist/assets/ (nome novo a
  *   # cada versão, para o navegador não usar o pacote antigo em cache) e
- *   # atualize os nomes em scripts/build-legacy.mjs e legacy/index.html
+ *   # atualize os nomes em scripts/build-legacy.mjs
  *   node scripts/prerender.mjs           # snapshots em legacy/prerender/
  *   npm run build                        # dist/ final (o que a Hostinger faz)
  *
@@ -23,7 +23,7 @@
  *    como visiveis: o HTML estatico e para o Google e para o primeiro paint,
  *    e o React substitui tudo ao montar.
  *  - O snapshot e o innerHTML do <div id="root">; head/meta continuam vindo
- *    de scripts/seo-routes.json e de legacy/index.html.
+ *    de scripts/seo-routes.json. A home não passa por aqui: é legacy/index.html.
  */
 import { build } from 'vite'
 import { mkdirSync, writeFileSync, rmSync, existsSync } from 'fs'
@@ -57,10 +57,10 @@ for (const slug of mod.routes()) {
   // Revela os blocos animados no HTML estatico (ver cabecalho).
   html = html.replace(/class="([^"]*\breveal\b[^"]*)"/g, (m, cls) =>
     cls.includes('is-visible') ? m : `class="${cls} is-visible"`)
-  const file = join(OUT, (slug || 'home') + '.html')
+  const file = join(OUT, slug + '.html')
   writeFileSync(file, html)
   const texto = html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim()
-  console.log(`✅ ${slug || '(home)'}: ${texto.length.toLocaleString('pt-BR')} caracteres de texto`)
+  console.log(`✅ ${slug}: ${texto.length.toLocaleString('pt-BR')} caracteres de texto`)
 }
 
 rmSync(TMP, { recursive: true })
