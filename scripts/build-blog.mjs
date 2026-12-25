@@ -88,6 +88,7 @@ const MODALIDADE_DO_ARTIGO = {
   'seguro-garantia-compra-e-venda-de-energia':            ['/seguro-garantia-energia/', 'Seguro Garantia de Compra e Venda de Energia'],
   'seguro-garantia-contratos-privados':                   ['/seguro-garantia-execucao-contrato/', 'Seguro Garantia de Execução de Contrato'],
   'seguro-garantia-deposito-recursal':                    ['/seguro-garantia-judicial-trabalhista/', 'Seguro Garantia Judicial Trabalhista'],
+  'trocar-deposito-recursal-ja-pago-por-seguro-garantia': ['/seguro-garantia-judicial-trabalhista/', 'Seguro Garantia Judicial Trabalhista'],
   'seguro-garantia-judicial-trabalhista':                 ['/seguro-garantia-judicial-trabalhista/', 'Seguro Garantia Judicial Trabalhista'],
   'seguro-garantia-judicial':                             ['/seguro-garantia-judicial/', 'Seguro Garantia Judicial'],
   'seguro-garantia-solvencia-trabalhista-cartorios':      ['/seguro-garantia-cartorios/', 'Seguro Garantia para Cartórios'],
