@@ -768,7 +768,7 @@ const CONSENT_SNIPPET = `
       if (m === 'denied') gtag('set', 'ads_data_redaction', true);
     })();
   </script>
-  <script src="/cookies.js?v=4" defer></script>`
+  <script src="/cookies.js?v=5" defer></script>`
 
 function injectConsent(html) {
   if (html.includes('fg-consent-default')) return html
