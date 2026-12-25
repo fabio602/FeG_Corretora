@@ -142,3 +142,5 @@ O processo que usamos com nossos clientes tem três etapas:
 **Durante o contrato.** Acompanhamos vencimentos e aditivos, emitindo os endossos necessários. A empresa não precisa se lembrar de nada.
 
 Com o painel de 25+ seguradoras, conseguimos direcionar cada perfil para quem tem apetite naquele tipo de risco. Uma obra de engenharia com retomada e um contrato de fornecimento de material de consumo não são analisados pelas mesmas mesas, e tratar os dois igual é o que costuma travar a emissão.
+
+Para contratos com órgãos e empresas paulistas, conheça o atendimento da nossa [corretora de Seguro Garantia em São Paulo](/corretora-seguro-garantia-sao-paulo/).
