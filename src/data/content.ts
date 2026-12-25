@@ -241,7 +241,7 @@ export const MODALIDADES = [
       ctaPrimario: 'Enviar meu processo pelo WhatsApp',
       formularioHref: '/#contato',
       tituloBeneficios: 'Por que usar o Seguro Garantia Judicial Trabalhista',
-      beneficios: ['Libera o depósito recursal', 'Pode substituir depósitos já feitos em processos antigos', 'Também garante a execução trabalhista', 'Apólice nos requisitos do Ato Conjunto TST 1/2019'],
+      beneficios: ['Libera o depósito recursal', 'Mantém o dinheiro na empresa durante o recurso', 'Também garante a execução trabalhista', 'Apólice nos requisitos do Ato Conjunto TST 1/2019'],
       passos: [
         { titulo: 'Você envia o processo', texto: 'Número do processo e valor da condenação ou do depósito exigido.' },
         { titulo: 'Eu monto a apólice no padrão do TST', texto: 'Com os requisitos do Ato Conjunto 1/2019: valor mais 30%, 3 anos de vigência e renovação automática.' },
@@ -249,7 +249,7 @@ export const MODALIDADES = [
       ],
       faq: [
         { q: 'Quais requisitos a apólice precisa ter?', a: 'O Ato Conjunto TST.CSJT.CGJT 1/2019 define o que a apólice precisa trazer: valor da condenação acrescido de no mínimo 30%, vigência mínima de 3 anos, atualização pelos índices trabalhistas e cláusula de renovação automática. Eu estruturo a apólice com esses requisitos.' },
-        { q: 'Posso substituir depósitos que já fiz em dinheiro?', a: 'Sim. Conforme decisão do CNJ, a substituição pode ocorrer a qualquer tempo. A empresa apresenta a apólice e requer a liberação dos valores depositados, recuperando caixa de processos antigos.' },
+        { q: 'Posso substituir depósitos que já fiz em dinheiro?', a: 'O pedido pode ser feito ao juiz ou relator, mas há risco real de negativa. Em decisão divulgada em fevereiro de 2026, a 2ª Turma do TST entendeu que a CLT não autoriza trocar dinheiro já depositado sem a concordância do credor. O caminho mais seguro é usar a apólice no momento de recorrer.' },
         { q: 'O seguro garantia vale para qualquer recurso trabalhista?', a: 'Vale para os recursos que exigem depósito recursal (ordinário, de revista, entre outros) e também para a fase de execução, cada um com a garantia estruturada conforme a etapa do processo.' },
         { q: 'E se a empresa perder o processo?', a: 'A obrigação de pagar continua sendo da empresa. A seguradora só deposita em juízo se a empresa não pagar após a intimação, e nesse caso cobra o reembolso do tomador. O seguro não é uma transferência da dívida, é uma garantia de liquidez para o processo.' },
         { q: 'Quanto custa?', a: 'Depende do perfil da sua empresa, do valor e do prazo. Por isso a cotação é feita com várias seguradoras, para achar a melhor taxa para o seu caso.' },
