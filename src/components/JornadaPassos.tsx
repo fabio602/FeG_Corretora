@@ -87,7 +87,7 @@ export default function JornadaPassos({ titulo, intro, passos }: { titulo: strin
                     className="inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium text-fg-navy border border-gray-300 hover:border-fg-navy disabled:opacity-30 disabled:hover:border-gray-300 transition-colors">
                     <span aria-hidden="true">←</span> Anterior
                   </button>
-                  <div className="flex gap-1.5" aria-hidden="true">
+                  <div className="hidden sm:flex gap-1.5" aria-hidden="true">
                     {passos.map((_, k) => <span key={k} className={`h-1.5 rounded-full transition-all duration-300 ${k === i ? 'w-6 bg-fg-navy' : k < i ? 'w-1.5 bg-fg-bronze' : 'w-1.5 bg-gray-300'}`} />)}
                   </div>
                   <button type="button" onClick={() => ir(i + 1)} disabled={i === ultimo}
