@@ -33,7 +33,12 @@ ErrorDocument 404 /404.html
 
 # ── Acentos nos arquivos de texto (llms.txt, llms-full.txt, robots.txt) ──────
 <IfModule mod_mime.c>
-  AddType 'text/plain; charset=UTF-8' .txt
+  AddCharset UTF-8 .txt
+</IfModule>
+<IfModule mod_headers.c>
+  <FilesMatch "\.txt$">
+    Header set Content-Type "text/plain; charset=UTF-8"
+  </FilesMatch>
 </IfModule>
 
 # ── Gzip ─────────────────────────────────────────────────────────────────────
