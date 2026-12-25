@@ -5,6 +5,8 @@ import { useLocation, Link } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
 import { MODALIDADES, WA_URL, FAQ } from '../data/content'
 import ModalidadeNova, { type PaginaModalidade } from './ModalidadeNova'
+import Guia from '../components/Guia'
+import Leituras from '../components/Leituras'
 import JornadaPassos, { type PassoJornada } from '../components/JornadaPassos'
 
 type Pergunta = { q: string; a: string }
@@ -135,6 +137,9 @@ export default function Modalidade() {
       </section>
       )}
 
+      {/* GUIA EDUCATIVO (opcional) */}
+      {'guia' in mod && mod.guia && <Guia guia={mod.guia} />}
+
       {/* FAQ */}
       <section className="py-16 bg-white">
         <div className="container max-w-3xl">
@@ -164,6 +169,9 @@ export default function Modalidade() {
           </div>
         </div>
       </section>
+
+      {/* ARTIGOS DO BLOG */}
+      <Leituras slug={mod.slug} />
 
       {/* CTA */}
       <section className="py-16 bg-fg-navy text-white text-center">
