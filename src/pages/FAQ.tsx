@@ -1,9 +1,8 @@
-import { useState } from 'react'
 import { Helmet } from 'react-helmet-async'
 import { FAQ as FAQS } from '../data/content'
+import Perguntas from '../components/Perguntas'
 
 export default function FAQPage() {
-  const [open, setOpen] = useState<number | null>(null)
   return (
     <>
       <Helmet>
@@ -11,23 +10,10 @@ export default function FAQPage() {
         <meta name="description" content="Tire todas as suas dúvidas sobre Seguro Garantia: o que é, como funciona, custo, prazo de emissão e modalidades. F&G Corretora." />
         <link rel="canonical" href="https://fegsegurogarantia.com.br/perguntas-frequentes/" />
       </Helmet>
-      <section className="pt-32 pb-20 bg-fg-bg min-h-screen">
-        <div className="container max-w-3xl">
-          <h1 className="fg-h1 text-fg-navy mb-2">Perguntas Frequentes</h1>
-          <p className="text-gray-500 mb-10">Tudo sobre Seguro Garantia em um só lugar.</p>
-          <div className="space-y-3">
-            {FAQS.map((item, i) => (
-              <div key={i} className="bg-white border border-gray-200 rounded-xl overflow-hidden">
-                <button onClick={() => setOpen(open === i ? null : i)} aria-expanded={open === i}
-                  className="w-full text-left px-5 py-4 flex justify-between items-center font-medium text-fg-navy text-sm">
-                  {item.q}
-                  <span className="ml-4 text-fg-bronze text-xl leading-none shrink-0">{open === i ? '−' : '+'}</span>
-                </button>
-                <div hidden={open !== i} className="px-5 pb-5 text-sm text-gray-600 leading-relaxed">{item.a}</div>
-              </div>
-            ))}
-          </div>
-        </div>
+      <section className="m-sec m-cinza m-pagina">
+        <h1 className="m-h2 m-h1">Perguntas Frequentes</h1>
+        <p className="m-intro">Tudo sobre Seguro Garantia em um só lugar.</p>
+        <Perguntas itens={FAQS} titulo="h2" />
       </section>
     </>
   )

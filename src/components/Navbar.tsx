@@ -31,12 +31,6 @@ const PORTAIS = [
   },
 ]
 
-// Source of truth: primeiras 4 modalidades (licitante, execução, judicial, locatícia)
-// derivadas diretamente de src/data/content.ts
-const DRAWER_MODALITIES = MODALIDADES.filter(m => m.destaqueMenu).map(m => ({
-  label: m.title.replace('Seguro Garantia ', '').replace('Garantia ', ''),
-  href: m.slug,
-}))
 
 export default function Navbar() {
   const [open, setOpen]         = useState(false)
@@ -48,6 +42,8 @@ export default function Navbar() {
   const navigate   = useNavigate()
   const location   = useLocation()
   const closeBtnRef = useRef<HTMLButtonElement>(null)
+  // Nas páginas de modalidade o menu começa transparente, sobre a foto da capa.
+  const sobreFoto = !scrolled && MODALIDADES.some(m => m.slug === location.pathname)
 
   // Scroll shadow
   useEffect(() => {
@@ -98,12 +94,12 @@ export default function Navbar() {
   const abrirPortais = () => { window.clearTimeout(portaisTimer.current); setPortaisOpen(true) }
   const fecharPortais = () => { portaisTimer.current = window.setTimeout(() => setPortaisOpen(false), 180) }
 
-  function handleAnchor(e: React.MouseEvent<HTMLAnchorElement>, href: string) {
+  // Rotas do React trocam sem recarregar. A home e o blog são HTML próprio: link comum.
+  function ir(e: React.MouseEvent<HTMLAnchorElement>, href: string) {
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return
     e.preventDefault()
     setOpen(false)
-    // A home é uma página própria, fora do React: vai por carregamento normal.
-    if (href === '/' || href.startsWith('/#')) window.location.href = href
-    else navigate(routePath(href))
+    navigate(routePath(href))
   }
 
   // Shared link style for drawer items
@@ -111,132 +107,45 @@ export default function Navbar() {
 
   return (
     <>
-      {/* ── Header ────────────────────────────────────────────────────── */}
-      <header className={`fg-nav fixed top-0 left-0 right-0 z-50
-          ${scrolled ? 'bg-white shadow-md' : 'bg-white/95 backdrop-blur-sm'}`}>
-        <div className="container flex items-center justify-between h-16">
+      {/* ── Menu ──────────────────────────────────────────────────────── */}
+      <header className={`fg-nav ${sobreFoto ? 'fg-nav--foto' : ''}`}>
+        <div className="fg-nav-in">
+          <a href="/" aria-label="F&G Seguro Garantia, ir para a home"><LogoHorizontal className="fg-nav-logo" /></a>
 
-          {/* Logo */}
-          <a href="/" onClick={e => handleAnchor(e, '/')}
-            className="flex items-center gap-2 shrink-0"
-            aria-label="F&G Seguro Garantia, ir para a home">
-            <LogoHorizontal className="fg-nav-logo h-11 w-auto text-fg-navy transition-colors duration-300" />
-          </a>
-
-          {/* Desktop nav — unchanged per spec */}
-          <nav className="hidden lg:flex items-center gap-4 xl:gap-6" aria-label="Menu principal">
-            <a href="/" onClick={e => handleAnchor(e, '/')}
-              className="text-sm font-medium text-gray-600 hover:text-fg-navy transition-colors">
-              Início
-            </a>
-            <a href="/#quem" onClick={e => handleAnchor(e, '/#quem')}
-              className="text-sm font-medium text-gray-600 hover:text-fg-navy transition-colors whitespace-nowrap">
-              Quem Somos
-            </a>
-            {/* Hover dropdown — desktop only, desktop unchanged */}
-            <div className="relative group">
-              <a href="/#modalidades" onClick={e => handleAnchor(e, '/#modalidades')}
-                className="fg-nav-mod text-sm font-semibold text-fg-navy border-2 border-fg-navy rounded-full px-4 py-1.5 transition-colors flex items-center gap-2">
-                Modalidades
-                <svg className="w-3 h-3 opacity-60 transition-transform duration-150 group-hover:rotate-180"
-                  viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M6 8L1 3h10z"/></svg>
-              </a>
-              {/* Painel largo com todas as modalidades: a capa fica limpa e os links seguem no HTML */}
-              <div className="absolute top-full left-1/2 -translate-x-1/2 pt-3 w-[44rem] max-w-[94vw] z-50
-                              opacity-0 invisible group-hover:opacity-100 group-hover:visible
-                              group-focus-within:opacity-100 group-focus-within:visible transition-opacity duration-150">
-                <div className="bg-white border border-gray-100 rounded-2xl shadow-xl p-3 grid grid-cols-2 gap-1">
-                  {MODALIDADES.map(m => (
-                    <a key={m.slug} href={routePath(m.slug)}
-                      onClick={e => { e.preventDefault(); navigate(routePath(m.slug)) }}
-                      className="px-4 py-3 rounded-xl text-[15px] font-medium text-fg-navy hover:bg-fg-bg focus-visible:bg-fg-bg transition-colors">
-                      {m.title}
-                    </a>
-                  ))}
-                </div>
-              </div>
+          <nav className="fg-nav-links" aria-label="Menu principal">
+            <div className="fg-nav-mod">
+              <a href="/#modalidades">Modalidades</a>
+              {/* Todas as modalidades: a capa fica limpa e os links seguem no HTML */}
+              <div className="fg-nav-painel"><div className="fg-nav-mods">
+                {MODALIDADES.map(m => (
+                  <a key={m.slug} href={routePath(m.slug)} onClick={e => ir(e, m.slug)}>{m.title}</a>
+                ))}
+              </div></div>
             </div>
-            <a href="/#caucao" onClick={e => handleAnchor(e, '/#caucao')}
-              className="text-sm font-medium text-gray-600 hover:text-fg-navy transition-colors">
-              Simulação
-            </a>
-            <a href={routePath('/blog')} onClick={e => handleAnchor(e, '/blog')}
-              className="text-sm font-medium text-gray-600 hover:text-fg-navy transition-colors">
-              Blog
-            </a>
+            <a href="/#caucao">Simulação</a>
+            <a href="/#quem">Conheça seu especialista</a>
+            <a href="/blog/">Blog</a>
           </nav>
 
-          {/* Desktop CTAs */}
-          <div className="hidden lg:flex items-center gap-2 shrink-0">
-            {/* Clique: vai para a pagina "Em qual portal voce quer entrar?". Mouse ou teclado
-                sobre o botao: abre o painel com os tres atalhos, sem sair da pagina. */}
-            <div ref={portaisRef} className="relative" onMouseEnter={abrirPortais} onMouseLeave={fecharPortais}
+          <div className="fg-nav-dir">
+            {/* Clique: página "Em qual portal você quer entrar?". Mouse ou teclado: os três atalhos. */}
+            <div ref={portaisRef} className="fg-nav-login" onMouseEnter={abrirPortais} onMouseLeave={fecharPortais}
               onFocus={abrirPortais} onBlur={fecharPortais}>
-              <a href={routePath(LOGIN)} onClick={e => handleAnchor(e, LOGIN)}
-                aria-expanded={portaisOpen} aria-controls="menu-portais" aria-haspopup="true"
-                className={`fg-nav-login flex items-center gap-2 text-sm font-semibold border-2 px-3 xl:px-4 py-1.5 rounded-full transition-colors whitespace-nowrap
-                  ${portaisOpen ? 'text-white border-fg-navy bg-fg-navy' : 'text-fg-navy border-fg-navy hover:bg-fg-navy hover:text-white'}`}>
-                <svg className="hidden xl:block w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"
-                  strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.6 3.5-5.5 7-5.5s6.2 1.9 7 5.5"/>
-                </svg>
-                Fazer login
-                <svg className={`w-3 h-3 opacity-60 transition-transform duration-200 motion-reduce:transition-none ${portaisOpen ? 'rotate-180' : ''}`}
-                  viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><path d="M6 8L1 3h10z"/></svg>
-              </a>
-
-              <div id="menu-portais"
-                className={`absolute right-0 top-full pt-2 w-[340px] z-50 ${portaisOpen ? '' : 'pointer-events-none'}`}>
-                <div className={`bg-white border border-gray-100 rounded-2xl shadow-xl p-2 origin-top-right
-                                 transition-all duration-200 ease-out motion-reduce:transition-none
-                                 ${portaisOpen ? 'opacity-100 scale-100 translate-y-0 visible' : 'opacity-0 scale-95 -translate-y-1 invisible'}`}>
-                  {PORTAIS.map((p, i) => (
-                    <a key={p.titulo} href={p.href} tabIndex={portaisOpen ? 0 : -1}
-                      style={{ transitionDelay: portaisOpen ? `${60 + i * 50}ms` : '0ms' }}
-                      className={`group/item flex items-center gap-3 p-3 rounded-xl hover:bg-fg-bg focus-visible:bg-fg-bg
-                                  transition-[opacity,transform,background-color] duration-200 ease-out motion-reduce:transition-none
-                                  ${portaisOpen ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-1'}`}>
-                      <span className="w-11 h-11 rounded-xl flex items-center justify-center shrink-0 bg-fg-navy/5 text-fg-navy
-                                       transition-colors duration-200 group-hover/item:bg-fg-navy group-hover/item:text-white
-                                       group-focus-visible/item:bg-fg-navy group-focus-visible/item:text-white">
-                        <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7"
-                          strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{p.icone}</svg>
-                      </span>
-                      <span className="flex-1 min-w-0">
-                        <span className="block text-sm font-semibold text-fg-navy">{p.titulo}</span>
-                        <span className="block text-[13px] text-gray-500">{p.desc}</span>
-                      </span>
-                      <svg className="w-4 h-4 text-fg-bronze shrink-0 opacity-0 -translate-x-2 transition-all duration-200 motion-reduce:transition-none
-                                      group-hover/item:opacity-100 group-hover/item:translate-x-0
-                                      group-focus-visible/item:opacity-100 group-focus-visible/item:translate-x-0"
-                        viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                        <path d="M5 12h14M13 6l6 6-6 6"/>
-                      </svg>
-                    </a>
-                  ))}
-                </div>
-              </div>
+              <a href={routePath(LOGIN)} onClick={e => ir(e, LOGIN)} className="fg-chip"
+                aria-expanded={portaisOpen} aria-controls="menu-portais" aria-haspopup="true">Fazer login</a>
+              <div id="menu-portais" className={`fg-nav-painel ${portaisOpen ? 'on' : ''}`}><div>
+                {PORTAIS.map(p => (
+                  <a key={p.titulo} href={p.href} tabIndex={portaisOpen ? 0 : -1}>{p.titulo}<small>{p.desc}</small></a>
+                ))}
+              </div></div>
             </div>
-            <Cta href={WA_URL} target="_blank" rel="noopener noreferrer" compacto>Cotar Seguro Garantia</Cta>
+            <div className="fg-nav-cta"><Cta href={WA_URL} target="_blank" rel="noopener noreferrer" compacto>Cotar Seguro Garantia</Cta></div>
+            <button className="fg-nav-burger" onClick={() => setOpen(o => !o)}
+              aria-label={open ? 'Fechar menu de navegação' : 'Abrir menu de navegação'}
+              aria-expanded={open} aria-controls="mobile-drawer" aria-haspopup="dialog">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M2 7h16M2 13h16" /></svg>
+            </button>
           </div>
-
-          {/* Hamburger */}
-          <button
-            className="fg-nav-burger lg:hidden p-3 -mr-2 rounded-lg hover:bg-gray-100/20 transition-colors"
-            onClick={() => setOpen(o => !o)}
-            aria-label={open ? 'Fechar menu de navegação' : 'Abrir menu de navegação'}
-            aria-expanded={open}
-            aria-controls="mobile-drawer"
-            aria-haspopup="dialog"
-          >
-            <svg className="w-6 h-6 text-fg-navy" viewBox="0 0 24 24" fill="none"
-              stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
-              {open
-                ? <><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></>
-                : <><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></>
-              }
-            </svg>
-          </button>
         </div>
       </header>
 
@@ -247,6 +156,7 @@ export default function Navbar() {
         aria-modal="true"
         aria-label="Menu de navegação"
         aria-hidden={!open}
+        inert={!open}
         className={`fixed inset-0 z-[200] bg-fg-navy text-white flex flex-col lg:hidden
                     transition-transform duration-300 ease-out
                     ${open ? 'translate-x-0' : 'translate-x-full'}`}
@@ -254,7 +164,7 @@ export default function Navbar() {
         {/* Top bar */}
         <div className="flex items-center justify-between px-5 h-16 border-b border-white/10 shrink-0">
           <div className="flex items-center gap-2.5">
-            <LogoHorizontal className="h-11 w-auto text-[#EAC8AC]" />
+            <LogoHorizontal className="h-[46px] w-auto text-[#EAC8AC]" />
           </div>
           <button
             ref={closeBtnRef}
@@ -272,10 +182,10 @@ export default function Navbar() {
         {/* Scrollable links */}
         <nav className="flex-1 overflow-y-auto px-5 py-2" aria-label="Menu mobile">
 
-          <a href="/" onClick={e => handleAnchor(e, '/')} className={drawerLink}>Início</a>
+          <a href="/" className={drawerLink}>Início</a>
 
-          <a href="/#quem" onClick={e => handleAnchor(e, '/#quem')} className={drawerLink}>
-            Quem Somos
+          <a href="/#quem" className={drawerLink}>
+            Conheça seu especialista
           </a>
 
           {/* Modalidades — accordion */}
@@ -303,31 +213,31 @@ export default function Navbar() {
             <div
               id="mobile-modalities"
               className={`overflow-hidden transition-[max-height] duration-300 ease-out
-                          ${modalOpen ? 'max-h-64' : 'max-h-0'}`}
+                          ${modalOpen ? 'max-h-[60rem]' : 'max-h-0'}`}
             >
-              {DRAWER_MODALITIES.map(m => (
+              {MODALIDADES.map(m => (
                 <a
-                  key={m.href}
-                  href={routePath(m.href)}
-                  onClick={e => { e.preventDefault(); navigate(routePath(m.href)); setOpen(false) }}
+                  key={m.slug}
+                  href={routePath(m.slug)}
+                  onClick={e => ir(e, m.slug)}
                   className="flex items-center gap-3 min-h-[48px] pl-4 text-[15px]
                              font-medium text-white/70 hover:text-white border-b border-white/5
                              last:border-0 active:opacity-70 transition-colors"
                 >
                   <span className="w-1 h-1 rounded-full bg-fg-bronze shrink-0" aria-hidden="true" />
-                  {m.label}
+                  {m.title}
                 </a>
               ))}
             </div>
           </div>
 
-          <a href="/#caucao" onClick={e => handleAnchor(e, '/#caucao')} className={drawerLink}>
+          <a href="/#caucao" className={drawerLink}>
             Simulação
           </a>
 
-          <a href={routePath('/blog')} onClick={e => handleAnchor(e, '/blog')} className={drawerLink}>Blog</a>
+          <a href="/blog/" className={drawerLink}>Blog</a>
 
-          <p className="pt-5 pb-1 text-[13px] font-semibold text-fg-beige">Fazer login</p>
+          <p className="pt-5 pb-1 text-[13px] font-medium text-fg-beige">Fazer login</p>
           {PORTAIS.map(p => (
             <a key={p.titulo} href={p.href} onClick={() => setOpen(false)}
               className="flex items-center gap-3 min-h-[60px] py-2 border-b border-white/10 last:border-0 active:opacity-70 transition-opacity">
@@ -350,8 +260,8 @@ export default function Navbar() {
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => setOpen(false)}
-            className="flex items-center justify-center gap-3 w-full min-h-[56px] rounded-2xl
-                       bg-fg-bronze text-white font-semibold text-[17px]
+            className="flex items-center justify-center gap-3 w-full min-h-[56px] rounded-full
+                       bg-fg-beige text-fg-navy font-medium text-[17px]
                        active:opacity-80 transition-opacity"
           >
             <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">

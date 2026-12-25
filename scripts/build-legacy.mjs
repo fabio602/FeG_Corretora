@@ -76,8 +76,8 @@ mkdirSync(join(DIST, 'assets'), { recursive: true })
 
 // ── 2. Copia bundle antigo ──────────────────────────────────────────────────
 console.log('📦 Copiando bundle legado…')
-copyFileSync(join(LEGACY, 'assets', 'index-BPBntCHN.js'),  join(DIST, 'assets', 'index-BPBntCHN.js'))
-copyFileSync(join(LEGACY, 'assets', 'index-BKkBZgy0.css'), join(DIST, 'assets', 'index-BKkBZgy0.css'))
+copyFileSync(join(LEGACY, 'assets', 'index-BFufmWdS.js'),  join(DIST, 'assets', 'index-BFufmWdS.js'))
+copyFileSync(join(LEGACY, 'assets', 'index-B50lCyV6.css'), join(DIST, 'assets', 'index-B50lCyV6.css'))
 
 // ── 3. Copia scripts de injeção ─────────────────────────────────────────────
 // Scripts de injeção JS eliminados — substituídos pelo React (scroll, reviews, ui-fixes).
@@ -123,9 +123,9 @@ const routes = JSON.parse(readFileSync(join(__dirname, 'seo-routes.json'), 'utf-
 // scroll-top.js, hero-v4.js, reviews.js e ui-fixes.js sairam daqui:
 // os arquivos nao existem no repositorio e davam 404 em toda pagina interna.
 // O bundle React ja faz o que eles faziam (ScrollToTop, carrossel de avaliacoes).
-const ASSET_BLOCK = `  <script type="module" crossorigin src="/assets/index-BPBntCHN.js"></script>
-  <link rel="preload" as="style" href="/assets/index-BKkBZgy0.css">
-  <link rel="stylesheet" crossorigin href="/assets/index-BKkBZgy0.css">`
+const ASSET_BLOCK = `  <script type="module" crossorigin src="/assets/index-BFufmWdS.js"></script>
+  <link rel="preload" as="style" href="/assets/index-B50lCyV6.css">
+  <link rel="stylesheet" crossorigin href="/assets/index-B50lCyV6.css">`
 
 
 // ── Conteúdo das modalidades para pré-renderização (SEO) ─────────────────────
@@ -184,6 +184,15 @@ function buildPrerender(slug) {
 </div></div>`
 }
 
+// Foto da capa das modalidades: pré-carrega só a versão que a tela vai usar.
+function preloadCapa(slug) {
+  const foto = /class="m-capa">[\s\S]*?<img src="([^"]+)\.webp"/.exec(snapshot(slug) || '')?.[1]
+  if (!foto) return ''
+  return `  <link rel="preload" href="${foto}.webp" as="image" type="image/webp" fetchpriority="high" media="(min-width: 500.02px)" />
+  <link rel="preload" href="${foto}-cel.webp" as="image" type="image/webp" fetchpriority="high" media="(max-width: 500px)" />
+`
+}
+
 const escAttr = (t) => String(t).replace(/&/g, '&amp;').replace(/"/g, '&quot;')
 function buildRouteHtml({ title, description, canonical, og_title, og_description, og_image, og_image_alt, slug }) {
   const alt = escAttr(og_image_alt || 'F&G Seguro Garantia')
@@ -211,17 +220,14 @@ function buildRouteHtml({ title, description, canonical, og_title, og_descriptio
   <meta name="twitter:image:alt" content="${alt}" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#243444" />
+  <meta name="theme-color" content="#1A2733" />
 
-  <!-- Preconnect -->
-  <link rel="preconnect" href="https://images.unsplash.com" />
-  <link rel="preconnect" href="https://formsubmit.co" />
   <link rel="dns-prefetch" href="https://hub.fegsegurogarantia.com" />
   <link rel="dns-prefetch" href="https://wa.me" />
 
-  <!-- Preload logo (LCP) -->
-  <link rel="preload" href="/logo-shield.webp" as="image" type="image/webp" />
-
+  <link rel="preload" href="/fonts/geist-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/geist-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+${preloadCapa(slug)}
   <!-- Favicon -->
   <link rel="icon" type="image/x-icon" href="/favicon.ico" />
   <link rel="icon" type="image/png" href="/favicon.png" sizes="64x64" />
@@ -431,9 +437,9 @@ function injectArticleSchemaInBlogDir() {
 injectArticleSchemaInBlogDir()
 
 // ── 11. FAQPage schema para páginas de modalidade ────────────────────────────
-// Perguntas e respostas saem do próprio HTML da página (o acordeão de src/pages/),
+// Perguntas e respostas saem do próprio HTML da página (src/components/Perguntas.tsx),
 // para o Google ler exatamente o que o visitante vê. Para mudar, edite content.ts.
-const RE_PERGUNTA = /<button[^>]*aria-expanded="[^"]*"[^>]*>([^<]+)<span[^>]*>[^<]*<\/span><\/button><div(?: hidden="")? class="px-5 pb-4[^>]*>([\s\S]*?)<\/div>/g
+const RE_PERGUNTA = /<details class="m-dv"><summary><h[23]>([\s\S]*?)<\/h[23]>[\s\S]*?<\/summary><p>([\s\S]*?)<\/p><\/details>/g
 function injectModalityFAQSchemas() {
   for (const slug of Object.keys(routes).filter(k => k.startsWith('seguro-garantia-'))) {
     const p = join(DIST, slug, 'index.html')
@@ -536,9 +542,8 @@ function injectFAQPrerender() {
     // para o schema bater palavra por palavra com o que o visitante ve.
     const texto = (t) => stripHtmlTags(t)
     const pares = []
-    // Cada item do acordeao: <button aria-expanded>Pergunta<span>+</span></button><div hidden>Resposta</div>.
-    // [^<]+ na pergunta deixa de fora o botao "Modalidades" do menu, que tambem tem aria-expanded.
-    const re = /<button[^>]*aria-expanded="[^"]*"[^>]*>([^<]+)<span[^>]*>[^<]*<\/span><\/button><div hidden=""[^>]*>([\s\S]*?)<\/div>/g
+    const re = RE_PERGUNTA
+    re.lastIndex = 0
     let m
     while ((m = re.exec(html)) !== null) {
       const q = texto(m[1]), a = texto(m[2])

@@ -1,184 +1,209 @@
 import Cta from '../components/Cta'
-import { StepIcon } from '../components/icons/SiteIcons'
-import { useState } from 'react'
 import { useLocation, Link } from 'react-router-dom'
 import { Helmet } from 'react-helmet-async'
-import { MODALIDADES, WA_URL, FAQ } from '../data/content'
-import ModalidadeNova, { type PaginaModalidade } from './ModalidadeNova'
-import Guia from '../components/Guia'
+import { MODALIDADES, WA_NUMBER, WA_URL, FAQ, AVALIACOES_DESTAQUE, GOOGLE_REVIEWS_URL } from '../data/content'
+import Guia, { type GuiaModalidade } from '../components/Guia'
+import Blocos from '../components/Blocos'
 import Leituras from '../components/Leituras'
+import Perguntas, { type Pergunta } from '../components/Perguntas'
 import JornadaPassos, { type PassoJornada } from '../components/JornadaPassos'
 
-type Pergunta = { q: string; a: string }
+// Página de modalidade: um modelo só para as 12, com o mesmo visual da home (legacy/index.html).
+// Os textos vêm de src/data/content.ts. Modalidade com o campo `pagina` usa os textos de lá;
+// as outras usam os campos soltos (heading, fullDesc, benefits, steps...).
+
+type Bloco = { titulo: string; texto: string }
+type Pagina = {
+  sobretitulo: string; titulo: string; tituloDestaque: string; subtitulo: string
+  waTexto: string; ctaPrimario: string; formularioHref: string
+  tituloBeneficios: string; beneficios?: string[]
+  prazo?: { valor: string; frase: string }
+  guia?: GuiaModalidade; passos: Bloco[]; faq: Pergunta[]; ctaFinal: string
+}
+type Mod = {
+  title: string; slug: string; seoTitle: string; seoDesc: string; badge: string
+  heading: string; headingHighlight: string; fullDesc: string; benefits: string[]
+  steps: { title: string; desc: string }[]
+  pagina?: Pagina; guia?: GuiaModalidade; faq?: Pergunta[]
+  pontosTitulo?: string; pontos?: Bloco[]; pontosNota?: string
+  paraQuemTitulo?: string; paraQuem?: Bloco[]
+  jornada?: { titulo: string; intro: string; passos: PassoJornada[] }
+  guiaLink?: { texto: string; href: string }; cta?: { texto: string; href: string }
+}
+
+// Foto de capa (public/home/, com a versão -cel para o celular)
+const FOTO: Record<string, string> = {
+  '/seguro-garantia-licitante/': 'licitante',
+  '/seguro-garantia-execucao-contrato/': 'contrato-galpao',
+  '/seguro-garantia-judicial/': 'judicial',
+  '/seguro-garantia-judicial-trabalhista/': 'judicial-trabalhista',
+  '/seguro-garantia-locaticia/': 'locaticia',
+  '/seguro-garantia-energia/': 'energia',
+  '/seguro-garantia-adicional/': 'adicional',
+  '/seguro-garantia-adiantamento-pagamento/': 'adiantamento-pagamento',
+  '/seguro-garantia-aduaneiro/': 'aduaneiro',
+  '/seguro-garantia-loteamento/': 'loteamento',
+  '/seguro-garantia-trabalhista-previdenciario/': 'trabalhista-previdenciario',
+  '/seguro-garantia-cartorios/': 'cartorios',
+}
+
+// Simulador do site só nas modalidades que ele calcula
+const SIMULADOR: Record<string, string> = {
+  '/seguro-garantia-licitante/': '/simulador/',
+  '/seguro-garantia-execucao-contrato/': '/simulador/?tipo=contrato',
+}
+
+const RESSALVA = 'Prazo após o recebimento dos documentos, sujeito à análise e aceitação da seguradora.'
+const externo = { target: '_blank', rel: 'noopener noreferrer' }
 
 export default function Modalidade() {
   const { pathname } = useLocation()
-  // m.slug termina com '/' (ex: '/seguro-garantia-licitante/')
-  // pathname também termina com '/' porque o servidor + normalizer garantem
-  const mod = MODALIDADES.find(m => m.slug === pathname)
-  const [openFaq, setOpenFaq] = useState<number | null>(null)
+  const m = (MODALIDADES as unknown as Mod[]).find(x => x.slug === pathname)
 
-  // Modalidades com o modelo novo (campo `pagina` em content.ts)
-  if (mod && 'pagina' in mod && mod.pagina) {
-    return <ModalidadeNova mod={{ ...mod, pagina: mod.pagina as PaginaModalidade }} />
-  }
-
-  if (!mod) return (
-    <div className="pt-32 pb-20 text-center">
-      <h1 className="fg-h1 text-fg-navy">Página não encontrada</h1>
-      <a href="/" className="text-fg-bronze mt-4 inline-block">← Voltar para home</a>
+  if (!m) return (
+    <div className="m-sec pt-32">
+      <h1 className="m-h2">Página não encontrada</h1>
+      <a href="/">Voltar para a home</a>
     </div>
   )
+
+  const p = m.pagina
+  const wa = p ? `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(p.waTexto)}` : WA_URL
+  const cta = p?.ctaPrimario ?? 'Cotar Seguro Garantia'
+  const formulario = p?.formularioHref ?? '/#formulario'
+  const passos = p?.passos ?? m.steps.map(s => ({ titulo: s.title, texto: s.desc }))
+  const guia = p?.guia ?? m.guia
+  const prazo = p ? p.prazo ?? { valor: 'até 2h', frase: 'Emissão em até 2 horas.' } : null
+  const foto = FOTO[m.slug]
+  const url = `https://fegsegurogarantia.com.br${m.slug}`
 
   return (
     <>
       <Helmet>
-        <title>{mod.seoTitle}</title>
-        <meta name="description" content={mod.seoDesc} />
-        <link rel="canonical" href={`https://fegsegurogarantia.com.br${mod.slug}`} />
-        <meta property="og:title" content={mod.seoTitle} />
-        <meta property="og:description" content={mod.seoDesc} />
-        <meta property="og:url" content={`https://fegsegurogarantia.com.br${mod.slug}`} />
+        <title>{m.seoTitle}</title>
+        <meta name="description" content={m.seoDesc} />
+        <link rel="canonical" href={url} />
+        <meta property="og:title" content={m.seoTitle} />
+        <meta property="og:description" content={m.seoDesc} />
+        <meta property="og:url" content={url} />
       </Helmet>
 
-      {/* HERO */}
-      <section className="pt-32 pb-16 bg-fg-bg">
-        <div className="container max-w-3xl">
-          <nav aria-label="Breadcrumb" className="text-xs text-gray-400 mb-6">
-            <a href="/">Home</a> › <a href="/#modalidades">Modalidades</a> › <span>{mod.title}</span>
+      {/* CAPA */}
+      <section className="m-capa">
+        <picture>
+          <source media="(max-width: 500px)" srcSet={`/home/${foto}-cel.webp`} />
+          <img src={`/home/${foto}.webp`} alt="" fetchPriority="high" />
+        </picture>
+        <div className="m-capa-txt">
+          <nav aria-label="Você está em" className="m-trilha">
+            <a href="/">Home</a><a href="/#modalidades">Modalidades</a><span aria-current="page">{m.title}</span>
           </nav>
-          <span className="inline-block bg-fg-bronze/10 text-fg-bronze text-xs font-semibold px-3 py-1 rounded-full mb-4">{mod.badge}</span>
-          <h1 className="fg-h1 text-fg-navy mb-4">
-            {mod.heading} <span className="text-fg-bronze">{mod.headingHighlight}</span>
-          </h1>
-          <p className={`text-base text-gray-600 leading-relaxed mb-8 ${'pontos' in mod ? 'max-w-[72ch]' : ''}`}>{mod.fullDesc}</p>
-          <div className="flex flex-wrap items-center gap-3">
-            {'cta' in mod && mod.cta && (
-              <Cta href={mod.cta.href} target="_blank" rel="noopener noreferrer" variante="navy">{mod.cta.texto}</Cta>
-            )}
-            <Cta href={WA_URL} target="_blank" rel="noopener noreferrer">Cotar Seguro Garantia</Cta>
+          <h1>{p?.titulo ?? m.heading} <span>{p?.tituloDestaque ?? m.headingHighlight}</span></h1>
+          <p>{p?.subtitulo ?? m.fullDesc}</p>
+          <div className="m-acoes">
+            {m.cta && <Cta href={m.cta.href} {...externo}>{m.cta.texto}</Cta>}
+            <Cta href={wa} {...externo} variante={m.cta ? 'contorno-claro' : 'bronze'}>{cta}</Cta>
+            {!m.cta && <a className="m-link" href={formulario}>Prefiro preencher um formulário</a>}
           </div>
         </div>
       </section>
 
-      {/* PONTOS: o texto longo quebrado em blocos curtos */}
-      {'pontos' in mod && mod.pontos && (
-        <section className="py-16 bg-white border-b border-gray-100">
-          <div className="container max-w-3xl">
-            <h2 className="fg-h2 text-fg-navy mb-8">{mod.pontosTitulo}</h2>
-            <div className={`grid sm:grid-cols-2 gap-4 ${mod.pontos.length === 4 ? 'lg:grid-cols-4' : 'lg:grid-cols-3'}`}>
-              {mod.pontos.map((p, i) => (
-                <div key={p.titulo} className="reveal" style={{ transitionDelay: `${i * 80}ms` }}>
-                  <div className="fg-ponto">
-                    <span className="fg-ponto-topo" aria-hidden="true" />
-                    <div className="fg-ponto-n">{String(i + 1).padStart(2, '0')}</div>
-                    <h3 className="font-bold text-fg-navy mb-1.5">{p.titulo}</h3>
-                    <p className="text-sm text-gray-600 leading-relaxed">{p.texto}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-            {'pontosNota' in mod && mod.pontosNota && <p className="text-sm text-gray-500 leading-relaxed mt-6">{mod.pontosNota}</p>}
-          </div>
-        </section>
-      )}
+      {/* DADOS */}
+      <ul className="m-dados">
+        <li>{(p?.sobretitulo ?? m.badge).replace(' · ', ', ')}</li>
+        {prazo && <li>{prazo.frase.replace(/\.$/, '')}<sup>*</sup></li>}
+        <li><a href={GOOGLE_REVIEWS_URL} {...externo}>Nota 5,0 no Google</a></li>
+        <li>Registro SUSEP 242160653</li>
+        {SIMULADOR[m.slug] && <li><a href={SIMULADOR[m.slug]}>Simular o valor</a></li>}
+      </ul>
 
-      {/* BENEFÍCIOS */}
-      <section className="py-16 bg-white">
-        <div className="container max-w-3xl">
-          <h2 className="fg-h2 text-fg-navy mb-8">Por que escolher o Seguro Garantia?</h2>
-          <div className="grid sm:grid-cols-2 gap-4">
-            {mod.benefits.map(b => (
-              <div key={b} className="reveal fg-beneficio flex items-start gap-3 bg-fg-bg rounded-xl p-4">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8B5E3C" strokeWidth="2.5" className="mt-0.5 shrink-0" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-                <span className="text-sm text-gray-700">{b}</span>
-              </div>
-            ))}
-          </div>
-        </div>
+      {/* VANTAGENS */}
+      <section className="m-sec m-dupla">
+        <h2 className="m-h2">{p?.tituloBeneficios ?? 'Por que escolher o Seguro Garantia?'}</h2>
+        <ul className="m-lista">
+          {(p?.beneficios ?? m.benefits).map(b => <li key={b}>{b}</li>)}
+        </ul>
       </section>
 
-      {/* PARA QUEM É (opcional) */}
-      {'paraQuem' in mod && mod.paraQuem && (
-        <section className="py-16 bg-white border-t border-gray-100">
-          <div className="container">
-            <h2 className="fg-h2 text-fg-navy mb-8">{mod.paraQuemTitulo}</h2>
-            <div className={`grid md:grid-cols-2 gap-5 ${mod.paraQuem.length === 3 ? 'lg:grid-cols-3' : 'lg:grid-cols-4'}`}>
-              {mod.paraQuem.map(q => (
-                <div key={q.titulo} className="reveal bg-fg-bg rounded-2xl p-6">
-                  <h3 className="font-bold text-fg-navy text-lg mb-2">{q.titulo}</h3>
-                  <p className="text-sm text-gray-700 leading-relaxed">{q.texto}</p>
-                </div>
-              ))}
-            </div>
-          </div>
+      {!p && m.pontos && (
+        <section className="m-sec m-cinza">
+          <h2 className="m-h2">{m.pontosTitulo}</h2>
+          <Blocos itens={m.pontos} />
+          {m.pontosNota && <p className="m-nota">{m.pontosNota}</p>}
         </section>
       )}
 
-      {/* COMO FUNCIONA: passo a passo interativo quando a modalidade tem `jornada` */}
-      {'jornada' in mod && mod.jornada ? (
-        <JornadaPassos titulo={mod.jornada.titulo} intro={mod.jornada.intro} passos={mod.jornada.passos as PassoJornada[]} />
+      {m.paraQuem && (
+        <section className="m-sec">
+          <h2 className="m-h2">{m.paraQuemTitulo}</h2>
+          <Blocos itens={m.paraQuem} />
+        </section>
+      )}
+
+      {/* COMO FUNCIONA */}
+      {m.jornada ? (
+        <JornadaPassos titulo={m.jornada.titulo} intro={m.jornada.intro} passos={m.jornada.passos} />
       ) : (
-      <section className="py-16 bg-fg-bg">
-        <div className="container max-w-3xl">
-          <h2 className="fg-h2 text-fg-navy mb-8">Como funciona</h2>
-          <div className="grid sm:grid-cols-3 gap-6">
-            {mod.steps.map((s, i) => (
-              <div key={i} className="reveal" style={{ transitionDelay: `${i * 100}ms` }}>
-              <div className="fg-passo bg-white rounded-2xl p-6 text-center shadow-sm h-full">
-                <div className="flex justify-center mb-3"><StepIcon emoji={s.icon} className="w-7 h-7 text-fg-navy" /></div>
-                <h3 className="font-bold text-fg-navy text-sm mb-2">{s.title}</h3>
-                <p className="text-xs text-gray-600 leading-relaxed">{s.desc}</p>
-              </div>
-              </div>
+        <section id="como-funciona" className={`m-sec ${!p && m.pontos ? '' : 'm-cinza'}`}>
+          <h2 className="m-h2">{p ? 'Três passos, tudo digital' : 'Como funciona'}</h2>
+          <ol className="m-passos">
+            {passos.map((s, i) => (
+              <li key={s.titulo}><b aria-hidden="true">{i + 1}</b><h3>{s.titulo}</h3><p>{s.texto}</p></li>
             ))}
-          </div>
-        </div>
-      </section>
+          </ol>
+          {prazo && <p className="m-nota">* {RESSALVA}</p>}
+        </section>
       )}
 
-      {/* GUIA EDUCATIVO (opcional) */}
-      {'guia' in mod && mod.guia && <Guia guia={mod.guia} />}
-
-      {/* FAQ */}
-      <section className="py-16 bg-white">
-        <div className="container max-w-3xl">
-          <h2 className="fg-h2 text-fg-navy mb-8">Perguntas frequentes</h2>
-          <div className="space-y-3">
-            {(('faq' in mod && mod.faq ? mod.faq : FAQ.slice(0, 5)) as Pergunta[]).map((item, i) => (
-              <div key={i} className="border border-gray-200 rounded-xl overflow-hidden">
-                <button onClick={() => setOpenFaq(openFaq === i ? null : i)}
-                  className="w-full text-left px-5 py-4 flex justify-between items-center font-medium text-fg-navy text-sm"
-                  aria-expanded={openFaq === i}>
-                  {item.q}
-                  <span className="ml-4 text-fg-bronze text-lg leading-none">{openFaq === i ? '−' : '+'}</span>
-                </button>
-                <div hidden={openFaq !== i} className="px-5 pb-4 text-sm text-gray-600 leading-relaxed">{item.a}</div>
-              </div>
-            ))}
-          </div>
-          <div className="mt-6 flex flex-wrap justify-center gap-x-8 gap-y-3">
-            {'guiaLink' in mod && mod.guiaLink && (
-              <a href={mod.guiaLink.href} className="text-fg-bronze font-semibold text-sm hover:underline">
-                {mod.guiaLink.texto} →
-              </a>
-            )}
-            <Link to="/perguntas-frequentes/" className="text-fg-bronze font-semibold text-sm hover:underline">
-              Ver todas as perguntas →
-            </Link>
-          </div>
+      {/* QUEM ATENDE */}
+      <section className="m-fabio">
+        <img src="/home/fabio-cena2.webp" width={1500} height={1250} loading="lazy" decoding="async" alt="Fábio Lima sorrindo, de terno azul" />
+        <div>
+          <h2>Sou o Fábio Lima <span>Seu consultor para estruturar o Seguro Garantia</span></h2>
+          <p>Acompanho pessoalmente cada apólice, da leitura do documento até a entrega.</p>
+          <Cta href={wa} {...externo}>Falar comigo</Cta>
         </div>
       </section>
 
-      {/* ARTIGOS DO BLOG */}
-      <Leituras slug={mod.slug} />
+      {/* AVALIAÇÕES */}
+      <section className="m-sec">
+        <div className="m-topo">
+          <h2 className="m-h2">Quem já contratou</h2>
+          <a className="m-link" href={GOOGLE_REVIEWS_URL} {...externo}>Ver todas no Google</a>
+        </div>
+        <div className="m-blocos">
+          {AVALIACOES_DESTAQUE.map(r => (
+            <figure key={r.nome}>
+              <blockquote>{r.texto}</blockquote>
+              <figcaption><span role="img" aria-label="5 estrelas">★★★★★</span> {r.nome}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
 
-      {/* CTA */}
-      <section className="py-16 bg-fg-navy text-white text-center">
-        <div className="container max-w-xl">
-          <h2 className="fg-h2 mb-3">Pronto para emitir sua apólice?</h2>
-          <p className="text-blue-200 mb-6 text-sm">Cotação e resposta em minutos pelo WhatsApp.</p>
-          <Cta href={WA_URL} target="_blank" rel="noopener noreferrer" variante="claro">Falar pelo WhatsApp</Cta>
+      {guia && <Guia guia={guia} />}
+
+      {/* PERGUNTAS */}
+      <section className="m-sec m-cinza">
+        <h2 className="m-h2">Perguntas frequentes</h2>
+        <Perguntas itens={p?.faq ?? m.faq ?? FAQ.slice(0, 5)} />
+        <div className="m-links">
+          {m.guiaLink && <a className="m-link" href={m.guiaLink.href}>{m.guiaLink.texto}</a>}
+          <Link className="m-link" to="/perguntas-frequentes/">Ver todas as perguntas</Link>
+        </div>
+      </section>
+
+      <Leituras slug={m.slug} />
+
+      {/* CONVITE FINAL */}
+      <section className="m-fim">
+        <h2>{p?.ctaFinal ?? 'Vamos cotar a sua?'}</h2>
+        <div>
+          <p>{prazo ? `${prazo.frase} ${RESSALVA}` : 'Me chame no WhatsApp e conte o que você precisa garantir.'}</p>
+          <div className="m-acoes">
+            <Cta href={wa} {...externo} variante="navy">{cta}</Cta>
+            <a className="m-link" href={formulario}>Prefiro preencher um formulário</a>
+          </div>
         </div>
       </section>
     </>

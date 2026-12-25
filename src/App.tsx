@@ -5,7 +5,6 @@ import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import ScrollToTop from './components/ScrollToTop'
 import WhatsAppButton from './components/WhatsAppButton'
-import { RevealEngine } from './components/Motion'
 import { MODALIDADES } from './data/content'
 // As páginas vão no mesmo pacote (vite.config: manualChunks único), então lazy()
 // não economizava nada e ainda fazia o Suspense trocar o HTML pré-renderizado por
@@ -47,7 +46,6 @@ function AppInner() {
     <>
       <TrailingSlashNormalizer />
       <ScrollToTop />
-      <RevealEngine />
       <Navbar />
       <main>
         <Suspense fallback={<Spinner />}>
