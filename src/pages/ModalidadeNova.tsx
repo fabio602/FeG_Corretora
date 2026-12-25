@@ -77,7 +77,7 @@ export default function ModalidadeNova({ mod }: { mod: Mod }) {
         <div className="container grid lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7">
             <nav aria-label="Breadcrumb" className="text-xs text-gray-500 mb-5">
-              <Link to="/">Home</Link> › <Link to="/#modalidades">Modalidades</Link> › <span>{mod.title}</span>
+              <a href="/">Home</a> › <a href="/#modalidades">Modalidades</a> › <span>{mod.title}</span>
             </nav>
             <span className="inline-block bg-fg-bronze/10 text-fg-bronze text-xs font-semibold px-3 py-1 rounded-full mb-4">{p.sobretitulo}</span>
             <h1 className="fg-h1 text-fg-navy mb-5">

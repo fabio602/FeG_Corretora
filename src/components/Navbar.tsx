@@ -2,7 +2,7 @@ import Cta from './Cta'
 import { routePath } from '../data/routes'
 import { useState, useEffect, useRef } from 'react'
 import LogoHorizontal from './icons/LogoHorizontal'
-import { Link, useNavigate, useLocation } from 'react-router-dom'
+import { useNavigate, useLocation } from 'react-router-dom'
 import { WA_URL, MODALIDADES } from '../data/content'
 
 // Os tres acessos ficam num unico botao "Fazer login" (decisao do Fabio em 03/12/2026):
@@ -48,8 +48,6 @@ export default function Navbar() {
   const navigate   = useNavigate()
   const location   = useLocation()
   const closeBtnRef = useRef<HTMLButtonElement>(null)
-  // Na home, enquanto o menu está sobre a foto do topo, ele fica transparente.
-  const sobreCena = location.pathname === '/' && !scrolled && !open
 
   // Scroll shadow
   useEffect(() => {
@@ -103,22 +101,9 @@ export default function Navbar() {
   function handleAnchor(e: React.MouseEvent<HTMLAnchorElement>, href: string) {
     e.preventDefault()
     setOpen(false)
-    if (href.startsWith('/#')) {
-      const id = href.slice(2)
-      if (location.pathname === '/') {
-        document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
-      } else {
-        navigate('/')
-        setTimeout(() => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' }), 300)
-      }
-    } else if (href === '/' && location.pathname === '/') {
-      // Ja estamos na home: navigate('/') e' operacao vazia e o clique morre.
-      // Sobe a pagina, que e' o que a pessoa espera ao clicar em "Inicio".
-      const suave = !window.matchMedia('(prefers-reduced-motion: reduce)').matches
-      window.scrollTo({ top: 0, behavior: suave ? 'smooth' : 'auto' })
-    } else {
-      navigate(routePath(href))
-    }
+    // A home é uma página própria, fora do React: vai por carregamento normal.
+    if (href === '/' || href.startsWith('/#')) window.location.href = href
+    else navigate(routePath(href))
   }
 
   // Shared link style for drawer items
@@ -128,15 +113,15 @@ export default function Navbar() {
     <>
       {/* ── Header ────────────────────────────────────────────────────── */}
       <header className={`fg-nav fixed top-0 left-0 right-0 z-50
-          ${scrolled ? 'bg-white shadow-md' : 'bg-white/95 backdrop-blur-sm'} ${sobreCena ? 'fg-nav-sobre' : ''}`}>
+          ${scrolled ? 'bg-white shadow-md' : 'bg-white/95 backdrop-blur-sm'}`}>
         <div className="container flex items-center justify-between h-16">
 
           {/* Logo */}
-          <Link to="/" onClick={e => handleAnchor(e, '/')}
+          <a href="/" onClick={e => handleAnchor(e, '/')}
             className="flex items-center gap-2 shrink-0"
             aria-label="F&G Seguro Garantia, ir para a home">
             <LogoHorizontal className="fg-nav-logo h-11 w-auto text-fg-navy transition-colors duration-300" />
-          </Link>
+          </a>
 
           {/* Desktop nav — unchanged per spec */}
           <nav className="hidden lg:flex items-center gap-4 xl:gap-6" aria-label="Menu principal">
@@ -144,7 +129,7 @@ export default function Navbar() {
               className="text-sm font-medium text-gray-600 hover:text-fg-navy transition-colors">
               Início
             </a>
-            <a href="/#quem-somos" onClick={e => handleAnchor(e, '/#quem-somos')}
+            <a href="/#quem" onClick={e => handleAnchor(e, '/#quem')}
               className="text-sm font-medium text-gray-600 hover:text-fg-navy transition-colors whitespace-nowrap">
               Quem Somos
             </a>
@@ -171,9 +156,9 @@ export default function Navbar() {
                 </div>
               </div>
             </div>
-            <a href="/#vantagens" onClick={e => handleAnchor(e, '/#vantagens')}
+            <a href="/#caucao" onClick={e => handleAnchor(e, '/#caucao')}
               className="text-sm font-medium text-gray-600 hover:text-fg-navy transition-colors">
-              Vantagens
+              Simulação
             </a>
             <a href={routePath('/blog')} onClick={e => handleAnchor(e, '/blog')}
               className="text-sm font-medium text-gray-600 hover:text-fg-navy transition-colors">
@@ -289,7 +274,7 @@ export default function Navbar() {
 
           <a href="/" onClick={e => handleAnchor(e, '/')} className={drawerLink}>Início</a>
 
-          <a href="/#quem-somos" onClick={e => handleAnchor(e, '/#quem-somos')} className={drawerLink}>
+          <a href="/#quem" onClick={e => handleAnchor(e, '/#quem')} className={drawerLink}>
             Quem Somos
           </a>
 
@@ -336,8 +321,8 @@ export default function Navbar() {
             </div>
           </div>
 
-          <a href="/#vantagens" onClick={e => handleAnchor(e, '/#vantagens')} className={drawerLink}>
-            Vantagens
+          <a href="/#caucao" onClick={e => handleAnchor(e, '/#caucao')} className={drawerLink}>
+            Simulação
           </a>
 
           <a href={routePath('/blog')} onClick={e => handleAnchor(e, '/blog')} className={drawerLink}>Blog</a>

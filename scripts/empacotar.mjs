@@ -29,7 +29,7 @@ for (const ext of ['.js', '.css']) {
   const velho = unico(ATUAL, ext), novo = unico(NOVO, ext)
   copyFileSync(join(NOVO, novo), join(ATUAL, novo))
   if (velho === novo) continue
-  for (const arq of ['scripts/build-legacy.mjs', 'legacy/index.html']) {
+  for (const arq of ['scripts/build-legacy.mjs']) {
     const p = join(ROOT, arq)
     const texto = readFileSync(p, 'utf-8')
     if (!texto.includes(velho)) throw new Error(`${arq} não cita ${velho}`)
