@@ -543,7 +543,7 @@ function buildBlogListing(articles) {
 ${topo(true)}
 <main>
 <section class="b-topo">
-  <img src="${carimba('/blog/fabio-blog-hero.webp')}" alt="Fábio Lima, fundador da F&amp;G Seguro Garantia" width="880" height="1090" fetchpriority="high"/>
+  <picture><source media="(max-width:1000px)" srcset="${carimba('/blog/capa-fabio-celular.webp')}" width="840" height="980"/><img src="${carimba('/blog/capa-fabio.webp')}" alt="Fábio Lima, fundador da F&amp;G Seguro Garantia" width="2020" height="1235" fetchpriority="high"/></picture>
   <div>
     <h1>Blog F&amp;G</h1>
     <p>Tudo sobre Seguro Garantia para empresas usarem seu capital de forma inteligente.</p>
