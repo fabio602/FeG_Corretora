@@ -95,4 +95,26 @@ A pergunta não é mais "depois eu troco?". É "como vou garantir este recurso a
 
 A F&G é uma corretora dedicada ao Seguro Garantia, registrada na SUSEP. A gente lê a decisão, alinha com o seu advogado o que a apólice precisa trazer e acompanha a emissão até a garantia chegar ao processo.
 
+<h2>Perguntas frequentes</h2>
+<details>
+<summary>O seguro garantia ainda pode substituir o depósito recursal?</summary>
+<div class="faq-body"><p>Pode. O art. 899, § 11, da CLT continua em vigor e permite usar fiança bancária ou seguro garantia judicial no lugar do depósito em dinheiro no momento de recorrer.</p></div>
+</details>
+<details>
+<summary>Já depositei em dinheiro. Posso trocar pela apólice?</summary>
+<div class="faq-body"><p>O pedido pode ser feito ao juiz ou relator, mas o risco de negativa é real. Em decisão divulgada em fevereiro de 2026, a 2ª Turma do TST entendeu que a CLT não autoriza a troca de dinheiro já depositado sem a concordância do credor.</p></div>
+</details>
+<details>
+<summary>A decisão do TST vale para todos os processos?</summary>
+<div class="faq-body"><p>A decisão foi tomada por uma Turma em um caso concreto e não é uma tese vinculante. Ela cita, porém, precedentes das Seções de Dissídios Individuais do próprio TST, o que lhe dá peso em outros processos.</p></div>
+</details>
+<details>
+<summary>Qual deve ser o valor da apólice no recurso?</summary>
+<div class="faq-body"><p>O Ato Conjunto nº 1/2019 pede o valor da condenação com acréscimo de no mínimo 30%, observados os limites legais do depósito recursal. O cálculo do caso deve ser confirmado com o advogado.</p></div>
+</details>
+<details>
+<summary>E se a apólice for apresentada sem os 30%?</summary>
+<div class="faq-body"><p>Pelo Tema 173 do TST, a empresa deve ser intimada para complementar a garantia. Se não complementar, o recurso é considerado deserto, ou seja, não é analisado.</p></div>
+</details>
+
 <p style="font-size:13px;color:var(--muted);margin-top:40px;line-height:1.6;"><strong>Referências:</strong> CLT, art. 899, § 11; TST, 2ª Turma, RRAg-1001626-64.2016.5.02.0432; Ato Conjunto TST/CSJT/CGJT nº 1/2019, com as alterações do Ato Conjunto nº 1/2020; CNJ, PCA 0009820-09.2019.2.00.0000; TST, MSCiv 1000882-22.2020.5.00.0000; TST, Tema 173 (RR 0010657-94.2023.5.03.0063). Conteúdo informativo, que não substitui a orientação do advogado do processo.</p>
