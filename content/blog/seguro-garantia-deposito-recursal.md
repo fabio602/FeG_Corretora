@@ -20,7 +20,7 @@ faq:
   - q: "E se a empresa perder o processo?"
     a: "A obrigação de pagar continua sendo da empresa. A seguradora só deposita em juízo se a empresa não pagar após a intimação, e nesse caso cobra o reembolso do tomador. O seguro não é uma transferência da dívida, é uma garantia de liquidez para o processo."
 cta_titulo: "Prazo de recurso correndo?"
-cta_texto: "Envie o número do processo no WhatsApp e receba a cotação em minutos. A F&G estrutura apólices conforme o Ato Conjunto TST 1/2019 junto a mais de 25 seguradoras parceiras e emite em até 2 horas."
+cta_texto: "Envie o número do processo no WhatsApp e receba a cotação em minutos. A F&G estrutura apólices conforme o Ato Conjunto TST 1/2019 junto a várias seguradoras parceiras e emite em até 2 horas."
 ---
 
 <p class="article-cat">Seguro Judicial · Trabalhista</p>
@@ -43,77 +43,6 @@ cta_texto: "Envie o número do processo no WhatsApp e receba a cotação em minu
 
 <h2>A linha do tempo do processo com Seguro Garantia</h2>
 <p>Veja como o seguro garantia se encaixa em cada etapa de uma ação trabalhista:</p>
-
-<ul class="timeline" role="list">
-<li class="tl-item">
-    <div class="tl-num" aria-hidden="true">1</div>
-    <div class="tl-card">
-      <div class="tl-label">Etapa 1</div>
-      <div class="tl-title">Condenação em 1ª instância</div>
-      <div class="tl-body">A empresa decide recorrer ao TRT. Para o recurso ordinário ser admitido, precisa garantir o juízo no valor tabelado pelo TST.</div>
-    </div>
-</li>
-
-<li class="tl-item highlight">
-    <div class="tl-num" aria-hidden="true">2</div>
-    <div class="tl-card">
-      <div class="tl-badge">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-        Aqui entra a F&amp;G
-      </div>
-      <div class="tl-label">Etapa 2</div>
-      <div class="tl-title">Contratação da apólice</div>
-      <div class="tl-body">Em vez de depositar em dinheiro, a empresa envia os dados do processo para a corretora. Na F&amp;G, o fluxo é:
-        <ol style="margin-top:10px;padding-left:20px;">
-          <li>Recebemos o número do processo e os dados da empresa</li>
-          <li>Consultamos as seguradoras parceiras</li>
-          <li>Estruturamos a apólice conforme o Ato Conjunto 1/2019</li>
-          <li>Emitimos em até 2 horas</li>
-        </ol>
-        <p style="margin-top:10px;margin-bottom:0;">O advogado anexa a apólice ao recurso dentro do prazo recursal.</p>
-      </div>
-    </div>
-</li>
-
-<li class="tl-item">
-    <div class="tl-num" aria-hidden="true">3</div>
-    <div class="tl-card">
-      <div class="tl-label">Etapa 3</div>
-      <div class="tl-title">Recurso ao TRT em andamento</div>
-      <div class="tl-body">O caixa da empresa permanece livre. A apólice garante o juízo e a seguradora é obrigada a manter a garantia válida, com renovação compulsória prevista nas condições da apólice até o fim do processo.</div>
-    </div>
-</li>
-
-<li class="tl-item">
-    <div class="tl-num" aria-hidden="true">4</div>
-    <div class="tl-card">
-      <div class="tl-label">Etapa 4</div>
-      <div class="tl-title">Novo recurso (TST)</div>
-      <div class="tl-body">Se houver recurso de revista, um novo depósito recursal é exigido. O processo se repete: nova apólice ou endosso, emitida no mesmo fluxo rápido, sem imobilizar dinheiro.</div>
-    </div>
-</li>
-
-<li class="tl-item">
-    <div class="tl-num" aria-hidden="true">5</div>
-    <div class="tl-card">
-      <div class="tl-label">Etapa 5</div>
-      <div class="tl-title">Fase de execução</div>
-      <div class="tl-body">Na execução, a garantia exigida passa a ser o valor da condenação com acréscimo de 30%, conforme o Ato Conjunto 1/2019. A apólice de execução substitui a penhora de bens e o bloqueio de contas, e a empresa continua discutindo os valores sem descapitalizar.</div>
-    </div>
-</li>
-
-<li class="tl-item">
-    <div class="tl-num" aria-hidden="true">6</div>
-    <div class="tl-card">
-      <div class="tl-label">Etapa 6</div>
-      <div class="tl-title">Desfecho</div>
-      <div class="tl-body">
-        <p><strong>Decisão favorável ao empregador:</strong> a apólice é extinta e a empresa não desembolsou nada além do prêmio do seguro.</p>
-        <p style="margin-bottom:0;"><strong>Decisão desfavorável:</strong> a empresa paga a condenação normalmente; somente se não pagar é que a seguradora deposita em juízo e depois cobra o reembolso do tomador.</p>
-      </div>
-    </div>
-</li>
-</ul>
 
 <div class="timeline-v2">
 <div class="tl2-item">

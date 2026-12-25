@@ -141,7 +141,7 @@ Se a licitação se estender por recursos ou impugnações, a apólice pode venc
 
 ## Como a F&G estrutura a garantia de proposta
 
-Recebemos o edital, verificamos o valor estimado, o percentual exigido e o prazo. Com esses dados, submetemos a análise a nossa rede de 25+ seguradoras e encontramos a melhor taxa disponível.
+Recebemos o edital, verificamos o valor estimado, o percentual exigido e o prazo. Com esses dados, submetemos a análise a nossa rede de seguradoras e encontramos a melhor taxa disponível.
 
 Para a maioria dos contratos, a emissão é concluída em 2 horas. Em contratos de grande vulto ou com características especiais de risco, o prazo pode se estender para 24 a 48 horas.
 

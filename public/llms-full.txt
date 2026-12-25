@@ -1,6 +1,6 @@
 # F&G Corretora de Seguros: Seguro Garantia (versão completa)
 
-> Corretora dedicada ao Seguro Garantia, registrada na SUSEP (nº 242160653), CNPJ 56.123.874/0001-90. Atende empresas de todo o Brasil, 100% online, a partir de Boituva, SP. Cota com mais de 25 seguradoras parceiras. Apólice em até 2 horas, contadas do recebimento dos documentos e sujeita à análise e aceitação da seguradora.
+> Corretora dedicada ao Seguro Garantia, registrada na SUSEP (nº 242160653), CNPJ 56.123.874/0001-90. Atende empresas de todo o Brasil, 100% online, a partir de Boituva, SP. Cota com várias seguradoras parceiras. Apólice em até 2 horas, contadas do recebimento dos documentos e sujeita à análise e aceitação da seguradora.
 
 Resumo curto deste conteúdo: https://fegsegurogarantia.com.br/llms.txt
 
@@ -19,7 +19,7 @@ A F&G Corretora de Seguros (nome comercial F&G Seguro Garantia) é conduzida por
 ## Como funciona
 
 1. Analisamos a exigência: identificamos o tipo de Seguro Garantia necessário, o valor e o prazo da apólice conforme o edital, o contrato ou o processo.
-2. Cotamos com mais de 25 seguradoras: buscamos a melhor taxa para o perfil da empresa e para o contrato.
+2. Cotamos com várias seguradoras: buscamos a melhor taxa para o perfil da empresa e para o contrato.
 3. Apólice em até 2 horas: contadas do recebimento dos documentos e sujeitas à análise e aceitação da seguradora. A apólice é enviada por e-mail e WhatsApp.
 
 ## Modalidades de Seguro Garantia

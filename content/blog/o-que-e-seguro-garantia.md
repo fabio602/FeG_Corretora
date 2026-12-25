@@ -19,7 +19,7 @@ faq:
   - q: "O Seguro Garantia devolve o dinheiro se nada acontecer?"
     a: "Não há dinheiro a devolver, porque nada foi imobilizado. A empresa paga só o prêmio (o custo do seguro), e é exatamente essa a vantagem sobre a caução em dinheiro."
 cta_titulo: "Serve para o seu caso?"
-cta_texto: "Envie seu edital, contrato ou o número do processo no WhatsApp e receba a cotação em minutos. A F&G é especializada exclusivamente em Seguro Garantia e emite apólices em até 2 horas com mais de 25 seguradoras parceiras."
+cta_texto: "Envie seu edital, contrato ou o número do processo no WhatsApp e receba a cotação em minutos. A F&G é especializada exclusivamente em Seguro Garantia e emite apólices em até 2 horas com várias seguradoras parceiras."
 ---
 
 <p class="article-cat">Guia · Seguro Garantia</p>
@@ -136,7 +136,7 @@ cta_texto: "Envie seu edital, contrato ou o número do processo no WhatsApp e re
 </div>
 <div class="step">
     <div class="step-num">3</div>
-    <div class="step-body"><strong>Emissão</strong><p>Com o limite aprovado e os dados do contrato, a apólice sai rápido. Na F&amp;G, o padrão é emitir em até 2 horas. Trabalhamos com mais de 25 seguradoras: quando uma nega ou o limite não basta, cotamos nas demais.</p></div>
+    <div class="step-body"><strong>Emissão</strong><p>Com o limite aprovado e os dados do contrato, a apólice sai rápido. Na F&amp;G, o padrão é emitir em até 2 horas. Trabalhamos com várias seguradoras: quando uma nega ou o limite não basta, cotamos nas demais.</p></div>
 </div>
 </div>
 
