@@ -132,6 +132,33 @@ Pontos principais:
 - Aprovação em horas
 - Aceito pelos principais imobiliários
 
+Garantia de aluguel em linguagem simples:
+O que a Lei do Inquilinato (Lei 8.245/91) diz sobre a garantia da locação. O produto que substitui o fiador é o seguro de fiança locatícia, previsto na própria lei e diferente do seguro garantia usado em licitações.
+- Uma garantia por contrato: O locador pode pedir caução, fiança, seguro de fiança locatícia ou cessão fiduciária de quotas de fundo de investimento (art. 37). Exigir mais de uma no mesmo contrato é proibido, sob pena de nulidade.
+- A caução tem limite: Em dinheiro, a caução não pode passar de três meses de aluguel. O valor fica em caderneta de poupança e os rendimentos são do locatário (art. 38, § 2º).
+- O que a apólice cobre: A cobertura básica é a falta de pagamento do aluguel. Condomínio, IPTU, contas de consumo, danos ao imóvel e multa por rescisão entram como coberturas adicionais. Vale conferir quais foram contratadas.
+- Vale até devolver o imóvel: Salvo combinação diferente no contrato, a garantia se estende até a efetiva devolução do imóvel, mesmo que a locação seja prorrogada por prazo indeterminado (art. 39).
+- Quando a garantia pode ser trocada: O locador pode pedir nova garantia nas situações do art. 40, como morte, falência ou insolvência do fiador. O locatário tem 30 dias, contados da notificação, para apresentar outra.
+- Atenção no ponto comercial: A empresa costuma reformar o imóvel para se instalar, e o acerto de danos na devolução gera discussão. Eu olho esse ponto na escolha das coberturas.
+- Exemplo de conta: Aluguel de R$ 10.000,00 por mês. Na caução em dinheiro, até R$ 30.000,00 ficam parados durante a locação. No seguro, a empresa paga o preço da apólice, definido na análise da seguradora, e o dinheiro continua no caixa. Valores ilustrativos.
+Observação: Texto informativo, baseado na Lei 8.245/91. O que vale em cada caso é o contrato de locação e as condições da apólice.
+
+Perguntas frequentes:
+- P: A garantia locatícia substitui o fiador?
+  R: Sim. A Lei do Inquilinato (Lei 8.245/91, art. 37, III) prevê o seguro de fiança locatícia como modalidade de garantia, no lugar do fiador ou da caução. O locador precisa aceitar essa modalidade no contrato.
+- P: A imobiliária pode pedir fiador e caução ao mesmo tempo?
+  R: Não. O parágrafo único do art. 37 proíbe mais de uma modalidade de garantia no mesmo contrato de locação, sob pena de nulidade.
+- P: O seguro cobre só o aluguel?
+  R: A cobertura básica é o aluguel. Encargos como condomínio e IPTU, contas de consumo, danos ao imóvel e multa por rescisão podem entrar como coberturas adicionais.
+- P: Serve para galpão, loja e escritório?
+  R: Sim, desde que o locador aceite o seguro como garantia e a seguradora aprove a análise. Eu confiro o contrato antes de cotar.
+- P: Se a empresa atrasar o aluguel, a dívida acaba quando a seguradora paga?
+  R: Não. A seguradora indeniza o locador nas condições da apólice e depois pode cobrar esse valor da empresa que aluga. O seguro garante o contrato, não elimina a obrigação.
+- P: O que preciso enviar para cotar?
+  R: A minuta do contrato de locação ou a proposta da imobiliária, com valor do aluguel, encargos e prazo, e o CNPJ da empresa. A seguradora pode pedir outros documentos.
+- P: Quanto custa?
+  R: Depende do perfil da sua empresa, do valor garantido e do prazo. Por isso a cotação é feita com várias seguradoras, para achar a melhor taxa para o seu caso.
+
 ### Seguro Garantia Judicial
 
 Página: https://fegsegurogarantia.com.br/seguro-garantia-judicial/
@@ -215,6 +242,33 @@ Pontos principais:
 - Sem perder o contrato
 - Análise expressa
 
+Garantia adicional em linguagem simples:
+O que a Lei 14.133/21 diz sobre a garantia extra de quem vence com desconto alto, e por que o valor muda de um órgão para outro. O que vale no seu caso é o edital e o tribunal de contas que fiscaliza o órgão.
+- Quando a lei exige: Em obras e serviços de engenharia, quando a proposta vencedora fica abaixo de 85% do valor orçado pela Administração (art. 59, § 5º).
+- É outra garantia, não a mesma: Ela se soma às demais garantias previstas na lei. Quem precisa da garantia de execução apresenta as duas, cada uma com o seu valor.
+- A conta pela letra da lei: O § 5º fala na diferença entre o valor orçado e o valor da proposta. É a leitura adotada pelo TCE-SP, e por isso em órgãos paulistas o mais seguro é provisionar o valor cheio.
+- A conta pela orientação do TCU: O material de orientação do TCU mostra o cálculo a partir da linha dos 85%, o que dá um valor bem menor. Eu confiro no edital qual das duas contas o órgão usa.
+- Abaixo de 75%, outro problema: Nessa faixa a lei considera a proposta inexequível (art. 59, § 4º). O TCU entende que essa presunção é relativa, ou seja, a empresa pode demonstrar que consegue executar.
+- Veja o limite antes do lance: A garantia adicional pode ser maior que a de execução e as duas usam o limite da empresa nas seguradoras. Simular antes da proposta evita descobrir isso com o prazo correndo.
+- Exemplo de conta: Obra orçada em R$ 1.000.000,00 e proposta vencedora de R$ 780.000,00. Pela letra da lei, a garantia adicional é de R$ 220.000,00. Pela linha dos 85% (R$ 850.000,00), é de R$ 70.000,00.
+Observação: Texto informativo, baseado na Lei 14.133/21 e nas orientações do TCU e do TCE-SP. Confira sempre o edital da sua licitação.
+
+Perguntas frequentes:
+- P: A garantia adicional vale para qualquer licitação?
+  R: Não. O art. 59, § 5º, da Lei 14.133/21 trata de obras e serviços de engenharia em que a proposta vencedora ficou abaixo de 85% do valor orçado pela Administração.
+- P: Qual é o valor da garantia adicional?
+  R: A lei fala na diferença entre o valor orçado e o valor da proposta. A orientação do TCU exemplifica o cálculo a partir da linha dos 85%, e o entendimento muda conforme o tribunal de contas do órgão. Eu confiro no edital qual conta vale para a sua licitação.
+- P: Ela substitui a garantia de execução?
+  R: Não. A lei diz que a garantia adicional é exigida sem prejuízo das demais. Quando o contrato também pede garantia de execução, eu cuido das duas.
+- P: Posso usar seguradoras diferentes para as duas garantias?
+  R: A lei não exige que as duas venham da mesma seguradora. Dividir pode ajudar quando o valor é alto e o limite da empresa em uma única companhia não comporta tudo.
+- P: E se eu não apresentar a garantia adicional?
+  R: Ela é exigida pela lei nesses casos, e o edital define o prazo e as consequências. Por isso vale providenciar a apólice assim que a proposta for aceita.
+- P: O que preciso enviar para cotar?
+  R: O edital, o valor orçado, a sua proposta e a convocação do órgão, se já tiver recebido, além do CNPJ da empresa. A seguradora pode pedir documentos financeiros.
+- P: Quanto custa?
+  R: Depende do perfil da sua empresa, do valor garantido e do prazo. Por isso a cotação é feita com várias seguradoras, para achar a melhor taxa para o seu caso.
+
 ### Compra e Venda de Energia
 
 Página: https://fegsegurogarantia.com.br/seguro-garantia-energia/
@@ -295,6 +349,17 @@ Pontos principais:
 - Segue o cronograma aprovado
 - Sem imobilizar capital
 
+Garantia do loteamento em linguagem simples:
+O que a Lei 6.766/79 pede de quem quer registrar o loteamento antes de terminar a infraestrutura. Cada município tem as suas regras, e o que vale é a exigência da Prefeitura que aprova o projeto.
+- Dois caminhos para registrar: O loteador apresenta o termo de verificação das obras prontas ou um cronograma aprovado com instrumento de garantia para a execução (art. 18, V). O seguro garantia entra nesse segundo caminho.
+- 180 dias para registrar: Aprovado o projeto, o loteador tem 180 dias para levá-lo ao registro imobiliário, sob pena de caducidade da aprovação (art. 18). A garantia precisa estar pronta dentro desse prazo.
+- Até 4 anos, com prorrogação: O cronograma das obras pode durar no máximo 4 anos, prorrogáveis por mais 4 (art. 18, V). A apólice acompanha o prazo aprovado.
+- O que é infraestrutura básica: Escoamento de águas pluviais, iluminação pública, esgoto, água potável, energia elétrica e vias de circulação (art. 2º, § 5º).
+- Quem define o valor: A lei federal não fixa percentual. A regra costuma estar na lei municipal ou no termo de compromisso com a Prefeitura.
+- Lotes livres para vender: Quando o município aceita a apólice no lugar da caução de lotes, os lotes que ficariam presos como garantia podem entrar na venda.
+- Exemplo de conta: Obras de infraestrutura orçadas em R$ 2.000.000,00 e município que exige garantia de 100% do cronograma: apólice de R$ 2.000.000,00. Se a exigência local for de outro percentual, o valor muda na mesma proporção. Valores ilustrativos.
+Observação: Texto informativo, baseado na Lei 6.766/79. Não substitui a análise da lei municipal e das exigências da sua Prefeitura.
+
 Perguntas frequentes:
 - P: Posso registrar o loteamento antes de terminar as obras?
   R: Sim. A Lei 6.766/79 (art. 18, V) admite o registro com um cronograma de obras aprovado, acompanhado de instrumento de garantia para a execução dessas obras.
@@ -326,6 +391,33 @@ Pontos principais:
 - Vale em contrato público e privado
 - Reduz a necessidade de capital de giro
 
+Adiantamento garantido em linguagem simples:
+Quem recebe antes compra material e mobiliza equipe sem usar o próprio caixa. Quem paga antes quer segurança. A apólice resolve os dois lados, e as regras mudam entre contrato privado e contrato público.
+- Quem é quem: A empresa que recebe o adiantamento contrata a apólice e é o tomador. Quem adiantou o valor é o segurado e fica protegido.
+- No contrato privado: As partes combinam o valor, a forma de compensação e a garantia. A apólice costuma ser o que falta para o cliente aceitar pagar antes.
+- No contrato público: O pagamento antecipado é proibido como regra. Só é permitido quando gera sensível economia de recursos ou é condição indispensável, com justificativa no processo e previsão no edital (Lei 14.133/21, art. 145, § 1º).
+- Garantia para liberar o recurso: A Administração pode exigir garantia adicional como condição do pagamento antecipado (art. 145, § 2º). Se o objeto não for executado no prazo, o valor antecipado deve ser devolvido (§ 3º).
+- A amortização precisa estar escrita: Em muitos contratos o adiantamento é abatido a cada medição. Quando isso está claro no contrato, a apólice pode prever que o valor garantido acompanhe a redução, conforme a seguradora.
+- Não é garantia de execução: Uma protege o valor antecipado, a outra protege o cumprimento do contrato inteiro. O mesmo contrato pode pedir as duas.
+- Exemplo de conta: Fabricação contratada por R$ 400.000,00, com 30% na assinatura. O cliente adianta R$ 120.000,00 e a apólice é emitida com esse valor. Com o dinheiro liberado, a empresa compra o material e começa a produzir. Valores ilustrativos.
+Observação: Texto informativo, baseado na Lei 14.133/21. Em contrato privado, valem as cláusulas combinadas entre as partes e as condições da apólice.
+
+Perguntas frequentes:
+- P: Quem contrata a apólice: quem paga ou quem recebe o adiantamento?
+  R: Quem recebe. A empresa que recebe o adiantamento é o tomador, e quem adiantou o valor é o segurado.
+- P: O seguro pode ser usado entre empresas privadas?
+  R: Sim. A modalidade atende contratos privados e públicos, sempre que existe um pagamento antecipado e quem paga quer uma garantia.
+- P: O órgão público pode pagar adiantado?
+  R: Só como exceção. A Lei 14.133/21 (art. 145) proíbe o pagamento antecipado como regra e o admite com justificativa no processo e previsão expressa no edital.
+- P: Qual é o valor da apólice?
+  R: Normalmente é o valor adiantado. Quando o contrato prevê abatimento a cada entrega, a apólice pode acompanhar essa redução, conforme as condições da seguradora.
+- P: Se a seguradora indenizar o meu cliente, a dívida acaba?
+  R: Não. A seguradora que paga a indenização pode cobrar esse valor da sua empresa. A apólice dá segurança ao cliente, mas a obrigação continua sendo sua.
+- P: O que preciso enviar para cotar?
+  R: O contrato ou a proposta comercial, com o valor do adiantamento e a forma de compensação, e o CNPJ da empresa. Conforme o valor, a seguradora pode pedir informações financeiras.
+- P: Quanto custa?
+  R: Depende do perfil da sua empresa, do valor garantido e do prazo. Por isso a cotação é feita com várias seguradoras, para achar a melhor taxa para o seu caso.
+
 ### Obrigações Trabalhistas e Previdenciárias
 
 Página: https://fegsegurogarantia.com.br/seguro-garantia-trabalhista-previdenciario/
@@ -340,6 +432,33 @@ Pontos principais:
 - Cobre a responsabilidade subsidiária
 - Emitida junto com a garantia de execução
 - Importância segurada própria
+
+Cobertura trabalhista em linguagem simples:
+Por que editais de limpeza, vigilância, portaria e apoio administrativo pedem essa cobertura, e o que ela muda no caixa da empresa. O que vale é o que o seu edital ou contrato exigir.
+- A regra geral: Só o contratado responde pelos encargos trabalhistas, previdenciários, fiscais e comerciais do contrato (Lei 14.133/21, art. 121).
+- A exceção que explica a exigência: Em serviços contínuos com dedicação exclusiva de mão de obra, o órgão responde pelos encargos previdenciários de forma solidária e pelos trabalhistas de forma subsidiária, se comprovada falha na fiscalização (art. 121, § 2º).
+- O que o edital pode prever: Garantia com cobertura para verbas rescisórias, pagamento condicionado à quitação das verbas, conta vinculada, pagamento direto aos empregados e pagamento só quando a verba for devida (art. 121, § 3º). Cada órgão escolhe as suas medidas.
+- Conta vinculada ou seguro: Na conta vinculada, parte do que a empresa receberia fica retida para férias, 13º e rescisões. No seguro, a empresa paga o preço da apólice e o faturamento continua circulando.
+- Duas importâncias que se somam: A cobertura trabalhista tem valor próprio e não divide limite com a garantia de execução. As duas entram no preço da proposta e no limite da empresa na seguradora.
+- Quem é protegido: A cobertura protege o contratante, não o passivo da empresa. Se a seguradora indenizar, ela pode cobrar o reembolso da empresa contratada.
+- Exemplo de conta: Contrato de R$ 1.000.000,00 que pede 5% de garantia de execução e 5% de cobertura trabalhista: são R$ 50.000,00 em cada uma, R$ 100.000,00 no total. Os percentuais são ilustrativos, e os do seu caso estão no edital.
+Observação: Texto informativo, baseado na Lei 14.133/21 e na Súmula 331 do TST. Não substitui a leitura do edital nem a orientação do advogado da empresa.
+
+Perguntas frequentes:
+- P: Essa cobertura pode ser contratada sozinha?
+  R: Não. Ela é uma cobertura adicional da garantia de execução do contrato e depende dela para existir.
+- P: Ela paga o passivo trabalhista da minha empresa?
+  R: Não. Ela protege o contratante contra a responsabilidade pelas verbas dos empregados alocados no contrato. Se a seguradora indenizar, pode cobrar o reembolso da sua empresa.
+- P: O que a Lei 14.133 autoriza o órgão a exigir?
+  R: Nos serviços contínuos com dedicação exclusiva de mão de obra, o edital ou o contrato pode prever caução, fiança bancária ou seguro-garantia com cobertura para verbas rescisórias, entre outras medidas (art. 121, § 3º).
+- P: Como a seguradora paga?
+  R: Em regra, por reembolso: depende de condenação subsidiária definitiva e da comprovação de que o contratante desembolsou o valor. Não há pagamento automático quando a reclamação trabalhista é aberta.
+- P: A conta vinculada e o seguro se somam?
+  R: Depende do edital. São medidas da mesma lista da lei, e é o órgão que define quais adota. Eu confiro isso antes de você fechar o preço da proposta.
+- P: O que preciso enviar para cotar?
+  R: O edital e a minuta do contrato, o valor mensal e o global, o prazo, os percentuais exigidos e o CNPJ da empresa. A seguradora pode pedir balanço, DRE e outros documentos.
+- P: Quanto custa?
+  R: Depende do perfil da sua empresa, do valor garantido e do prazo. Por isso a cotação é feita com várias seguradoras, para achar a melhor taxa para o seu caso.
 
 ### Seguro Garantia para Cartórios
 

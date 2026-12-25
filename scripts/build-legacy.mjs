@@ -76,8 +76,8 @@ mkdirSync(join(DIST, 'assets'), { recursive: true })
 
 // ── 2. Copia bundle antigo ──────────────────────────────────────────────────
 console.log('📦 Copiando bundle legado…')
-copyFileSync(join(LEGACY, 'assets', 'index-BaReCN6u.js'),  join(DIST, 'assets', 'index-BaReCN6u.js'))
-copyFileSync(join(LEGACY, 'assets', 'index-DC86DHQr.css'), join(DIST, 'assets', 'index-DC86DHQr.css'))
+copyFileSync(join(LEGACY, 'assets', 'index-DSBGw_p0.js'),  join(DIST, 'assets', 'index-DSBGw_p0.js'))
+copyFileSync(join(LEGACY, 'assets', 'index-CikOcqEf.css'), join(DIST, 'assets', 'index-CikOcqEf.css'))
 
 // ── 3. Copia scripts de injeção ─────────────────────────────────────────────
 // Scripts de injeção JS eliminados — substituídos pelo React (scroll, reviews, ui-fixes).
@@ -127,9 +127,9 @@ const routes = JSON.parse(readFileSync(join(__dirname, 'seo-routes.json'), 'utf-
 // scroll-top.js, hero-v4.js, reviews.js e ui-fixes.js sairam daqui:
 // os arquivos nao existem no repositorio e davam 404 em toda pagina interna.
 // O bundle React ja faz o que eles faziam (ScrollToTop, carrossel de avaliacoes).
-const ASSET_BLOCK = `  <script type="module" crossorigin src="/assets/index-BaReCN6u.js"></script>
-  <link rel="preload" as="style" href="/assets/index-DC86DHQr.css">
-  <link rel="stylesheet" crossorigin href="/assets/index-DC86DHQr.css">`
+const ASSET_BLOCK = `  <script type="module" crossorigin src="/assets/index-DSBGw_p0.js"></script>
+  <link rel="preload" as="style" href="/assets/index-CikOcqEf.css">
+  <link rel="stylesheet" crossorigin href="/assets/index-CikOcqEf.css">`
 
 
 // ── Conteúdo das modalidades para pré-renderização (SEO) ─────────────────────
@@ -435,112 +435,17 @@ function injectArticleSchemaInBlogDir() {
 injectArticleSchemaInBlogDir()
 
 // ── 11. FAQPage schema para páginas de modalidade ────────────────────────────
-const MODALITY_FAQS = {
-  // Mesmas perguntas visíveis na página (src/data/content.ts, pagina.faq do Licitante)
-  'seguro-garantia-licitante': [
-    { q: 'Quanto é a garantia de proposta?', a: 'Quem define é o edital. Pela Lei 14.133/21 (art. 58), ela pode ser de até 1% do valor estimado da contratação. Eu confiro o percentual exato no seu edital antes de emitir.' },
-    { q: 'Qual a vigência da apólice?', a: 'Segue o que o edital pedir para a garantia de proposta. Quando o edital não fixa um prazo próprio, a referência costuma ser a validade da proposta. Eu confiro isso no documento.' },
-    { q: 'E se eu ganhar a licitação?', a: 'A garantia de proposta encerra ali. Para assinar o contrato, normalmente é exigida uma nova apólice, a garantia de execução, e eu cuido dela também.' },
-    { q: 'Quanto custa?', a: 'Depende do perfil da sua empresa, do valor e do prazo. Por isso a cotação é feita com várias seguradoras, para achar a melhor taxa para o seu caso.' },
-    { q: 'Minha empresa nunca fez Seguro Garantia. Consigo?', a: 'Na maioria dos casos, sim. A primeira apólice exige um cadastro na seguradora, e eu te guio nos documentos.' },
-    { q: 'A garantia de proposta é obrigatória em toda licitação?', a: 'Não. A Lei 14.133/21 (art. 58) permite que o órgão exija a garantia de proposta, mas é o edital que define se ela será pedida. Se o seu edital não exigir, não há apólice para emitir nessa fase.' },
-    { q: 'Quais formas de garantia a lei aceita?', a: 'A garantia de proposta pode ser prestada nas formas do art. 96, § 1º da Lei 14.133/21: caução em dinheiro ou títulos da dívida pública, seguro garantia, fiança bancária ou título de capitalização. Eu cuido da opção por seguro garantia.' },
-    { q: 'Quando a garantia de proposta é devolvida?', a: 'A lei prevê a devolução aos licitantes em 10 dias úteis, contados da assinatura do contrato ou da declaração de que a licitação fracassou (art. 58, § 2º). No seguro garantia, a apólice tem a sua própria vigência, e eu confiro no edital qual é a exigida.' },
-    { q: 'E se eu ganhar e não assinar o contrato?', a: 'A lei prevê que a recusa em assinar o contrato, ou a não apresentação dos documentos exigidos para contratar, implica a execução do valor integral da garantia de proposta (art. 58, § 3º). Por isso vale conferir os documentos exigidos antes da sessão.' },
-    { q: 'Garantia de proposta e garantia de execução são a mesma coisa?', a: 'Não. A garantia de proposta vale durante a licitação e tem limite de 1% do valor estimado. A garantia de execução é a do contrato, exigida quando prevista no edital, e a lei a limita a 5% do valor inicial do contrato, podendo chegar a 10% com justificativa técnica e de riscos (art. 98). São apólices diferentes.' },
-  ],
-  // Mesmas perguntas visíveis na página (pagina.faq da Execução em content.ts)
-  'seguro-garantia-execucao-contrato': [
-    { q: 'Qual o valor da garantia?', a: 'Quem define é o contrato ou o edital. Pela Lei 14.133/21 (art. 98), nas contratações públicas a garantia é de até 5% do valor inicial do contrato, podendo chegar a 10% quando justificado pela complexidade e pelos riscos.' },
-    { q: 'Qual a vigência da apólice?', a: 'Acompanha o prazo de execução previsto no contrato, conforme a cláusula de garantia. Eu confiro isso no documento antes de emitir.' },
-    { q: 'A apólice cobre obrigações trabalhistas?', a: 'Só se o contrato exigir. Quando exige, a cobertura trabalhista e previdenciária entra na apólice. Quando não exige, não acrescentamos.' },
-    { q: 'E se o contrato for aditivado?', a: 'Emitimos o endosso da apólice para acompanhar o novo valor ou o novo prazo.' },
-    { q: 'Quanto custa?', a: 'Depende do perfil da sua empresa, do valor e do prazo. Por isso a cotação é feita com várias seguradoras, para achar a melhor taxa para o seu caso.' },
-    { q: 'A garantia de execução é obrigatória?', a: 'Não necessariamente. Pela Lei 14.133/21 (art. 96), a autoridade competente pode exigir a garantia, a critério dela em cada caso, desde que o edital preveja. O que vale é a cláusula de garantia do seu contrato.' },
-    { q: 'Posso usar seguro garantia no lugar da caução em dinheiro?', a: 'Sim. A lei diz que o contratado escolhe a forma da garantia entre caução em dinheiro ou títulos da dívida pública, seguro garantia, fiança bancária ou título de capitalização (art. 96, § 1º).' },
-    { q: 'Quanto tempo tenho para contratar a apólice depois de vencer a licitação?', a: 'Quando o contratado opta pelo seguro garantia, o edital deve fixar um prazo mínimo de 1 mês, contado da homologação e anterior à assinatura do contrato (art. 96, § 3º). Eu confiro o prazo exato do seu edital.' },
-    { q: 'O que é a cláusula de retomada?', a: 'Em obras e serviços de engenharia de grande vulto, a lei permite exigir seguro garantia com cláusula de retomada, em até 30% do valor inicial do contrato (art. 99). Ela permite que a seguradora assuma a execução se o contratado descumprir o contrato.' },
-  ],
-  // Mesmas perguntas visíveis na página (pagina.faq do Judicial em content.ts)
-  'seguro-garantia-judicial': [
-    { q: "O seguro garantia judicial serve para execução fiscal?", a: "Sim. A Lei de Execução Fiscal (Lei 6.830/80, art. 9º, II) admite o seguro garantia para garantir a execução, com os mesmos efeitos da penhora (art. 9º, § 3º). Para débitos federais, a Portaria PGFN 2.044/2024 define os requisitos da apólice, e estados e municípios podem ter regras próprias." },
-    { q: "Preciso somar 30% ao valor do débito?", a: "Na substituição da penhora pelas regras do CPC, sim: a apólice deve ter valor não inferior ao débito da inicial acrescido de 30% (art. 835, § 2º, e art. 848, parágrafo único). Em outras situações, o valor depende do juízo e da norma do credor, e eu confiro isso antes de emitir." },
-    { q: "Posso trocar uma penhora ou um depósito que já existe?", a: "Sim. Na execução fiscal, a lei permite ao executado pedir a substituição da penhora por seguro garantia em qualquer fase do processo (Lei 6.830/80, art. 15, I). No CPC, a penhora pode ser substituída por seguro garantia judicial (art. 848, parágrafo único)." },
-    { q: "Qual a vigência da apólice?", a: "Depende da norma que se aplica ao processo. Para débitos da União em execução fiscal, a Portaria PGFN 2.044/2024 pede vigência mínima de 5 anos. Nos demais casos, segue o que o juízo ou o regulamento do credor exigir." },
-    { q: "E se a empresa perder o processo?", a: "A obrigação de pagar continua sendo da empresa. A seguradora só paga se a empresa não pagar quando for intimada, e nesse caso cobra o reembolso do tomador. O seguro não transfere a dívida, ele garante o processo." },
-    { q: "Serve para depósito recursal na Justiça do Trabalho?", a: "Para o depósito recursal trabalhista existe uma modalidade própria, o Seguro Garantia Judicial Trabalhista, com os requisitos do Ato Conjunto TST.CSJT.CGJT 1/2019. Veja a página dessa modalidade no site." },
-    { q: "Quanto custa?", a: "Depende do perfil da sua empresa, do valor e do prazo. Por isso a cotação é feita com várias seguradoras, para achar a melhor taxa para o seu caso." },
-  ],
-  // Mesmas perguntas visíveis na página (pagina.faq da Judicial Trabalhista em content.ts)
-  'seguro-garantia-judicial-trabalhista': [
-    { q: 'Quais requisitos a apólice precisa ter?', a: 'O Ato Conjunto TST.CSJT.CGJT 1/2019 define o que a apólice precisa trazer: valor da condenação acrescido de no mínimo 30%, vigência mínima de 3 anos, atualização pelos índices trabalhistas e cláusula de renovação automática. Eu estruturo a apólice com esses requisitos.' },
-    { q: 'Posso substituir depósitos que já fiz em dinheiro?', a: 'O pedido pode ser feito ao juiz ou relator, mas há risco real de negativa. Em decisão divulgada em fevereiro de 2026, a 2ª Turma do TST entendeu que a CLT não autoriza trocar dinheiro já depositado sem a concordância do credor. O caminho mais seguro é usar a apólice no momento de recorrer.' },
-    { q: 'O seguro garantia vale para qualquer recurso trabalhista?', a: 'Vale para os recursos que exigem depósito recursal (ordinário, de revista, entre outros) e também para a fase de execução, cada um com a garantia estruturada conforme a etapa do processo.' },
-    { q: 'E se a empresa perder o processo?', a: 'A obrigação de pagar continua sendo da empresa. A seguradora só deposita em juízo se a empresa não pagar após a intimação, e nesse caso cobra o reembolso do tomador. O seguro não é uma transferência da dívida, é uma garantia de liquidez para o processo.' },
-    { q: 'Quanto custa?', a: 'Depende do perfil da sua empresa, do valor e do prazo. Por isso a cotação é feita com várias seguradoras, para achar a melhor taxa para o seu caso.' },
-  ],
-  'seguro-garantia-locaticia': [
-    { q: 'A Garantia Locatícia substitui o fiador em contratos de aluguel comercial?', a: 'Sim. A Lei do Inquilinato (Lei 8.245/91) prevê o seguro de fiança locatícia como modalidade de garantia em contratos de locação, no art. 37, III, substituindo fiador, depósito caução e título de capitalização. É amplamente aceito pelas principais imobiliárias e proprietários.' },
-    { q: 'Qual o custo da Garantia Locatícia comparado ao depósito caução?', a: 'Com depósito caução, a empresa imobiliza 3 meses de aluguel que ficam bloqueados durante todo o contrato. Com a Garantia Locatícia, paga-se um prêmio anual (geralmente entre 8% e 12% do valor garantido) e o capital fica disponível para o negócio.' },
-    { q: 'Em quanto tempo a Garantia Locatícia é aprovada?', a: 'A análise e aprovação da Garantia Locatícia são feitas em horas, ideal para fechar contratos rapidamente. A F&G Corretora gerencia todo o processo junto às seguradoras parceiras.' },
-    { q: 'A Garantia Locatícia é aceita em contratos de locação de galpões e espaços industriais?', a: 'Sim. A Garantia Locatícia é aceita em locações comerciais de qualquer tipo, incluindo galpões, escritórios, salas comerciais e espaços industriais, desde que o locador aceite o seguro de fiança locatícia como modalidade de garantia.' },
-  ],
-  'seguro-garantia-adicional': [
-    { q: 'Quando a Lei 14.133/21 exige o Seguro Garantia Adicional?', a: 'Nas contratações de obras e serviços de engenharia, quando a proposta vencedora fica abaixo de 85% do valor orçado pela Administração (Lei 14.133/21, art. 59, § 5º). O edital traz a regra e o prazo para apresentar a garantia.' },
-    { q: 'O que acontece se minha proposta ficou abaixo de 85% e eu não contratar o Seguro Garantia Adicional?', a: 'A garantia adicional é exigida pela lei nesses casos, e o edital define o prazo e as consequências de não apresentá-la. Por isso vale providenciar a apólice assim que a proposta for aceita.' },
-    { q: 'O Seguro Garantia Adicional pode ser emitido junto com a garantia de execução?', a: 'Sim. A garantia adicional é exigida do licitante vencedor e soma com as demais garantias do contrato (Lei 14.133/21, art. 59, § 5º). Quando o contrato também exige garantia de execução, a F&G cuida das duas juntas. Ela não substitui a garantia de proposta, que cobre só a fase da licitação.' },
-    { q: 'Qual o valor do Seguro Garantia Adicional?', a: 'A lei fala na diferença entre o valor orçado pela Administração e o valor da proposta (art. 59, § 5º). A orientação didática do TCU exemplifica o cálculo a partir da linha dos 85%, e o entendimento pode variar conforme o tribunal de contas do órgão. Eu confiro no edital qual conta vale para a sua licitação.' },
-  ],
-  // Mesmas perguntas visíveis na página (pagina.faq da Energia em content.ts)
-  'seguro-garantia-energia': [
-    { q: 'Para que serve a garantia no contrato de energia?', a: 'No mercado livre, quase todo contrato de compra de energia exige garantia financeira. O caminho padrão é fiança bancária ou caução, e o seguro garantia faz o mesmo papel para a comercializadora.' },
-    { q: 'Qual a diferença para a fiança bancária?', a: 'A fiança sai do limite de crédito da empresa no banco, com custo e reciprocidade. Com a apólice, o limite bancário fica livre para capital de giro e investimento.' },
-    { q: 'O que preciso para começar?', a: 'O contrato de compra e venda de energia (ou a minuta), o valor e o prazo da garantia exigida e o CNPJ da empresa. Com isso eu levo a operação às seguradoras e cuido do cadastro.' },
-    { q: 'Serve para renovar ou fechar com outra comercializadora?', a: 'Sim. A apólice sai com o valor e o prazo que cada contrato pede, então dá para renovar, aumentar volume ou fechar com comercializadora nova sem passar pelo banco outra vez.' },
-    { q: 'Quanto custa?', a: 'O custo é um percentual ao ano sobre o valor garantido, definido caso a caso pelo perfil da empresa, pelo valor e pelo prazo.' },
-  ],
-  // Mesmas perguntas visíveis na página (pagina.faq do Aduaneiro em content.ts)
-  'seguro-garantia-aduaneiro': [
-    { q: "Quem contrata o seguro aduaneiro?", a: "Quem precisa prestar a garantia do trânsito, normalmente o transportador ou o beneficiário do regime. A apólice sai com a União como segurada." },
-    { q: "Toda operação de trânsito exige garantia?", a: "Não. A IN SRF 248/2002 (art. 22, § 3º) prevê casos de dispensa, como transportador com patrimônio líquido acima de R$ 2 milhões e trânsitos amparados por determinados documentos, como o MIC-DTA. Antes de cotar, eu confiro se o seu caso se enquadra." },
-    { q: "Qual o valor da apólice?", a: "A garantia de cada trânsito é calculada pelo Siscomex Trânsito com base nos tributos suspensos. A importância segurada da apólice é dimensionada para o volume de operações da empresa, para não faltar saldo." },
-    { q: "Onde a apólice é apresentada?", a: "Na mesma unidade da Receita Federal em que foi formalizado o Termo de Responsabilidade para Trânsito Aduaneiro (TRTA)." },
-    { q: "Qual a vantagem em relação ao depósito ou à fiança?", a: "No depósito, o dinheiro fica parado enquanto houver operações. Na fiança bancária, a garantia consome limite de crédito no banco. Com a apólice, o caixa e o limite bancário ficam livres." },
-    { q: "Quanto custa?", a: "Depende do perfil da sua empresa, do valor garantido e do prazo. Por isso a cotação é feita com várias seguradoras, para achar a melhor taxa para o seu caso." },
-  ],
-  // Mesmas perguntas visíveis na página (faq do Loteamento em content.ts)
-  'seguro-garantia-loteamento': [
-    { q: "Posso registrar o loteamento antes de terminar as obras?", a: "Sim. A Lei 6.766/79 (art. 18, V) admite o registro com um cronograma de obras aprovado, acompanhado de instrumento de garantia para a execução dessas obras." },
-    { q: "Qual é o prazo para concluir a infraestrutura?", a: "O cronograma pode ter duração de até 4 anos, prorrogáveis por mais 4 (art. 18, V). Vale o prazo aprovado para o seu projeto." },
-    { q: "Quais obras a garantia precisa cobrir?", a: "As obras exigidas pela legislação municipal. A lei federal traz o mínimo: vias de circulação, demarcação de lotes, quadras e logradouros e escoamento de águas pluviais." },
-    { q: "O seguro garantia pode substituir a caução de lotes?", a: "Depende do que o município aceita. A lei federal pede um instrumento de garantia, e a regra local costuma definir quais são admitidos. Eu confiro a exigência da sua Prefeitura antes de cotar." },
-    { q: "Qual é o valor da garantia?", a: "Depende da exigência do município e do valor das obras no cronograma. Com esses documentos, eu confirmo o valor da apólice." },
-    { q: "O que preciso enviar para cotar?", a: "O cronograma físico-financeiro, a exigência da Prefeitura sobre a garantia e o CNPJ da empresa. A seguradora pode pedir outros documentos na análise." },
-    { q: "Quanto custa?", a: "Depende do perfil da empresa, do valor garantido e do prazo. Por isso a cotação é feita com várias seguradoras." },
-  ],
-  // Mesmas perguntas visíveis na página (faq de Cartórios em content.ts)
-  'seguro-garantia-cartorios': [
-    { q: "Todo cartório é obrigado a contratar seguro garantia?", a: "Não. A garantia só é exigida quando a declaração de solvência mostra déficit. Nesse caso o titular pode regularizar com mais bens ou aporte, ou apresentar seguro garantia ou fiança bancária (art. 13). Serventias da Classe 1 e as que estão sob interinidade ficam fora do Provimento (art. 19)." },
-    { q: "O seguro garantia substitui a declaração de solvência?", a: "Não. As declarações de passivo (art. 3º) e de solvência (art. 8º) continuam obrigatórias. A apólice entra só para cobrir o déficit." },
-    { q: "Qual deve ser o valor da apólice?", a: "100% do déficit de cobertura apurado (art. 13, § 2º, I)." },
-    { q: "Por quanto tempo a apólice precisa valer?", a: "No mínimo 1 ano, com a renovação comprovada 30 dias antes do vencimento (art. 13, § 2º, II). A renovação não é automática, porque passa por nova análise de risco da seguradora. Por isso é bom começar a renovação bem antes desse prazo." },
-    { q: "O valor da garantia muda?", a: "Muda. O valor é atualizado todo ano, junto com a nova declaração. A garantia é liberada quando uma nova declaração mostra que os bens voltaram a cobrir o passivo (art. 13, § 3º)." },
-    { q: "Quanto custa?", a: "Depende do valor do déficit, do prazo e da análise de crédito que cada seguradora faz do titular. Depois do questionário de risco, enviamos a cotação das seguradoras que aceitarem o risco." },
-    { q: "O que preciso enviar?", a: "O questionário de risco já mostra tudo o que é preciso: dados da serventia, quadro de empregados, indicadores financeiros e a lista de documentos do titular, além das declarações de passivo e de solvência. Os documentos podem ser enviados depois de responder o questionário." },
-    { q: "Se a seguradora pagar, o titular fica livre da dívida?", a: "Não. A contratação inclui um contrato de contragarantia. Depois de pagar, a seguradora pode cobrar do titular o que indenizou." },
-    { q: "Meu cartório é Classe 1. Preciso cumprir o Provimento?", a: "Não, a Classe 1 é dispensada (art. 19). Pelo Provimento 243/2026, a Classe 1 é a serventia com receita bruta semestral de até R$ 300.000, valor corrigido todo ano. Confirme a classe atual antes de concluir que a sua serventia está dispensada." },
-    { q: "Em São Paulo, onde apresento a garantia?", a: "A CGJ orientou que as providências do Provimento 227 sejam tomadas junto ao Juízo Corregedor Permanente (Comunicado CG nº 724/2026)." },
-    { q: "A F&G é a seguradora?", a: "Não. A F&G é uma corretora registrada na SUSEP (nº 242160653), dedicada exclusivamente a Seguro Garantia. Cotamos com seguradoras parceiras, e a aceitação depende da análise de risco de cada uma." },
-  ],
-}
-
+// Perguntas e respostas saem do próprio HTML da página (o acordeão de src/pages/),
+// para o Google ler exatamente o que o visitante vê. Para mudar, edite content.ts.
+const RE_PERGUNTA = /<button[^>]*aria-expanded="[^"]*"[^>]*>([^<]+)<span[^>]*>[^<]*<\/span><\/button><div(?: hidden="")? class="px-5 pb-4[^>]*>([\s\S]*?)<\/div>/g
 function injectModalityFAQSchemas() {
-  for (const [slug, faqs] of Object.entries(MODALITY_FAQS)) {
-    const dir = join(DIST, slug)
-    const p = join(dir, 'index.html')
+  for (const slug of Object.keys(routes).filter(k => k.startsWith('seguro-garantia-'))) {
+    const p = join(DIST, slug, 'index.html')
     if (!existsSync(p)) continue
     let html = readFileSync(p, 'utf-8')
     if (html.includes('"FAQPage"')) continue
+    const faqs = [...html.matchAll(RE_PERGUNTA)].map(m => ({ q: stripHtmlTags(m[1]), a: stripHtmlTags(m[2]) }))
+    if (faqs.length === 0) throw new Error(`/${slug}/: nenhuma pergunta encontrada no HTML da página`)
     const schema = JSON.stringify({
       '@context': 'https://schema.org',
       '@type': 'FAQPage',
@@ -550,10 +455,9 @@ function injectModalityFAQSchemas() {
         'acceptedAnswer': { '@type': 'Answer', 'text': f.a }
       }))
     }, null, 2)
-    const tag = `  <script type="application/ld+json">\n${schema}\n  </script>`
-    html = html.replace('</head>', tag + '\n</head>')
+    html = html.replace('</head>', () => `  <script type="application/ld+json">\n${schema}\n  </script>\n</head>`)
     writeFileSync(p, html)
-    console.log(`✅ FAQPage schema → /${slug}/`)
+    console.log(`✅ FAQPage schema (${faqs.length}) → /${slug}/`)
   }
 }
 injectModalityFAQSchemas()
@@ -790,4 +694,13 @@ function injectConsentInDir(dir) {
   }
   return n
 }
+// ── 17. Confere os links para o blog nas páginas de modalidade ───────────────
+for (const slug of Object.keys(routes).filter(k => k.startsWith('seguro-garantia-'))) {
+  const p = join(DIST, slug, 'index.html')
+  if (!existsSync(p)) continue
+  for (const [, alvo] of readFileSync(p, 'utf-8').matchAll(/href="\/blog\/([^"\/]+)\/"/g)) {
+    if (!existsSync(join(DIST, 'blog', alvo, 'index.html'))) throw new Error(`/${slug}/ aponta para /blog/${alvo}/, que não existe`)
+  }
+}
+
 console.log(`✅ Consentimento de cookies injetado em ${injectConsentInDir(DIST)} HTML(s)`)
