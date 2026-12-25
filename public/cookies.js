@@ -104,6 +104,13 @@
     '.fgck-foot a:hover,.fgck-foot button:hover{opacity:1}' +
     '@media (max-width:640px){.fgck-bar{padding:12px 16px;gap:10px}.fgck-x{display:none}.fgck-txt{flex-basis:100%;font-size:12.5px;line-height:1.45}' +
       '.fgck-acts{width:100%;flex-wrap:nowrap;align-items:center;gap:8px}.fgck-bar .fgck-btn{flex:1 1 0;min-width:0;padding:9px 8px;font-size:13px}.fgck-lnk{font-size:12.5px;padding:8px 2px}}' +
+    // Versão compacta, só nas páginas com <html data-cookies="compacto">
+    '.fgck-cp{left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));max-width:560px;margin:0 auto;padding:8px 8px 8px 16px;flex-wrap:nowrap;gap:12px;border-radius:20px;background:#1A2733;box-shadow:0 0 0 1px rgba(255,255,255,.16),0 8px 28px rgba(0,0,0,.35)}' +
+    '.fgck-cp .fgck-txt{flex:1 1 0;min-width:0;font-size:13px;line-height:1.4}' +
+    '.fgck-cp .fgck-txt button{display:inline;background:none;border:0;padding:0;font:inherit;color:#eac8ac;text-decoration:underline;cursor:pointer}' +
+    '.fgck-cp .fgck-acts{width:auto;flex:0 0 auto;flex-wrap:nowrap;gap:6px}' +
+    '.fgck-cp .fgck-btn{flex:0 0 auto;min-width:0;min-height:44px;padding:0 14px;font-size:14px;font-weight:500;border:1px solid rgba(255,255,255,.55);background:transparent;color:#fff}' +
+    '.fgck-cp .fgck-btn:hover{background:rgba(255,255,255,.14)}' +
     // Capa da home no celular: sobe os botões enquanto o aviso está aberto
     // (por transform: mexer no padding empurrava o layout e contava como CLS)
     '@media (max-width:767px){.fg-cena-base{transform:translateY(calc(-1 * var(--fgck-h,0px)));transition:transform .35s ease}}';
@@ -138,7 +145,14 @@
     barra.className = 'fgck fgck-bar';
     barra.setAttribute('role', 'region');
     barra.setAttribute('aria-label', 'Aviso de cookies');
-    barra.innerHTML =
+    var compacto = document.documentElement.getAttribute('data-cookies') === 'compacto';
+    if (compacto) barra.className += ' fgck-cp';
+    barra.innerHTML = compacto ?
+      '<p class="fgck-txt">Aceita cookies de medição? <button type="button" data-a="pref">Saiba mais</button></p>' +
+      '<div class="fgck-acts">' +
+        '<button type="button" class="fgck-btn" data-a="nao">Recusar</button>' +
+        '<button type="button" class="fgck-btn" data-a="medir">Aceitar</button>' +
+      '</div>' :
       '<p class="fgck-txt"><strong>Sua privacidade importa.</strong> Usamos cookies necessários<span class="fgck-x"> para o site funcionar</span> e, com a sua autorização, ' +
       'cookies de medição (Google Analytics)<span class="fgck-x"> para entender como o site é usado e melhorar o atendimento</span>. ' +
       '<span class="fgck-x">Você pode aceitar, recusar ou escolher. </span>Saiba mais na <a href="' + POLITICA + '">Política de Privacidade e Cookies</a>.</p>' +
@@ -151,6 +165,7 @@
       var a = e.target && e.target.getAttribute('data-a');
       if (a === 'sim') salvar(true, true);
       else if (a === 'nao') salvar(false, false);
+      else if (a === 'medir') salvar(true, false); // o texto compacto só pede medição
       else if (a === 'pref') abrirPreferencias();
     });
     document.body.appendChild(barra);
