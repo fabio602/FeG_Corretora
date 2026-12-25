@@ -159,7 +159,7 @@ O momento de pensar na garantia é durante a montagem da declaração. Se o cont
 
 ## Como a F&G ajuda titulares e contadores?
 
-A F&G é uma corretora dedicada exclusivamente a Seguro Garantia, registrada na SUSEP, com mais de 25 seguradoras parceiras. No Provimento 227, nosso trabalho começa onde termina o do contador:
+A F&G é uma corretora dedicada exclusivamente a Seguro Garantia, registrada na SUSEP, com várias seguradoras parceiras. No Provimento 227, nosso trabalho começa onde termina o do contador:
 
 - **Análise das declarações** de passivo e de solvência, para identificar o déficit e o valor a garantir.
 - **Cotação com seguradoras parceiras**, comparando coberturas, exclusões e regras de renovação.

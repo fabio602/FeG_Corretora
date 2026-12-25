@@ -12,7 +12,7 @@ author: "Fábio Lima"
 keywords: "seguro garantia energia, seguro garantia mercado livre de energia, seguro garantia CCVE, garantia financeira contrato de energia, seguro garantia compra e venda de energia, garantia contrato de energia, CCVE, mercado livre de energia, garantia CCEE, garantia de pagamento energia"
 lead: "Sua empresa comprou energia no mercado livre e o fornecedor pediu garantia de pagamento? No fim do ano, com os contratos renovando para janeiro, esse pedido chega em bloco. Veja como atender a exigência sem travar o caixa."
 cta_titulo: "Seu contrato de energia renova em janeiro?"
-cta_texto: "A F&G cota a garantia do seu contrato de energia em nossa rede de 25+ seguradoras e entrega a apólice no prazo que o vendedor exige. Mande o contrato no WhatsApp e receba a cotação."
+cta_texto: "A F&G cota a garantia do seu contrato de energia com as seguradoras que trabalham com energia e entrega a apólice no prazo que o vendedor exige. Mande o contrato no WhatsApp e receba a cotação."
 faq:
   - q: "Quem paga o seguro garantia no contrato de energia?"
     a: "O comprador da energia, que é o tomador da apólice. O segurado é o vendedor (gerador ou comercializadora), que recebe a indenização da seguradora se as faturas não forem pagas."
@@ -97,7 +97,7 @@ São instrumentos diferentes, com destinatários diferentes: um protege o seu fo
 
 ## Como a F&G conduz
 
-Trabalhamos com um painel de mais de 25 seguradoras e nem todas atuam no segmento de energia com o mesmo apetite. Na prática, isso significa que a mesma garantia pode sair com preços e exigências bem diferentes conforme a seguradora.
+Trabalhamos com um painel de seguradoras e nem todas atuam no segmento de energia com o mesmo apetite. Na prática, isso significa que a mesma garantia pode sair com preços e exigências bem diferentes conforme a seguradora.
 
 Nosso trabalho é ler o seu CCVE, levantar os parâmetros exigidos, montar o dossiê de crédito da empresa uma única vez e disputar a cotação entre as seguradoras certas para o seu perfil. Com a documentação completa, a análise de crédito costuma sair em 1 a 3 dias úteis, e a emissão acompanha o prazo que o seu contrato exige.
 

@@ -12,7 +12,7 @@ author: "Fábio Lima"
 keywords: "seguro garantia de execução, garantia de execução, garantia contratual lei 14133, seguro garantia 5%, cláusula de retomada, artigo 98 lei 14133, obras de grande vulto"
 lead: "Você venceu a licitação. Agora o edital pede a garantia de execução em poucos dias, e o percentual pode ser 5%, 10% ou até 30% do contrato. Este artigo explica o que define cada faixa e como não perder o contrato no prazo."
 cta_titulo: "Venceu a licitação e precisa da garantia de execução?"
-cta_texto: "A F&G emite a apólice de garantia contratual com análise em nossa rede de 25+ seguradoras. Envie o contrato ou o edital no WhatsApp e receba a cotação ainda hoje."
+cta_texto: "A F&G emite a apólice de garantia contratual com análise em nossa rede de seguradoras. Envie o contrato ou o edital no WhatsApp e receba a cotação ainda hoje."
 faq:
   - q: "A garantia de execução é a mesma apólice da garantia de proposta?"
     a: "Não. São apólices distintas, com finalidades e valores diferentes. A garantia de proposta protege o órgão até a assinatura do contrato. Depois de assinado, o vencedor contrata um seguro novo, a garantia de execução. A F&G apoia o cliente nessa segunda emissão."
@@ -141,6 +141,6 @@ O processo que usamos com nossos clientes tem três etapas:
 
 **Durante o contrato.** Acompanhamos vencimentos e aditivos, emitindo os endossos necessários. A empresa não precisa se lembrar de nada.
 
-Com o painel de 25+ seguradoras, conseguimos direcionar cada perfil para quem tem apetite naquele tipo de risco. Uma obra de engenharia com retomada e um contrato de fornecimento de material de consumo não são analisados pelas mesmas mesas, e tratar os dois igual é o que costuma travar a emissão.
+Com o painel de seguradoras, conseguimos direcionar cada perfil para quem tem apetite naquele tipo de risco. Uma obra de engenharia com retomada e um contrato de fornecimento de material de consumo não são analisados pelas mesmas mesas, e tratar os dois igual é o que costuma travar a emissão.
 
 Para contratos com órgãos e empresas paulistas, conheça o atendimento da nossa [corretora de Seguro Garantia em São Paulo](/corretora-seguro-garantia-sao-paulo/).

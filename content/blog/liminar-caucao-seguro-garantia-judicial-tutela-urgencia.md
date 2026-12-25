@@ -12,7 +12,7 @@ author: "Fábio Lima"
 keywords: "liminar com caução, caução tutela de urgência, art 300 cpc caução, seguro garantia judicial caução, caução fidejussória seguro garantia, sustação de protesto caução, contracautela seguro garantia, liminar condicionada a caução"
 lead: "A empresa entra na Justiça para barrar um protesto ou uma cobrança que considera indevida. O juiz concede a liminar, mas com uma condição: prestar caução. Se a resposta for depositar dinheiro, o remédio pode sair mais caro que a doença. O seguro garantia judicial existe para esse momento."
 cta_titulo: "Recebeu uma decisão que exige caução?"
-cta_texto: "Mande para a F&G a decisão e o número do processo. A gente lê o que o juiz pediu e cota a apólice judicial na rede de 25+ seguradoras, dentro do prazo do processo."
+cta_texto: "Mande para a F&G a decisão e o número do processo. A gente lê o que o juiz pediu e cota a apólice judicial na rede de seguradoras, dentro do prazo do processo."
 faq:
   - q: "O juiz pode exigir caução para conceder a liminar?"
     a: "Pode. O art. 300, § 1º, do CPC permite que o juiz, conforme o caso, exija caução real ou fidejussória idônea para ressarcir os danos que a outra parte possa sofrer. A caução pode ser dispensada se a parte economicamente hipossuficiente não puder oferecê-la."
@@ -84,4 +84,4 @@ O seguro garantia judicial também aparece em outras fases do processo, como na 
 
 ## Como a F&G ajuda
 
-A F&G Seguro Garantia trabalha com um painel de mais de 25 seguradoras. Recebemos a decisão, conferimos com o seu advogado o que o juízo exigiu e cotamos a apólice judicial nas seguradoras com apetite para aquele tipo de processo. O objetivo é simples: a liminar produzir efeito sem que a empresa precise tirar dinheiro do caixa para isso.
+A F&G Seguro Garantia trabalha com um painel de seguradoras. Recebemos a decisão, conferimos com o seu advogado o que o juízo exigiu e cotamos a apólice judicial nas seguradoras com apetite para aquele tipo de processo. O objetivo é simples: a liminar produzir efeito sem que a empresa precise tirar dinheiro do caixa para isso.

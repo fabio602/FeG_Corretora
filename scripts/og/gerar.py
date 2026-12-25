@@ -1,4 +1,4 @@
-"""Imagens de compartilhamento (WhatsApp, LinkedIn) da home e das modalidades.
+"""Imagens de compartilhamento (WhatsApp, LinkedIn) da home, das modalidades e dos materiais.
 
 Uso, na raiz do projeto:  python3 scripts/og/gerar.py   (precisa do playwright)
 Saída: public/og/capa/<nome>.jpg, 1200x630. O WhatsApp guarda a imagem pelo endereço:
@@ -25,6 +25,8 @@ CAPAS = {
     'seguro-garantia-loteamento': ('loteamento', 'Seguro Garantia de', 'Loteamento', 'Garante à prefeitura as obras de infraestrutura.'),
     'seguro-garantia-trabalhista-previdenciario': ('trabalhista-previdenciario', 'Obrigações', 'Trabalhistas e Previdenciárias', 'Entra junto com a garantia de execução do contrato.'),
     'seguro-garantia-cartorios': ('cartorios-arquivo', 'Seguro Garantia para', 'Cartórios', 'Garantia de solvência trabalhista para serventias.'),
+    'checklist-licitante': ('licitante', 'Checklist', 'do licitante', 'O que conferir em cada etapa da licitação. PDF gratuito.'),
+    'planilha-licitacoes': ('contrato-galpao', 'Planilha de controle', 'de licitações', 'Editais, prazos e garantias num só arquivo. Excel gratuito.'),
 }
 uri = lambda p, t: f'data:{t};base64,' + base64.b64encode(p.read_bytes()).decode()
 fontes = ''.join(f"@font-face{{font-family:Geist;font-weight:{w};src:url({uri(R/'public'/'fonts'/f'geist-latin-{w}-normal.woff2','font/woff2')})}}" for w in (300, 400))

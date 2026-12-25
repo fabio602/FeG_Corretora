@@ -115,7 +115,7 @@ Acompanhamos vencimento e aditivo do começo ao fim do contrato, não só na emi
 
 **Antes da assinatura.** Lemos a minuta do aditivo e conferimos prazo, valor e objeto contra a apólice vigente, para saber exatamente qual endosso será necessário e se o limite atual cobre.
 
-**Na análise.** Montamos o pacote de documentos e submetemos. Se a seguradora atual não tiver apetite para o contrato estendido, buscamos a emissão na rede de 25+ seguradoras, e é por isso que o prazo importa.
+**Na análise.** Montamos o pacote de documentos e submetemos. Se a seguradora atual não tiver apetite para o contrato estendido, buscamos a emissão na rede de seguradoras, e é por isso que o prazo importa.
 
 **Na entrega.** Conferimos o endosso emitido antes de encaminhar ao fiscal, porque documento devolvido pelo órgão custa dias.
 

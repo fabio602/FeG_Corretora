@@ -12,7 +12,7 @@ author: "Fábio Lima"
 keywords: "prazo para entregar seguro garantia, garantia contratual após homologação, apólice antes de assinar contrato, vencedor licitação garantia de execução, seguro garantia contrato público prazo, garantia contratual lei 14133"
 lead: "Você ganhou o pregão, o resultado foi homologado e o órgão chamou para assinar. A pergunta que trava muita PME nessa hora: em quanto tempo a apólice da garantia do contrato precisa estar na mão do órgão?"
 cta_titulo: "Ganhou a licitação e precisa da apólice do contrato?"
-cta_texto: "A F&G cota a garantia contratual no nosso painel de 25+ seguradoras e acompanha a emissão até a apólice chegar ao órgão. Se possível, fale com a gente antes do resultado sair: a análise de crédito é a parte que mais demora."
+cta_texto: "A F&G cota a garantia contratual no nosso painel de seguradoras e acompanha a emissão até a apólice chegar ao órgão. Se possível, fale com a gente antes do resultado sair: a análise de crédito é a parte que mais demora."
 faq:
   - q: "A apólice da garantia de proposta vale como garantia do contrato?"
     a: "Não. São apólices distintas, com objetos diferentes. A garantia de proposta cobre a fase da licitação e perde a vigência depois dela. Para o contrato, o vencedor contrata um seguro novo, a garantia contratual. A F&G apoia o cliente nessa nova emissão."
@@ -62,7 +62,7 @@ A experiência de quem emite apólice de contrato aponta quase sempre os mesmos 
 1. **Leia a cláusula de garantia do edital antes da proposta**, e anote prazo e modalidades aceitas.
 2. **Comece a cotação antes do resultado.** Com a análise de crédito adiantada, a emissão depois da homologação é só a parte final.
 3. **Confirme o percentual.** A garantia de execução tem [percentuais e regras próprios na Lei 14.133](/blog/garantia-de-execucao-contrato-lei-14133/). Conferir o que o edital pediu evita emitir pelo valor errado.
-4. **Tenha uma segunda seguradora no radar.** Se a primeira não tiver limite, a troca não pode começar do zero na semana da assinatura. Nosso painel tem 25+ seguradoras justamente para isso.
+4. **Tenha uma segunda seguradora no radar.** Se a primeira não tiver limite, a troca não pode começar do zero na semana da assinatura. Nosso painel tem várias seguradoras justamente para isso.
 5. **Fale com o órgão se o prazo apertar.** Se o edital permite prorrogação do prazo mediante justificativa, peça antes de vencer, por escrito.
 
 ## E se eu não entregar?

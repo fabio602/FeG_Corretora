@@ -24,15 +24,6 @@ cta_titulo: "Precisa de garantia para licitação ou contrato?"
 cta_texto: "A F&G emite Seguro Garantia em até 2 horas. Fale com um especialista agora, sem burocracia."
 ---
 
-<div class="summary-box">
-<h3>Neste artigo</h3>
-<ul>
-    <li>O que é cada modalidade e como funciona</li>
-    <li>Tabela comparativa: custo, prazo, impacto no caixa</li>
-    <li>Quando cada uma faz sentido</li>
-    <li>Por que o Seguro Garantia é a opção mais escolhida em licitações</li>
-</ul>
-</div>
 <h2>Como funciona cada modalidade</h2>
 <div class="modal-cards">
 <div class="modal-card">
@@ -169,5 +160,3 @@ cta_texto: "A F&G emite Seguro Garantia em até 2 horas. Fale com um especialist
 <summary>Em quanto tempo o Seguro Garantia é emitido?</summary>
 <div class="faq-body"><p>A F&amp;G emite o Seguro Garantia em até 2 horas úteis para contratos de até R$ 5 milhões. Casos mais complexos podem levar de 24 a 48 horas. A Fiança Bancária, por depender da análise do banco, costuma levar vários dias ou semanas.</p></div>
 </details>
-<div><div class="author-name">Fábio Lima</div><div class="author-role">Especialista em Seguro Garantia · F&amp;G Corretora</div></div>
-</div>
