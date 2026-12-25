@@ -26,11 +26,10 @@ export default function JornadaPassos({ titulo, intro, passos }: { titulo: strin
   const progresso = passos.length > 1 ? (ativo / ultimo) * 100 : 100
 
   return (
-    <section id="como-funciona" className="py-16 bg-fg-bg">
-      <div className="container">
-        <p className="text-xs font-semibold text-fg-bronze uppercase tracking-wide mb-2">Como funciona</p>
-        <h2 className="fg-h2 text-fg-navy mb-3">{titulo}</h2>
-        <p className="text-base text-gray-700 leading-relaxed mb-10 max-w-2xl">{intro}</p>
+    <section id="como-funciona" className="m-sec m-cinza">
+      <div>
+        <h2 className="m-h2">{titulo}</h2>
+        <p className="m-intro">{intro}</p>
 
         <div className="grid lg:grid-cols-12 gap-6 lg:gap-10 items-start">
           {/* Etapas */}
@@ -47,16 +46,16 @@ export default function JornadaPassos({ titulo, intro, passos }: { titulo: strin
                     role="tab" id={`jornada-aba-${i}`} aria-selected={sel} aria-controls={`jornada-painel-${i}`}
                     tabIndex={sel ? 0 : -1} onClick={() => ir(i)}
                     className={`group relative flex items-center gap-4 shrink-0 snap-start text-left rounded-2xl px-3 py-3 lg:pr-5 transition-colors duration-200
-                      ${sel ? 'bg-white shadow-sm' : 'hover:bg-white/60'}`}>
-                    <span className={`relative z-10 inline-flex w-10 h-10 shrink-0 items-center justify-center rounded-full text-sm font-semibold border transition-colors duration-200
+                      ${sel ? 'bg-white' : 'hover:bg-white/60'}`}>
+                    <span className={`relative z-10 inline-flex w-10 h-10 shrink-0 items-center justify-center rounded-full text-sm font-medium border transition-colors duration-200
                       ${sel ? 'bg-fg-navy border-fg-navy text-white' : feito ? 'bg-fg-bronze border-fg-bronze text-white' : 'bg-white border-gray-300 text-fg-navy group-hover:border-fg-bronze'}`}>
                       {feito
                         ? <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
-                        : String(i + 1).padStart(2, '0')}
+                        : i + 1}
                     </span>
                     <span className="pr-2">
-                      <span className={`block text-sm md:text-base whitespace-nowrap lg:whitespace-normal ${sel ? 'font-semibold text-fg-navy' : 'text-gray-700'}`}>{p.titulo}</span>
-                      <span className="hidden lg:block text-xs text-gray-500 mt-0.5">{p.prazo}</span>
+                      <span className={`block text-sm md:text-base whitespace-nowrap lg:whitespace-normal ${sel ? 'font-medium text-fg-navy' : 'text-gray-700'}`}>{p.titulo}</span>
+                      <span className="hidden lg:block text-sm text-gray-600 mt-0.5">{p.prazo}</span>
                     </span>
                   </button>
                 )
@@ -68,20 +67,20 @@ export default function JornadaPassos({ titulo, intro, passos }: { titulo: strin
           <div className="lg:col-span-7 lg:sticky lg:top-28 min-w-0">
             {passos.map((p, i) => (
               <div key={p.titulo} role="tabpanel" id={`jornada-painel-${i}`} aria-labelledby={`jornada-aba-${i}`}
-                hidden={i !== ativo} className="bg-white rounded-2xl shadow-sm p-6 md:p-10 fg-jornada-painel">
-                <p className="text-xs font-semibold text-fg-bronze uppercase tracking-wide mb-3">Etapa {i + 1} de {passos.length}</p>
+                hidden={i !== ativo} className="bg-white rounded-2xl p-6 md:p-10 fg-jornada-painel">
+                <p className="text-base text-fg-bronze mb-3">Etapa {i + 1} de {passos.length}</p>
                 <h3 className="text-2xl md:text-3xl font-light text-fg-navy mb-5">{p.titulo}</h3>
                 <dl className="grid sm:grid-cols-2 gap-4 mb-6">
                   <div className="bg-fg-bg rounded-xl px-4 py-3">
-                    <dt className="text-xs text-gray-500 mb-1">Quem faz</dt>
-                    <dd className="text-sm font-semibold text-fg-navy">{p.quem}</dd>
+                    <dt className="text-sm text-gray-600 mb-1">Quem faz</dt>
+                    <dd className="text-base text-fg-navy">{p.quem}</dd>
                   </div>
                   <div className="bg-fg-bg rounded-xl px-4 py-3">
-                    <dt className="text-xs text-gray-500 mb-1">Prazo</dt>
-                    <dd className="text-sm font-semibold text-fg-navy">{p.prazo}</dd>
+                    <dt className="text-sm text-gray-600 mb-1">Prazo</dt>
+                    <dd className="text-base text-fg-navy">{p.prazo}</dd>
                   </div>
                 </dl>
-                <p className="text-base text-gray-700 leading-relaxed">{p.texto}</p>
+                <p className="text-lg text-gray-700 leading-relaxed">{p.texto}</p>
 
                 <div className="flex items-center justify-between gap-3 mt-8 pt-6 border-t border-gray-100">
                   <button type="button" onClick={() => ir(i - 1)} disabled={i === 0}

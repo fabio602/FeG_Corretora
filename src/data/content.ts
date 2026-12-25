@@ -25,7 +25,7 @@ export const MODALIDADES = [
       sobretitulo: 'Garantia contratual · Performance bond',
       titulo: 'Seguro Garantia de Execução de Contrato',
       tituloDestaque: 'sem travar o caixa da empresa',
-      subtitulo: 'Envie o contrato ou o termo de referência. Eu identifico as coberturas exigidas, o valor e a vigência, coto com mais de 25 seguradoras e te entrego a apólice para apresentar ao contratante.',
+      subtitulo: 'Envie o contrato ou o termo de referência. Eu identifico as coberturas exigidas, o valor e a vigência, coto com várias seguradoras e te entrego a apólice para apresentar ao contratante.',
       waTexto: 'Olá, Fábio. Vim pela página de Seguro Garantia de Execução de Contrato do site e gostaria de uma cotação.',
       ctaPrimario: 'Enviar meu contrato pelo WhatsApp',
       formularioHref: '/lp/execucao/#cotar',
@@ -34,7 +34,7 @@ export const MODALIDADES = [
       passos: [
         { titulo: 'Você envia o contrato', texto: 'Contrato, minuta ou edital com a cláusula de garantia.' },
         { titulo: 'Eu monto a garantia', texto: 'Valor, vigência e coberturas conforme o que o contrato exige, nem mais, nem menos.' },
-        { titulo: 'Você recebe a apólice', texto: 'Cotada com mais de 25 seguradoras e pronta para entregar ao contratante.' },
+        { titulo: 'Você recebe a apólice', texto: 'Cotada com várias seguradoras e pronta para entregar ao contratante.' },
       ],
       guia: {
         sobretitulo: 'Guia rápido',
@@ -89,7 +89,7 @@ export const MODALIDADES = [
       sobretitulo: 'Garantia de proposta · Lei 14.133/21',
       titulo: 'Seguro Garantia Licitante',
       tituloDestaque: 'pronto antes da sessão do pregão',
-      subtitulo: 'Envie o edital. Eu confiro o percentual, o valor e a vigência exigidos, coto com mais de 25 seguradoras e te entrego a apólice para anexar à proposta.',
+      subtitulo: 'Envie o edital. Eu confiro o percentual, o valor e a vigência exigidos, coto com várias seguradoras e te entrego a apólice para anexar à proposta.',
       waTexto: 'Olá, Fábio. Vim pela página de Seguro Garantia Licitante (garantia de proposta) do site e gostaria de uma cotação.',
       ctaPrimario: 'Enviar meu edital pelo WhatsApp',
       formularioHref: '/lp/licitante/#cotar',
@@ -97,7 +97,7 @@ export const MODALIDADES = [
       passos: [
         { titulo: 'Você envia o edital', texto: 'Pelo WhatsApp ou pelo formulário. Pode ser o PDF ou o link do portal.' },
         { titulo: 'Eu confiro a exigência', texto: 'Percentual, valor, beneficiário e vigência da garantia de proposta, conforme o edital.' },
-        { titulo: 'Você recebe a apólice', texto: 'Cotada com mais de 25 seguradoras e enviada pronta para anexar à proposta.' },
+        { titulo: 'Você recebe a apólice', texto: 'Cotada com várias seguradoras e enviada pronta para anexar à proposta.' },
       ],
       guia: {
         sobretitulo: 'Guia rápido',
@@ -200,7 +200,7 @@ export const MODALIDADES = [
       sobretitulo: 'Ações cíveis e execução fiscal · CPC art. 835, § 2º',
       titulo: 'Seguro Garantia Judicial',
       tituloDestaque: 'para garantir o processo sem bloquear o caixa',
-      subtitulo: 'Envie o número do processo e a decisão ou o valor a garantir. Eu confiro o que o juízo ou a Fazenda exige, coto com mais de 25 seguradoras e te entrego a apólice pronta para juntar aos autos.',
+      subtitulo: 'Envie o número do processo e a decisão ou o valor a garantir. Eu confiro o que o juízo ou a Fazenda exige, coto com várias seguradoras e te entrego a apólice pronta para juntar aos autos.',
       waTexto: 'Olá, Fábio. Vim pela página de Seguro Garantia Judicial do site e preciso garantir um processo.',
       ctaPrimario: 'Enviar meu processo pelo WhatsApp',
       formularioHref: '/#formulario',
@@ -260,7 +260,7 @@ export const MODALIDADES = [
       sobretitulo: 'Depósito recursal · CLT art. 899, § 11',
       titulo: 'Seguro Garantia Judicial Trabalhista',
       tituloDestaque: 'para recorrer sem tirar dinheiro do caixa',
-      subtitulo: 'Envie o número do processo e o valor do depósito ou da condenação. Eu estruturo a apólice nos requisitos do Ato Conjunto TST 1/2019, coto com mais de 25 seguradoras e te entrego pronta para juntar aos autos.',
+      subtitulo: 'Envie o número do processo e o valor do depósito ou da condenação. Eu estruturo a apólice nos requisitos do Ato Conjunto TST 1/2019, coto com várias seguradoras e te entrego pronta para juntar aos autos.',
       waTexto: 'Olá, Fábio. Vim pela página de Seguro Garantia Judicial Trabalhista do site e preciso substituir um depósito recursal.',
       ctaPrimario: 'Enviar meu processo pelo WhatsApp',
       formularioHref: '/#formulario',

@@ -36,9 +36,9 @@ export default function AreaCliente() {
         <link rel="canonical" href="https://fegsegurogarantia.com.br/area-do-cliente/" />
       </Helmet>
       <section className="pt-28 lg:pt-32 pb-20 bg-fg-bg min-h-screen">
-        <div className="container">
-          <h1 className="fg-h1 text-fg-navy mb-2">Em qual portal você quer entrar?</h1>
-          <p className="text-gray-600 mb-6 lg:mb-10 max-w-2xl">Escolha o seu acesso. Cada portal mostra só o que é seu.</p>
+        <div className="m-larg">
+          <h1 className="m-h2 m-h1">Em qual portal você quer entrar?</h1>
+          <p className="m-intro">Escolha o seu acesso. Cada portal mostra só o que é seu.</p>
 
           {/* No celular cada portal é uma linha (ícone, nome e seta), para os três
               caberem na primeira tela. De 1024px para cima voltam a ser cartões. */}
@@ -58,7 +58,7 @@ export default function AreaCliente() {
                 </span>
                 <span className="flex flex-col flex-1 min-w-0 lg:contents">
                   <span className="text-xs lg:text-sm font-semibold text-gray-500">{p.para}</span>
-                  <span className="text-lg lg:text-2xl font-extrabold text-fg-navy leading-tight lg:-mt-2">{p.titulo}</span>
+                  <span className="text-lg lg:text-2xl font-normal text-fg-navy leading-tight lg:-mt-2">{p.titulo}</span>
                   <span className="hidden lg:block text-[15px] leading-relaxed text-gray-600">{p.texto}</span>
                 </span>
                 <span className="shrink-0 lg:mt-auto inline-flex items-center gap-2 text-[15px] font-semibold text-fg-bronze">
