@@ -12,70 +12,70 @@
 <meta property="og:description" content="Corretora dedicada ao Seguro Garantia. Atendimento online para todo o Brasil.">
 <meta property="og:url" content="https://fegsegurogarantia.com.br/links/">
 <meta property="og:image" content="https://fegsegurogarantia.com.br/og/home.jpg">
-<meta name="theme-color" content="#EAC8AC">
+<meta name="theme-color" content="#1A2733">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preload" as="image" href="/links/fabio-azul.webp">
+<link rel="preload" as="image" href="/links/fabio-estudio.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-:root{--bege:#EAC8AC;--navy:#1A2733;--branco:#fff;--bronze:#8B5E3C;--pad:clamp(16px,3.4vw,52px);--r:clamp(26px,2.4vw,34px)}
+:root{--bege:#EAC8AC;--navy:#1A2733;--branco:#fff;--pad:clamp(16px,3.4vw,52px);--r:clamp(26px,2.4vw,34px)}
 *{box-sizing:border-box;margin:0;min-width:0}
-body{font:400 17px/1.45 Geist,"Helvetica Neue",Arial,sans-serif;color:var(--navy);background:var(--bege);-webkit-font-smoothing:antialiased;overflow-x:clip}
+body{font:400 17px/1.45 Geist,"Helvetica Neue",Arial,sans-serif;color:var(--branco);background:var(--navy);-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit;text-decoration:none}
 h1,h2{font-weight:300;letter-spacing:-.05em;line-height:1}
 svg{display:block;flex:none}
-:focus-visible{outline:3px solid var(--bronze);outline-offset:3px}
+:focus-visible{outline:3px solid var(--bege);outline-offset:3px}
 
-.topo{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:16px var(--pad)}
+/* mistura de azul e bronze, em movimento lento, atrás da página inteira */
+body::before{content:"";position:fixed;z-index:-1;inset:-25%;background:radial-gradient(48% 40% at 24% 82%,#9A683F,transparent),radial-gradient(40% 46% at 78% 22%,#345C88,transparent);animation:luz 16s ease-in-out infinite alternate}
+
+.topo{position:relative;z-index:2;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:16px var(--pad)}
 .topo img{display:block;height:42px;width:auto}
 .topo a:first-child{grid-column:2}
 .topo a:last-child{justify-self:end;padding:12px 0;font-size:16px}
 .topo a:last-child:hover{text-decoration:underline;text-underline-offset:5px}
 
-.pagina{display:grid;gap:22px;padding:0 var(--pad) clamp(28px,4vw,56px)}
+.pagina{overflow-x:clip;display:grid;gap:22px;padding:0 var(--pad) clamp(28px,4vw,56px)}
 
-/* foto com o nome recortado no canto */
-.foto{position:relative;height:clamp(300px,47svh,440px);border-radius:var(--r) var(--r) var(--r) 0;overflow:hidden;background:#2C4C70}
-.foto img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 14%}
-.foto h1{position:absolute;left:-1px;bottom:-1px;padding:14px 20px 0 0;border-top-right-radius:var(--r);background:var(--bege);font-size:clamp(3rem,13.5vw,4rem);line-height:.92}
-.foto h1::before,.foto h1::after{content:"";position:absolute;width:var(--r);height:var(--r);background:radial-gradient(circle at 100% 0,transparent calc(var(--r) - .5px),var(--bege) var(--r))}
-.foto h1::before{left:0;top:calc(var(--r)*-1 + .5px)}
-.foto h1::after{right:calc(var(--r)*-1 + .5px);bottom:0}
+/* foto sem moldura: o fundo do estúdio se dissolve na cor da página */
+.foto{position:relative;isolation:isolate;height:clamp(300px,47svh,440px)}
+.foto::before{content:"";position:absolute;inset:-26% -34% -14%;background:radial-gradient(closest-side,#161B22 38%,#161B22d9 55%,#161B2280 74%,#161B2233 89%,transparent)}
+.foto img{position:relative;display:block;width:100%;height:100%;object-fit:cover;object-position:50% 14%;-webkit-mask:linear-gradient(#000 50%,transparent 96%),linear-gradient(90deg,transparent,#0003 8%,#000b 20%,#000 32%,#000 72%,#000b 86%,transparent),linear-gradient(transparent,#0006 9%,#000 24%);-webkit-mask-composite:source-in;mask:linear-gradient(#000 50%,transparent 96%),linear-gradient(90deg,transparent,#0003 8%,#000b 20%,#000 32%,#000 72%,#000b 86%,transparent),linear-gradient(transparent,#0006 9%,#000 24%);mask-composite:intersect}
+.foto h1{position:absolute;z-index:1;left:0;bottom:0;padding:14px 20px 0 0;font-size:clamp(3rem,13.5vw,4rem);line-height:.92}
 
+.direita{position:relative;z-index:1}
 .frase{font-size:clamp(1.4rem,2.5vw,2.4rem);line-height:1.16;letter-spacing:-.035em;text-wrap:balance}
 
 .cartoes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.cartao{display:flex;flex-direction:column;justify-content:space-between;gap:26px;min-height:172px;padding:20px;border-radius:var(--r);background:var(--branco);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.cartao{display:flex;flex-direction:column;justify-content:space-between;gap:26px;min-height:172px;padding:20px;border-radius:var(--r);background:rgba(255,255,255,.075);box-shadow:inset 0 0 0 1px rgba(255,255,255,.17);transition:transform .35s cubic-bezier(.2,.7,.2,1),background .3s}
 .cartao h2{font-size:clamp(1.55rem,2.4vw,2.3rem);line-height:1.04}
 .cartao p{margin-top:8px;font-size:16px;line-height:1.35}
-.escuro{background:var(--navy);color:var(--branco)}
 .cotar{grid-column:1/-1}
 .cotar h2{font-size:clamp(2.2rem,4.4vw,4rem)}
-.pill{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding:0 22px;border-radius:99px;background:var(--navy);color:var(--branco);font-weight:500}
+.pill{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:56px;padding:0 22px;border-radius:99px;background:var(--bege);color:var(--navy);font-weight:500}
 .seta{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
 .pe{display:flex;align-items:center;justify-content:space-between;font-weight:500;font-size:16px}
-@media(hover:hover){.cartao:hover{transform:translateY(-4px)}.cartao:hover .seta{transform:translateX(5px)}}
+@media(hover:hover){.cartao:hover{transform:translateY(-4px);background:rgba(255,255,255,.13)}.cartao:hover .seta{transform:translateX(5px)}}
 
 /* modalidades: fechadas até a pessoa tocar */
-.mods{grid-column:1/-1;border-radius:var(--r);border:1px solid var(--navy)}
+.mods{grid-column:1/-1;border-radius:var(--r);border:1px solid rgba(255,255,255,.17)}
 .mods summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;padding:0 20px;font-weight:500;cursor:pointer;border-radius:var(--r)}
 .mods summary::-webkit-details-marker{display:none}
 .mods summary svg{transition:transform .35s}
 .mods[open] summary svg{transform:rotate(45deg)}
 .mods div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px;padding:0 20px 14px}
-.mods div a{display:flex;align-items:center;min-height:48px;border-top:1px solid rgba(26,39,51,.25);line-height:1.2}
+.mods div a{display:flex;align-items:center;min-height:48px;border-top:1px solid rgba(255,255,255,.2);line-height:1.2}
 .mods div a:hover{text-decoration:underline;text-underline-offset:5px}
 
-.fim{position:relative;overflow:hidden;padding:clamp(44px,6vw,84px) var(--pad) 32px;background:var(--navy);color:var(--branco)}
-.fim::before{content:"";position:absolute;inset:-40%;background:radial-gradient(38% 46% at 24% 78%,rgba(139,94,60,.95),transparent),radial-gradient(34% 44% at 78% 24%,rgba(52,92,136,.9),transparent);animation:luz 16s ease-in-out infinite alternate}
+.fim{position:relative;overflow:hidden;padding:clamp(44px,6vw,84px) var(--pad) 32px}
 @keyframes luz{to{transform:translate(9%,-7%) scale(1.12)}}
 .fim>*{position:relative}
-.fim .escudo{position:absolute;right:var(--pad);top:50%;width:clamp(300px,32vw,480px);aspect-ratio:1;transform:translateY(-50%);background:var(--bege);opacity:.2;-webkit-mask:url(/links/escudo.svg) center/contain no-repeat;mask:url(/links/escudo.svg) center/contain no-repeat}
+.fim .escudo{position:absolute;right:var(--pad);top:50%;width:clamp(300px,32vw,480px);aspect-ratio:1;transform:translateY(-50%);background:var(--bege);opacity:.2;-webkit-mask:url(/links/escudo.webp) center/contain no-repeat;mask:url(/links/escudo.webp) center/contain no-repeat}
 .fim h2{font-size:clamp(4rem,11vw,10rem);line-height:.9;letter-spacing:-.06em}
 .redes{display:flex;flex-wrap:wrap;gap:8px;margin:34px 0 26px}
-.redes a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:1px solid currentColor;border-radius:99px;font-size:16px;transition:background .25s,color .25s}
+.redes a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:1px solid rgba(255,255,255,.4);border-radius:99px;font-size:16px;transition:background .25s,color .25s}
 .redes a:hover{background:var(--bege);border-color:var(--bege);color:var(--navy)}
 .legal{font-size:14px;line-height:1.6}
 .legal a{text-decoration:underline;text-underline-offset:3px}
@@ -96,13 +96,13 @@ svg{display:block;flex:none}
 <body>
 
 <header class="topo">
-  <a href="/"><img src="/lp/fg-logo-horizontal-azul.svg" alt="F&amp;G Seguro Garantia" width="131" height="42"></a>
+  <a href="/"><img src="/lp/fg-logo-horizontal-bege.svg" alt="F&amp;G Seguro Garantia" width="131" height="42"></a>
   <a href="/">Ver o site</a>
 </header>
 
 <main class="pagina">
   <div class="foto">
-    <img src="/links/fabio-azul.webp" alt="Fábio Lima sorrindo, de terno azul" width="960" height="1200">
+    <img src="/links/fabio-estudio.webp" alt="Fábio Lima sorrindo, de terno azul, com o escudo da F&amp;G ao fundo" width="960" height="1200">
     <h1>Fábio<br>Lima</h1>
   </div>
 
@@ -114,7 +114,7 @@ svg{display:block;flex:none}
         <h2>Vamos cotar a sua?</h2>
         <span class="pill">Cotar Seguro Garantia<svg class="seta" width="20" height="20" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg></span>
       </a>
-      <a class="cartao escuro" data-wa-local="links_capa" href="https://wa.me/5515998618659?text=Ol%C3%A1%2C%20F%C3%A1bio.%20Vim%20pelo%20Instagram%20e%20gostaria%20de%20uma%20cota%C3%A7%C3%A3o%20de%20Seguro%20Garantia.">
+      <a class="cartao" data-wa-local="links_capa" href="https://wa.me/5515998618659?text=Ol%C3%A1%2C%20F%C3%A1bio.%20Vim%20pelo%20Instagram%20e%20gostaria%20de%20uma%20cota%C3%A7%C3%A3o%20de%20Seguro%20Garantia.">
         <div><h2>Fale comigo</h2><p>Quem atende você sou eu.</p></div>
         <span class="pe">WhatsApp<svg class="seta" width="20" height="20" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg></span>
       </a>
