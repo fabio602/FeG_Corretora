@@ -157,7 +157,10 @@ export default function Modalidade() {
 
       {/* QUEM ATENDE */}
       <section className="m-fabio">
-        <img src="/home/fabio-cena2.webp" width={1500} height={1250} loading="lazy" decoding="async" alt="Fábio Lima sorrindo, de terno azul" />
+        <picture>
+          <source media="(max-width:1000px)" srcSet="/home/fabio-estudio-celular.webp" width={840} height={980} />
+          <img src="/home/fabio-estudio.webp" width={2020} height={1235} loading="lazy" decoding="async" alt="Fábio Lima sorrindo, de terno azul" />
+        </picture>
         <div>
           <h2>Sou o Fábio Lima <span>Seu consultor para estruturar o Seguro Garantia</span></h2>
           <p>Acompanho pessoalmente cada apólice, da leitura do documento até a entrega.</p>
