@@ -44,7 +44,7 @@ const FOTO: Record<string, string> = {
   '/seguro-garantia-aduaneiro/': 'aduaneiro',
   '/seguro-garantia-loteamento/': 'loteamento',
   '/seguro-garantia-trabalhista-previdenciario/': 'trabalhista-previdenciario',
-  '/seguro-garantia-cartorios/': 'cartorios',
+  '/seguro-garantia-cartorios/': 'cartorios-arquivo',
 }
 
 // Simulador do site só nas modalidades que ele calcula
