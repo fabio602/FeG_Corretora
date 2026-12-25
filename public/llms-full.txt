@@ -184,7 +184,7 @@ O art. 899, § 11 da CLT permite substituir o depósito recursal por seguro gara
 
 Pontos principais:
 - Libera o depósito recursal
-- Pode substituir depósitos já feitos em processos antigos
+- Mantém o dinheiro na empresa durante o recurso
 - Também garante a execução trabalhista
 - Apólice nos requisitos do Ato Conjunto TST 1/2019
 
@@ -192,7 +192,7 @@ Perguntas frequentes:
 - P: Quais requisitos a apólice precisa ter?
   R: O Ato Conjunto TST.CSJT.CGJT 1/2019 define o que a apólice precisa trazer: valor da condenação acrescido de no mínimo 30%, vigência mínima de 3 anos, atualização pelos índices trabalhistas e cláusula de renovação automática. Eu estruturo a apólice com esses requisitos.
 - P: Posso substituir depósitos que já fiz em dinheiro?
-  R: Sim. Conforme decisão do CNJ, a substituição pode ocorrer a qualquer tempo. A empresa apresenta a apólice e requer a liberação dos valores depositados, recuperando caixa de processos antigos.
+  R: O pedido pode ser feito ao juiz ou relator, mas há risco real de negativa. Em decisão divulgada em fevereiro de 2026, a 2ª Turma do TST entendeu que a CLT não autoriza trocar dinheiro já depositado sem a concordância do credor. O caminho mais seguro é usar a apólice no momento de recorrer.
 - P: O seguro garantia vale para qualquer recurso trabalhista?
   R: Vale para os recursos que exigem depósito recursal (ordinário, de revista, entre outros) e também para a fase de execução, cada um com a garantia estruturada conforme a etapa do processo.
 - P: E se a empresa perder o processo?
@@ -417,6 +417,7 @@ Página: https://fegsegurogarantia.com.br/perguntas-frequentes/
 - [Seguro Garantia Compra e Venda de Energia: guia do mercado livre](https://fegsegurogarantia.com.br/blog/seguro-garantia-compra-e-venda-de-energia/): Como funciona o seguro garantia na compra e venda de energia no mercado livre: quem exige, o que a apólice cobre, quanto custa e como renovar a garantia.
 - [O que é Seguro Garantia? Entenda de forma simples como funciona](https://fegsegurogarantia.com.br/blog/o-que-e-seguro-garantia/): Guia simples: o que é Seguro Garantia, para que serve, quem são as partes, quanto custa e quando sua empresa precisa de um.
 - [Seguro Garantia Judicial: como funciona e quando usar](https://fegsegurogarantia.com.br/blog/seguro-garantia-judicial/): Entenda o que é o Seguro Garantia Judicial, em quais processos ele pode ser usado e por que ele é mais vantajoso do que imobilizar capital ou ter bens penhorados.
+- [Já paguei o depósito recursal em dinheiro: ainda posso trocar por seguro garantia?](https://fegsegurogarantia.com.br/blog/trocar-deposito-recursal-ja-pago-por-seguro-garantia/): O TST negou a troca de depósito recursal já pago em dinheiro por seguro garantia. Entenda o que mudou, o que continua valendo e a hora certa de contratar.
 - [Como consultar uma apólice de Seguro Garantia na SUSEP e saber se ela é válida](https://fegsegurogarantia.com.br/blog/como-consultar-apolice-seguro-garantia-susep/): Recebeu uma apólice de Seguro Garantia? Veja o passo a passo da consulta na SUSEP, o que conferir no documento e o que fazer se a apólice não aparecer.
 - [Precisa receber adiantado para começar o contrato? Use o Seguro Garantia](https://fegsegurogarantia.com.br/blog/seguro-garantia-adiantamento-de-pagamento/): Sua empresa precisa receber antes para comprar material e mobilizar equipe? Veja como o Seguro Garantia de Adiantamento de Pagamento dá segurança ao cliente.
 - [Serviço com mão de obra dedicada: a cobertura trabalhista que vem junto com a garantia](https://fegsegurogarantia.com.br/blog/cobertura-trabalhista-previdenciaria-seguro-garantia/): O art. 121, § 3º da Lei 14.133 autoriza o órgão a exigir seguro-garantia para verbas rescisórias. Entenda a cobertura adicional, a conta vinculada e o que muda no seu caixa.
@@ -424,12 +425,15 @@ Página: https://fegsegurogarantia.com.br/perguntas-frequentes/
 - [Seguro Garantia negado ou com limite baixo: o que a seguradora analisa](https://fegsegurogarantia.com.br/blog/seguro-garantia-negado-limite-de-credito/): Por que o Seguro Garantia é negado ou sai com limite baixo, o que a seguradora analisa, quais documentos aceleram a aprovação e como ampliar seu limite.
 - [Garantia adicional na Lei 14.133: quando o órgão pode exigir e como calcular](https://fegsegurogarantia.com.br/blog/garantia-adicional-lei-14133/): Quando a garantia adicional é exigida na Lei 14.133, a divergência de cálculo entre TCU e TCE-SP e como atender a exigência sem perder o contrato.
 - [Como funciona o Seguro Garantia Judicial Trabalhista](https://fegsegurogarantia.com.br/blog/seguro-garantia-judicial-trabalhista/): Como o Seguro Garantia Judicial substitui o depósito recursal e a penhora de bens em ações trabalhistas. Guia completo com as duas fases, tabela comparativa e requisitos legais.
+- [Liminar concedida, mas com caução: como o seguro garantia judicial resolve sem travar o caixa](https://fegsegurogarantia.com.br/blog/liminar-caucao-seguro-garantia-judicial-tutela-urgencia/): O juiz deu a liminar, mas exigiu caução? Entenda o que diz o art. 300 do CPC, quando o seguro garantia judicial pode ser a caução e o que preparar para cumprir o prazo.
 - [Aditivo de contrato assinado: o endosso da apólice é obrigação legal](https://fegsegurogarantia.com.br/blog/aditivo-de-contrato-endosso-seguro-garantia/): O art. 97 da Lei 14.133 obriga a apólice a acompanhar as mudanças de prazo do contrato por endosso. Veja quando endossar, o que juntar e a exceção do art. 96.
 - [Seguro fiança locatícia: alugar sem fiador e sem imobilizar caução](https://fegsegurogarantia.com.br/blog/seguro-fianca-locaticia-lei-inquilinato/): As quatro garantias que a Lei do Inquilinato admite, por que a imobiliária não pode exigir duas, e o que a apólice de seguro fiança realmente cobre.
 - [Garantia de Proposta na Lei 14.133: quando o edital pode exigir e como calcular](https://fegsegurogarantia.com.br/blog/garantia-de-proposta-lei-14133/): Entenda quando o edital pode exigir garantia de proposta, qual o limite legal, quais modalidades aceitas e o que acontece se o vencedor recusar o contrato.
 - [Seguro Garantia em Contratos Privados: obras, fornecimento e prestação de serviços](https://fegsegurogarantia.com.br/blog/seguro-garantia-contratos-privados/): Como o Seguro Garantia funciona em contratos privados de obras, fornecimento e serviços, quem pode exigir, limites de cobertura e vantagens sobre o depósito bancário.
 - [Seguro Garantia, Caução ou Fiança Bancária: qual escolher?](https://fegsegurogarantia.com.br/blog/seguro-garantia-vs-caucao-fianca/): Compare Seguro Garantia, Caução em Dinheiro e Fiança Bancária: impacto no caixa, prazo, custo e aceitação em licitações. Guia prático para empresas.
 - [Seguro Garantia para depósito recursal: como funciona](https://fegsegurogarantia.com.br/blog/seguro-garantia-deposito-recursal/): Como substituir o depósito recursal trabalhista por Seguro Garantia Judicial, o que exige o Ato Conjunto TST 1/2019 e a linha do tempo completa do processo.
+- [Garantia de proposta na licitação eletrônica: a apólice tem que estar pronta antes da disputa?](https://fegsegurogarantia.com.br/blog/garantia-de-proposta-pregao-eletronico-quando-entregar-apolice/): O TCU aceitou edital que exige a garantia de proposta antes da fase de lances. Veja quando entregar a apólice, como calcular em licitação por lotes e como não ser desclassificado.
+- [Venceu a licitação: em quanto tempo entregar a apólice do contrato?](https://fegsegurogarantia.com.br/blog/prazo-entregar-seguro-garantia-contrato-apos-vencer-licitacao/): Homologado o resultado, a apólice da garantia contratual precisa estar pronta antes da assinatura. Veja o prazo, o que atrasa a emissão e como não perder o contrato.
 
 ## Uso deste conteúdo
 
