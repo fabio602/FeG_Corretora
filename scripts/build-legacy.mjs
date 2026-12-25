@@ -649,10 +649,12 @@ const CONSENT_SNIPPET = `
 
 function injectConsent(html) {
   if (html.includes('fg-consent-default')) return html
+  // O charset tem de vir nos primeiros 1024 bytes: sai de onde estiver e vai para o topo.
+  html = html.replace(/\s*<meta charset="[^"]*"\s*\/?>/i, '')
   const m = /<head[^>]*>/i.exec(html)
   if (!m) return html
   const i = m.index + m[0].length
-  return html.slice(0, i) + CONSENT_SNIPPET + html.slice(i)
+  return html.slice(0, i) + '\n  <meta charset="UTF-8" />' + CONSENT_SNIPPET + html.slice(i)
 }
 
 function injectConsentInDir(dir) {
