@@ -1,3 +1,4 @@
+import { HEAD_CASCA, topo, RODAPE } from './casca.mjs'
 import { buildBlogFromMarkdown, buildMaterialPages } from './build-blog.mjs'
 import { ORG_REF, ORG_FULL, WEBSITE } from './schema-org.mjs'
 /**
@@ -96,6 +97,19 @@ function copyDir(src, dest) {
 }
 copyDir(PUBLIC, DIST)
 console.log('✅ public/ copiado para dist/')
+
+// Páginas próprias (São Paulo e simulador): menu e rodapé iguais aos do resto do site
+for (const p of ['corretora-seguro-garantia-sao-paulo', 'simulador']) {
+  const f = join(DIST, p, 'index.html')
+  const html = readFileSync(f, 'utf-8')
+    .replace('<!--CASCA:HEAD-->', () => HEAD_CASCA)
+    .replace('<!--CASCA:TOPO-FOTO-->', () => topo(true))
+    .replace('<!--CASCA:TOPO-->', () => topo(false))
+    .replace('<!--CASCA:RODAPE-->', () => RODAPE)
+  if (html.includes('<!--CASCA:')) throw new Error(`Marcador CASCA sobrando em ${p}`)
+  writeFileSync(f, html)
+}
+console.log('✅ Menu e rodapé nas páginas de São Paulo e simulador')
 
 // ── 5. Escreve dist/index.html (home) ───────────────────────────────────────
 // Snapshots HTML das rotas da SPA, gerados por scripts/prerender.mjs
