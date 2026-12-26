@@ -15,7 +15,7 @@
 <meta name="theme-color" content="#1A2733">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preload" as="image" href="/links/fabio-estudio.webp">
+<link rel="preload" as="image" href="/links/fabio-links.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500&display=swap" rel="stylesheet">
@@ -40,9 +40,9 @@ body::before{content:"";position:fixed;z-index:-1;inset:-25%;background:radial-g
 .pagina{overflow-x:clip;display:grid;gap:22px;padding:0 var(--pad) clamp(28px,4vw,56px)}
 
 /* foto sem moldura: o fundo do estúdio se dissolve na cor da página */
-.foto{position:relative;isolation:isolate;height:clamp(300px,47svh,440px)}
+.foto{--baixo:linear-gradient(#000 42%,#000e 50%,#000b 60%,#0008 70%,#0005 79%,#0002 88%,#0001 94%,transparent);position:relative;isolation:isolate;height:clamp(300px,47svh,440px)}
 .foto::before{content:"";position:absolute;inset:-30% -40% 2%;background:radial-gradient(closest-side,#161B22 30%,#161B22e0 44%,#161B22a8 58%,#161B2266 72%,#161B222b 86%,transparent)}
-.foto img{position:absolute;left:50%;top:0;transform:translateX(-50%);display:block;height:100%;width:auto;min-width:100%;max-width:none;aspect-ratio:4/5;object-fit:cover;object-position:50% 14%;-webkit-mask:linear-gradient(#000 42%,#000e 50%,#000b 60%,#0008 70%,#0005 79%,#0002 88%,#0001 94%,transparent),linear-gradient(90deg,transparent,#0001 4%,#0003 8%,#0006 13%,#000a 19%,#000d 25%,#000 33%,#000 67%,#000d 75%,#000a 81%,#0006 87%,#0003 92%,#0001 96%,transparent),linear-gradient(transparent,#0003 6%,#0009 13%,#000 24%);-webkit-mask-composite:source-in;mask:linear-gradient(#000 42%,#000e 50%,#000b 60%,#0008 70%,#0005 79%,#0002 88%,#0001 94%,transparent),linear-gradient(90deg,transparent,#0001 4%,#0003 8%,#0006 13%,#000a 19%,#000d 25%,#000 33%,#000 67%,#000d 75%,#000a 81%,#0006 87%,#0003 92%,#0001 96%,transparent),linear-gradient(transparent,#0003 6%,#0009 13%,#000 24%);mask-composite:intersect}
+.foto img{position:absolute;left:50%;top:0;transform:translateX(-50%);display:block;height:100%;width:auto;min-width:100%;max-width:none;aspect-ratio:4/5;object-fit:cover;object-position:50% 0;-webkit-mask:var(--baixo),linear-gradient(90deg,transparent,#0001 4%,#0003 8%,#0006 13%,#000a 19%,#000d 25%,#000 33%,#000 67%,#000d 75%,#000a 81%,#0006 87%,#0003 92%,#0001 96%,transparent),linear-gradient(transparent,#0005 3%,#000b 6%,#000 9%);-webkit-mask-composite:source-in;mask:var(--baixo),linear-gradient(90deg,transparent,#0001 4%,#0003 8%,#0006 13%,#000a 19%,#000d 25%,#000 33%,#000 67%,#000d 75%,#000a 81%,#0006 87%,#0003 92%,#0001 96%,transparent),linear-gradient(transparent,#0005 3%,#000b 6%,#000 9%);mask-composite:intersect}
 .foto h1{position:absolute;z-index:1;left:0;bottom:0;padding:14px 20px 0 0;font-size:clamp(3rem,13.5vw,4rem);line-height:.92}
 
 .direita{position:relative;z-index:1}
@@ -89,8 +89,8 @@ body::before{content:"";position:fixed;z-index:-1;inset:-25%;background:radial-g
   .cartao{padding:28px;min-height:210px}
   .mods summary,.mods div{padding-inline:28px}
 }
-@media(max-width:899px){.pagina{gap:18px}.foto{height:clamp(230px,38svh,440px)}.cotar{min-height:0;gap:14px}.fim .escudo{right:-120px;top:42%;width:330px;opacity:.14}.direita{display:grid;gap:18px}}
-@media(max-width:899px) and (max-height:690px){.foto{height:clamp(190px,30svh,230px)}.foto h1{font-size:2.7rem}.frase{font-size:1.3rem}}
+@media(max-width:899px){.pagina{gap:18px}.foto{height:clamp(230px,38svh,440px);--baixo:linear-gradient(#000 66%,#000c 74%,#0007 83%,#0003 92%,transparent)}.foto img{min-width:92%}.cotar{min-height:0;gap:14px}.fim .escudo{right:-120px;top:42%;width:330px;opacity:.14}.direita{display:grid;gap:18px}}
+@media(max-width:899px) and (max-height:690px){.foto{height:clamp(190px,30svh,230px)}.foto img{min-width:70%}.foto h1{font-size:2.7rem}.frase{font-size:1.3rem}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -103,7 +103,7 @@ body::before{content:"";position:fixed;z-index:-1;inset:-25%;background:radial-g
 
 <main class="pagina">
   <div class="foto">
-    <img src="/links/fabio-estudio.webp" alt="Fábio Lima sorrindo, de terno azul, com o escudo da F&amp;G ao fundo" width="960" height="1200">
+    <img src="/links/fabio-links.webp" alt="Fábio Lima sorrindo, de terno azul, com o escudo da F&amp;G ao fundo" width="960" height="1200">
     <h1>Fábio<br>Lima</h1>
   </div>
 
