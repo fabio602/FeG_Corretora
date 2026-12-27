@@ -179,16 +179,19 @@ O que o Código de Processo Civil e a Lei de Execução Fiscal dizem sobre usar 
 - Débito mais 30%: Na substituição da penhora, a apólice precisa ter valor não inferior ao débito da inicial acrescido de 30% (art. 835, § 2º, e art. 848, parágrafo único).
 - Também na execução fiscal: Desde a Lei 13.043/2014, a Lei de Execução Fiscal admite o seguro garantia para garantir a execução (Lei 6.830/80, art. 9º, II), com os mesmos efeitos da penhora (art. 9º, § 3º).
 - Troca em qualquer fase: Na execução fiscal, o juiz defere ao executado a substituição da penhora por depósito, fiança bancária ou seguro garantia em qualquer fase do processo (Lei 6.830/80, art. 15, I).
-- Dívida ativa da União: Para débitos federais, a Portaria PGFN 2.044/2024 define o modelo da apólice: valor do débito atualizado com os encargos, vigência mínima de 5 anos na execução fiscal e oferta pelo Regularize quando o débito ainda não foi ajuizado.
+- Dívida ativa da União: Para débitos federais, a Portaria PGFN 2.044/2024 define o modelo da apólice: valor do débito atualizado com os encargos, sem o acréscimo de 30% (art. 3º, § 3º), vigência mínima de 5 anos na execução fiscal e oferta pelo Regularize quando o débito ainda não foi ajuizado.
+- Suspensão da cobrança: Desde setembro de 2026, a Lei Complementar 236/2026 (art. 151, X, do CTN) prevê que a cobrança do tributo fica suspensa quando o credor aceita o seguro garantia oferecido na execução fiscal. Não é automático: depende dessa aceitação e das regras de cada Fazenda.
 - Estados e municípios: Cada Fazenda estadual ou municipal pode ter regulamento próprio para aceitar o seguro garantia. Eu confiro as exigências do seu caso antes de emitir.
 - Exemplo de conta: Débito de R$ 200.000,00 na inicial. Para substituir a penhora pelas regras do CPC, a apólice deve ser de no mínimo R$ 260.000,00 (débito mais 30%). Em execução fiscal federal, o valor segue a Portaria PGFN 2.044/2024 e o que o juízo determinar.
-Observação: Texto informativo, baseado no CPC, na Lei 6.830/80 e na Portaria PGFN 2.044/2024. Não substitui a análise do advogado do processo.
+Observação: Texto informativo, baseado no CPC, no CTN, na Lei 6.830/80 e na Portaria PGFN 2.044/2024. Não substitui a análise do advogado do processo.
 
 Perguntas frequentes:
 - P: O seguro garantia judicial serve para execução fiscal?
   R: Sim. A Lei de Execução Fiscal (Lei 6.830/80, art. 9º, II) admite o seguro garantia para garantir a execução, com os mesmos efeitos da penhora (art. 9º, § 3º). Para débitos federais, a Portaria PGFN 2.044/2024 define os requisitos da apólice, e estados e municípios podem ter regras próprias.
 - P: Preciso somar 30% ao valor do débito?
-  R: Na substituição da penhora pelas regras do CPC, sim: a apólice deve ter valor não inferior ao débito da inicial acrescido de 30% (art. 835, § 2º, e art. 848, parágrafo único). Em outras situações, o valor depende do juízo e da norma do credor, e eu confiro isso antes de emitir.
+  R: Na substituição da penhora pelas regras do CPC, sim: a apólice deve ter valor não inferior ao débito da inicial acrescido de 30% (art. 835, § 2º, e art. 848, parágrafo único). Na dívida ativa da União, não: a Portaria PGFN 2.044/2024 dispensa esse acréscimo (art. 3º, § 3º). Em outras situações, o valor depende do juízo e da norma do credor, e eu confiro isso antes de emitir.
+- P: O seguro garantia suspende a cobrança do tributo?
+  R: Pode suspender. Desde setembro de 2026, a Lei Complementar 236/2026 (art. 151, X, do CTN) prevê que a cobrança do tributo fica suspensa quando o credor aceita o seguro garantia oferecido na execução fiscal. Não é automático e depende das regras de cada Fazenda. O advogado do processo confirma o efeito no seu caso.
 - P: Posso trocar uma penhora ou um depósito que já existe?
   R: Sim. Na execução fiscal, a lei permite ao executado pedir a substituição da penhora por seguro garantia em qualquer fase do processo (Lei 6.830/80, art. 15, I). No CPC, a penhora pode ser substituída por seguro garantia judicial (art. 848, parágrafo único).
 - P: Qual a vigência da apólice?

@@ -13,7 +13,7 @@ keywords: "seguro garantia judicial, o que é seguro garantia judicial, seguro g
 lead: "Perder um processo judicial sem ter recursos para honrar a condenação pode comprometer a operação inteira de uma empresa. O Seguro Garantia Judicial existe para evitar exatamente esse cenário, e funciona em muito mais situações do que a maioria dos empresários imagina."
 faq:
   - q: "O juiz é obrigado a aceitar o Seguro Garantia no lugar do depósito?"
-    a: "Em execuções fiscais, sim, o art. 9º da Lei 6.830/80 e o art. 835 do CPC listam o seguro garantia como meio de penhora aceito. Em processos trabalhistas, a Resolução 61/2024 do TST regulamentou expressamente a aceitação. Em processos cíveis, depende da interpretação do juiz, mas a tendência da jurisprudência é favorável à aceitação quando a apólice cobre integralmente o débito."
+    a: "Em execuções fiscais, a lei admite o seguro garantia (art. 9º, II, da Lei 6.830/80), mas a apólice precisa cumprir as regras da Fazenda, que pode apontar falhas, e o juiz avalia se a garantia é suficiente. Em processos trabalhistas, a Resolução 61/2024 do TST regulamentou expressamente a aceitação. Em processos cíveis, depende da interpretação do juiz, mas a tendência da jurisprudência é favorável à aceitação quando a apólice cobre integralmente o débito."
   - q: "Qual é o valor mínimo de processo para compensar contratar o seguro?"
     a: "Na prática, processos a partir de R$ 50 mil já têm proposta viável no mercado. Abaixo disso, o custo de estruturação pode não compensar. Para valores acima de R$ 500 mil, a economia em relação ao depósito em dinheiro costuma ser muito expressiva."
   - q: "O que acontece se a empresa perder o processo?"
@@ -27,7 +27,7 @@ cta_texto: "Envie o número do processo no WhatsApp e receba a cotação. A F&G 
 
 <p>O Seguro Garantia Judicial é uma apólice emitida por uma seguradora regulada pela SUSEP que garante ao juízo o pagamento de uma condenação caso a empresa-tomadora não cumpra a obrigação. Em vez de imobilizar dinheiro em depósito ou ter bens penhorados, a empresa apresenta a apólice como garantia, e continua operando normalmente.</p>
 
-<p>Na prática, funciona assim: a seguradora analisa o risco da empresa, emite a apólice pelo valor exigido pelo juízo (geralmente o valor do débito acrescido de 30% a 40% para cobrir juros e custas) e o juiz aceita esse documento no lugar do dinheiro. Se a empresa perder o processo, a seguradora paga ao credor. Se ganhar, a apólice é encerrada sem custo adicional.</p>
+<p>Na prática, funciona assim: a seguradora analisa o risco da empresa, emite a apólice pelo valor exigido pelo juízo (na substituição da penhora pelo CPC, o débito mais 30%; na dívida ativa da União, o débito atualizado com os encargos, sem os 30%) e o juiz aceita esse documento no lugar do dinheiro. Se a empresa perder o processo, a seguradora paga ao credor. Se ganhar, a apólice é encerrada sem custo adicional.</p>
 
 <div class="callout">
 <div class="callout-title">Importante</div>
@@ -42,7 +42,9 @@ cta_texto: "Envie o número do processo no WhatsApp e receba a cotação. A F&G 
 <p>Ações de indenização, cobranças contratuais e execuções trabalhistas são os usos mais comuns. Em ações trabalhistas, a apólice pode substituir tanto o depósito recursal, exigido para recorrer, quanto a penhora de bens na fase de execução.</p>
 
 <h3>Execuções fiscais</h3>
-<p>Quando o Fisco executa débitos de impostos, taxas ou contribuições, a empresa pode oferecer uma apólice para garantir o juízo e suspender os atos de constrição enquanto discute a dívida. É uma das formas mais eficientes de manter o fluxo de caixa durante um contencioso tributário.</p>
+<p>Quando o Fisco executa débitos de impostos, taxas ou contribuições, a empresa pode oferecer uma apólice para garantir o juízo e discutir a dívida sem imobilizar o caixa.</p>
+
+<p><strong>O que mudou em 2026:</strong> desde setembro de 2026, a Lei Complementar 236/2026 (art. 151, X, do CTN) prevê que a cobrança do tributo fica suspensa quando o credor aceita o seguro garantia oferecido na execução fiscal. Não é automático: a apólice precisa seguir as regras da Fazenda que está cobrando. Na dívida ativa da União, a Portaria PGFN 2.044/2024 pede vigência mínima de 5 anos e dispensa o acréscimo de 30%.</p>
 
 <h3>Processos de arbitragem</h3>
 <p>Câmaras arbitrais aceitam o Seguro Garantia para garantir o cumprimento de tutelas provisórias ou o resultado final de disputas contratuais e comerciais. A apólice substitui o depósito em dinheiro ou a penhora de bens exigida como condição para dar seguimento ao processo.</p>
@@ -134,7 +136,7 @@ cta_texto: "Envie o número do processo no WhatsApp e receba a cotação. A F&G 
 <details>
 <summary>O juiz é obrigado a aceitar o Seguro Garantia no lugar do depósito?</summary>
 <div class="faq-body">
-    <p>Em execuções fiscais, sim, o art. 9º da Lei 6.830/80 e o art. 835 do CPC listam o seguro garantia como meio de penhora aceito. Em processos trabalhistas, a Resolução 61/2024 do TST regulamentou expressamente a aceitação. Em processos cíveis, depende da interpretação do juiz, mas a tendência da jurisprudência é favorável à aceitação quando a apólice cobre integralmente o débito.</p>
+    <p>Em execuções fiscais, a lei admite o seguro garantia (art. 9º, II, da Lei 6.830/80), mas a apólice precisa cumprir as regras da Fazenda, que pode apontar falhas, e o juiz avalia se a garantia é suficiente. Em processos trabalhistas, a Resolução 61/2024 do TST regulamentou expressamente a aceitação. Em processos cíveis, depende da interpretação do juiz, mas a tendência da jurisprudência é favorável à aceitação quando a apólice cobre integralmente o débito.</p>
 </div>
 </details>
 
