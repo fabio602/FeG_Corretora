@@ -19,7 +19,7 @@ faq:
   - q: "O que acontece se a empresa não pagar a condenação ao final?"
     a: "Se a empresa perder os embargos e não pagar voluntariamente, o juízo intima a seguradora para depositar o valor em juízo, o que ela faz de forma incondicional, conforme as cláusulas da apólice. Depois a seguradora cobra o reembolso da empresa. O seguro não cancela a dívida; ele garante que o juízo receba, e a empresa continua responsável pelo valor final."
 cta_titulo: "Bens penhorados ou processo em execução?"
-cta_texto: "Envie o número do processo no WhatsApp e receba a cotação. A F&G estrutura apólices para fase recursal e execução, com 25+ seguradoras e emissão em até 2 horas."
+cta_texto: "Envie o número do processo no WhatsApp e receba a cotação. A F&G estrutura apólices para fase recursal e execução, com várias seguradoras e emissão em até 2 horas."
 ---
 
 <p class="article-cat">Seguro Judicial · Trabalhista</p>
@@ -225,7 +225,7 @@ cta_texto: "Envie o número do processo no WhatsApp e receba a cotação. A F&G 
     <div class="step-num">5</div>
     <div class="step-body">
       <strong>Seguradora habilitada na SUSEP</strong>
-      A seguradora emissora precisa ter registro ativo e habilitação para a modalidade de Seguro Garantia Judicial. A F&amp;G opera com mais de 25 seguradoras parceiras habilitadas.
+      A seguradora emissora precisa ter registro ativo e habilitação para a modalidade de Seguro Garantia Judicial. A F&amp;G opera com várias seguradoras parceiras habilitadas.
     </div>
 </div>
 </div>

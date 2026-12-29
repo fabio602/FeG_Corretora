@@ -174,7 +174,7 @@ Esse diferencial é especialmente relevante em processos de seleção de fornece
 
 ## Como a F&G estrutura a garantia para contratos privados
 
-O processo é direto: enviamos o contrato para análise, verificamos as cláusulas de inadimplemento e penalidade, e submetemos a cotação para nossa rede de 25+ seguradoras parceiras.
+O processo é direto: enviamos o contrato para análise, verificamos as cláusulas de inadimplemento e penalidade, e submetemos a cotação para nossa rede de seguradoras parceiras.
 
 Para contratos de até R$ 10 milhões com tomadores de bom histórico, a emissão costuma ocorrer em 2 a 24 horas. Para contratos maiores ou com estrutura mais complexa, o prazo pode chegar a 5 dias úteis.
 

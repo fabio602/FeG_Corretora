@@ -12,7 +12,7 @@ author: "Fábio Lima"
 keywords: "seguro garantia negado, seguradora recusou seguro garantia, limite de crédito seguro garantia, documentos para seguro garantia, análise de crédito seguro garantia, limite tomador seguro garantia"
 lead: "Você achou o edital certo, o preço fecha, mas o Seguro Garantia não sai: veio negado ou com limite menor do que o contrato exige. Este artigo mostra o que entra nessa conta e como aumentar sua capacidade de disputa."
 cta_titulo: "Quer saber qual limite sua empresa consegue hoje?"
-cta_texto: "A F&G faz a análise prévia em nossa rede de 25+ seguradoras e informa o limite disponível antes de você disputar o edital. Envie seus documentos no WhatsApp."
+cta_texto: "A F&G faz a análise prévia em nossa rede de seguradoras e informa o limite disponível antes de você disputar o edital. Envie seus documentos no WhatsApp."
 faq:
   - q: "Por que meu Seguro Garantia foi negado?"
     a: "Na maioria dos casos não é recusa do risco em si, e sim limite insuficiente ou cadastro incompleto. Os motivos mais frequentes são balanço desatualizado, patrimônio líquido pequeno frente ao valor pedido, limite já ocupado por apólices antigas e restrições cadastrais não explicadas."
@@ -143,7 +143,7 @@ Foi por isso que o "seguro garantia negado" que você recebeu pode simplesmente 
 
 Nosso trabalho começa antes do edital, não depois.
 
-**Análise prévia.** Montamos o cadastro completo e submetemos à rede de 25+ seguradoras. O cliente recebe o limite disponível e passa a saber, com antecedência, qual porte de contrato consegue garantir.
+**Análise prévia.** Montamos o cadastro completo e submetemos à rede de seguradoras. O cliente recebe o limite disponível e passa a saber, com antecedência, qual porte de contrato consegue garantir.
 
 **Direcionamento.** Cada perfil vai para as mesas com apetite compatível. Isso reduz recusa, melhora a taxa e encurta o prazo.
 

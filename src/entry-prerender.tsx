@@ -21,7 +21,6 @@ import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import WhatsAppButton from './components/WhatsAppButton'
 import { MODALIDADES } from './data/content'
-import Home from './pages/Home'
 import Modalidade from './pages/Modalidade'
 import FAQPage from './pages/FAQ'
 import AreaCliente from './pages/AreaCliente'
@@ -34,7 +33,6 @@ function PrerenderApp({ url }: { url: string }) {
         <Navbar />
         <main>
           <Routes>
-            <Route path="/" element={<Home />} />
             <Route path="/perguntas-frequentes/" element={<FAQPage />} />
             <Route path="/area-do-cliente/" element={<AreaCliente />} />
             {MODALIDADES.map(m => (
@@ -49,10 +47,9 @@ function PrerenderApp({ url }: { url: string }) {
   )
 }
 
-/** Rotas que o prerender cobre: '' (home) e os slugs sem barras. */
+/** Rotas que o prerender cobre: os slugs sem barras (a home é legacy/index.html). */
 export function routes(): string[] {
   return [
-    '',
     'perguntas-frequentes',
     'area-do-cliente',
     ...MODALIDADES.map(m => m.slug.replace(/^\/|\/$/g, '')),

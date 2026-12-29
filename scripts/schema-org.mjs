@@ -44,7 +44,7 @@ export const ORG_FULL = {
   'description': 'Corretora especializada em Seguro Garantia para licitações, execução de contratos e processos judiciais. Emissão em até 2 horas. Atendemos todo o Brasil.',
   'url': `${SITE}/`,
   'logo': LOGO,
-  'image': `${SITE}/og/home.jpg`,
+  'image': `${SITE}/og/capa/home.jpg`,
   'telephone': '+55-15-99861-8659',
   'email': 'fabio@fegsegurogarantia.com.br',
   'address': { '@type': 'PostalAddress', 'addressLocality': 'Boituva', 'addressRegion': 'SP', 'addressCountry': 'BR' },

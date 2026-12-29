@@ -18,10 +18,10 @@ export default function Footer() {
   }
   return (
     <footer className="fg-rod">
-      <div className="container">
+      <div className="m-larg">
         <div className="fg-rod-topo">
           <div className="fg-rod-marca">
-            <LogoHorizontal className="h-11 w-auto text-[#EAC8AC]" />
+            <LogoHorizontal className="h-[52px] w-auto text-[#EAC8AC]" />
             <p>
               Corretora especializada em Seguro Garantia, registrada na SUSEP. Emissão em até 2 horas após o recebimento dos documentos, sujeita à análise da seguradora. Atendemos todo o Brasil.
             </p>
@@ -39,7 +39,7 @@ export default function Footer() {
           <nav aria-labelledby="rod-site">
             <h3 id="rod-site" className="fg-rod-t">Site</h3>
             <ul className="fg-rod-lista">
-              <li><Link to="/">Início</Link></li>
+              <li><a href="/">Início</a></li>
               <li><Link to={routePath('/perguntas-frequentes')}>Perguntas frequentes</Link></li>
               <li><Link to={routePath('/blog')}>Blog</Link></li>
               <li><Link to={routePath('/area-do-cliente')}>Fazer login</Link></li>

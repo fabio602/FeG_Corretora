@@ -76,4 +76,4 @@ Para a base completa sobre o tema, com cálculo e comparação entre modalidades
 
 ## Como a F&G ajuda
 
-A F&G Seguro Garantia trabalha com um painel de mais de 25 seguradoras. Quando você manda o edital, a gente identifica em que momento a garantia precisa ser entregue, calcula o valor sobre a base certa (inclusive por lote) e emite a apólice com os dados conferidos, para ela estar no sistema antes do cadastro da proposta. Se a sua empresa ainda não tem cadastro, começamos por ele, para que o próximo edital não vire corrida contra o relógio.
+A F&G Seguro Garantia trabalha com um painel de seguradoras. Quando você manda o edital, a gente identifica em que momento a garantia precisa ser entregue, calcula o valor sobre a base certa (inclusive por lote) e emite a apólice com os dados conferidos, para ela estar no sistema antes do cadastro da proposta. Se a sua empresa ainda não tem cadastro, começamos por ele, para que o próximo edital não vire corrida contra o relógio.

@@ -13,7 +13,7 @@ author: "Fábio Lima"
 keywords: "consultar apólice seguro garantia, consulta apólice susep, como saber se apólice é verdadeira, validar apólice seguro garantia, número de registro apólice, apólice falsa seguro garantia, conferir seguro garantia licitação, consulta seguradora autorizada susep"
 lead: "Uma apólice de Seguro Garantia pode ter logo, assinatura e carimbo e, mesmo assim, não valer nada. A boa notícia: conferir leva poucos minutos e é gratuito. Neste guia você aprende a consultar a apólice na SUSEP e a checar, item por item, se ela realmente protege o seu contrato."
 cta_titulo: "Precisa de uma apólice que passa em qualquer conferência?"
-cta_texto: "Envie o edital ou o contrato pelo WhatsApp. A F&G cota em mais de 25 seguradoras registradas na SUSEP e confere a minuta com você antes da emissão."
+cta_texto: "Envie o edital ou o contrato pelo WhatsApp. A F&G cota em várias seguradoras registradas na SUSEP e confere a minuta com você antes da emissão."
 faq:
   - q: "Como consultar uma apólice de Seguro Garantia na SUSEP?"
     a: "Acesse o Sistema de Consulta do Seguro Garantia da SUSEP, informe o número de registro da apólice e o CPF ou CNPJ do segurado ou do tomador, preencha o código de verificação e clique em pesquisar. A consulta é gratuita e o resultado sai na hora."
@@ -288,7 +288,7 @@ Nenhum desses sinais, sozinho, prova fraude. Mas qualquer um deles é motivo par
 
 Para quem recebe a apólice, conferir é um cuidado de poucos minutos. Para quem apresenta, a melhor estratégia é entregar uma apólice que já nasce certa: seguradora autorizada, registro feito e dados idênticos aos do edital ou do contrato.
 
-A F&G é uma corretora registrada na SUSEP, dedicada ao Seguro Garantia, e trabalha com mais de 25 seguradoras. Antes da emissão, conferimos a minuta da apólice com você, item por item. Se quiser entender a base de tudo isso, comece pelo guia [O que é Seguro Garantia](/blog/o-que-e-seguro-garantia/).
+A F&G é uma corretora registrada na SUSEP, dedicada ao Seguro Garantia, e trabalha com várias seguradoras. Antes da emissão, conferimos a minuta da apólice com você, item por item. Se quiser entender a base de tudo isso, comece pelo guia [O que é Seguro Garantia](/blog/o-que-e-seguro-garantia/).
 
 <script>
 (function(){
