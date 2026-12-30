@@ -71,7 +71,7 @@ Vale para quem **vai discutir a dívida**. Se ela é reconhecida, um parcelament
 
 ## O que fazer agora
 
-1. **Veja se a sua empresa tem dívida com o Estado.** Entre no [site da Dívida Ativa de São Paulo](https://www.dividaativa.pge.sp.gov.br/), clique em "Consultar" e digite o CNPJ. É gratuito e mostra o valor e a situação de cada débito.
+1. **Veja se a sua empresa tem dívida com o Estado.** Entre no [site da Dívida Ativa de São Paulo](https://www.dividaativa.pge.sp.gov.br/), abra o menu "Consultas" e pesquise pelo CNPJ. É gratuito e mostra o valor e a situação de cada débito.
 2. **Confirme com o advogado** a defesa e o valor a garantir.
 3. **Separe** os últimos balanços e o número do processo ou da CDA, que é o número da dívida e aparece nessa consulta.
 4. **Peça a análise de crédito** o quanto antes. Ela define [o limite da sua empresa](/blog/seguro-garantia-negado-limite-de-credito/).
