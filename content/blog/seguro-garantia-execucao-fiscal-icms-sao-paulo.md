@@ -69,12 +69,11 @@ E a **Lei Complementar 236/2026** trouxe outra boa notícia: quando o Estado **a
 
 Vale para quem **vai discutir a dívida**. Se ela é reconhecida, um parcelamento pode sair mais barato. Fale antes com o seu advogado ou contador.
 
-## O que fazer agora
+## Recebeu uma cobrança de ICMS do Estado?
 
-1. **Veja se a sua empresa tem dívida com o Estado.** Entre no [site da Dívida Ativa de São Paulo](https://www.dividaativa.pge.sp.gov.br/), abra o menu "Consultas" e pesquise pelo CNPJ. É gratuito e mostra o valor e a situação de cada débito.
-2. **Confirme com o advogado** a defesa e o valor a garantir.
-3. **Separe** os últimos balanços e o número do processo ou da CDA, que é o número da dívida e aparece nessa consulta.
-4. **Peça a análise de crédito** o quanto antes. Ela define [o limite da sua empresa](/blog/seguro-garantia-negado-limite-de-credito/).
+1. **Procure quem cuida do caso.** Se ainda não virou processo, o seu contador já ajuda. Se já tem execução fiscal, fale com o seu advogado.
+2. **Tenha em mãos** o número do processo ou da CDA, que é o número da dívida, e os últimos balanços. Se faltar o número, pesquise o CNPJ no menu "Consultas" do [site da Dívida Ativa de São Paulo](https://www.dividaativa.pge.sp.gov.br/).
+3. **Peça a análise de crédito** o quanto antes. Ela define [o limite da sua empresa](/blog/seguro-garantia-negado-limite-de-credito/).
 
 Novo no assunto? Veja [como funciona o Seguro Garantia Judicial](/blog/seguro-garantia-judicial/).
 
