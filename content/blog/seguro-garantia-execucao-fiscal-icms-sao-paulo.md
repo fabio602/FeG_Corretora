@@ -9,7 +9,7 @@ category: "Judicial"
 readingTime: 3
 featured: false
 author: "Fábio Lima"
-keywords: "seguro garantia execução fiscal São Paulo, seguro garantia ICMS, execução fiscal ICMS SP, Portaria SubG-CTF 14/2026, PGE SP seguro garantia, dívida ativa Estado de São Paulo, garantir execução fiscal sem depósito"
+keywords: "seguro garantia execução fiscal São Paulo, seguro garantia ICMS, execução fiscal ICMS SP, Portaria SubG-CTF 14/2026, PGE SP seguro garantia, dívida ativa Estado de São Paulo, garantir execução fiscal sem depósito, certidão positiva com efeito de negativa ICMS SP"
 lead: "O Estado cobra o ICMS na Justiça, e a sua empresa quer se defender sem tirar o dinheiro do caixa. O Seguro Garantia serve para isso, e em 2026 São Paulo ganhou regras novas."
 cta_titulo: "Recebeu uma cobrança de ICMS do Estado de São Paulo?"
 cta_texto: "Envie o número do processo ou da CDA no WhatsApp. A F&G analisa o caso junto com o seu advogado e mostra se a apólice é viável para a sua empresa."
@@ -18,6 +18,8 @@ faq:
     a: "Não. Com o débito inscrito e ainda não ajuizado, ou prestes a ser inscrito, a PGE aceita a oferta antecipada pelo SEI/SP."
   - q: "O Seguro Garantia suspende a cobrança do ICMS?"
     a: "Pode suspender. Desde a Lei Complementar 236/2026, o efeito vem quando o credor aceita a apólice oferecida na execução fiscal (art. 151, X, do CTN)."
+  - q: "Consigo certidão para participar de licitação?"
+    a: "Sim, se o Estado aceitar a apólice e ela cobrir a dívida inteira. A empresa pode então emitir a certidão positiva com efeitos de negativa, que comprova a regularidade desses débitos (Portaria 14/2026, art. 16)."
   - q: "A regra vale para dívidas com a União ou com a prefeitura?"
     a: "Não. A Portaria 14/2026 é do Estado de São Paulo. A União segue a Portaria PGFN 2.044/2024, e cada município pode ter regra própria."
   - q: "O seguro quita a dívida?"
@@ -60,6 +62,11 @@ A Procuradoria Geral do Estado (PGE/SP) criou uma regra própria para o Seguro G
 
 E a **Lei Complementar 236/2026** trouxe outra boa notícia: quando o Estado **aceita** a apólice na execução fiscal, a cobrança do imposto fica suspensa. Só apresentar não basta.
 
+<div class="callout">
+<div class="callout-title">Participa de licitação? Isso ajuda muito</div>
+<p>Com a apólice aceita e cobrindo a dívida inteira, a empresa pode emitir a <strong>certidão positiva com efeitos de negativa</strong> do Estado. Assim, essa dívida deixa de travar a sua habilitação.</p>
+</div>
+
 ## O que muda no seu caixa
 
 | Garantia | Na empresa |
@@ -87,6 +94,10 @@ Novo no assunto? Veja [como funciona o Seguro Garantia Judicial](/blog/seguro-ga
 <details>
 <summary>O Seguro Garantia suspende a cobrança do ICMS?</summary>
 <div class="faq-body"><p>Pode suspender. Desde a Lei Complementar 236/2026, o efeito vem quando o credor aceita a apólice oferecida na execução fiscal (art. 151, X, do CTN).</p></div>
+</details>
+<details>
+<summary>Consigo certidão para participar de licitação?</summary>
+<div class="faq-body"><p>Sim, se o Estado aceitar a apólice e ela cobrir a dívida inteira. A empresa pode então emitir a certidão positiva com efeitos de negativa, que comprova a regularidade desses débitos (Portaria 14/2026, art. 16).</p></div>
 </details>
 <details>
 <summary>A regra vale para dívidas com a União ou com a prefeitura?</summary>
