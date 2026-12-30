@@ -52,7 +52,9 @@ const GA4_SNIPPET = `
 
 /** Injeta o snippet GA4 antes de </head> em qualquer HTML que ainda não o tenha. */
 function injectGA4(html) {
-  if (html.includes('gtag(') || html.includes('googletagmanager')) return html
+  // Só conta como "já tem" quem carrega o gtag.js: página que apenas chama gtag() em
+  // eventos (ex.: /simulador/) também precisa do snippet.
+  if (html.includes('googletagmanager.com/gtag/js')) return html
   return html.replace('</head>', GA4_SNIPPET + '\n</head>')
 }
 
@@ -273,10 +275,6 @@ if (existsSync(blogListing)) {
   writeFileSync(join(DIST, 'blog', 'index.html'), injectGA4(listing))
   console.log('✅ dist/blog/index.html (listing)')
 }
-
-// ── 7. Injeta GA4 em todos os HTMLs estáticos (artigos do blog, etc.) ────────
-injectGA4InDir(DIST)
-console.log('✅ GA4 injetado em todos os HTMLs')
 
 console.log('\n🎉 Build legado concluído com sucesso!')
 
@@ -709,5 +707,11 @@ for (const slug of Object.keys(routes).filter(k => k.startsWith('seguro-garantia
     if (!existsSync(join(DIST, 'blog', alvo, 'index.html'))) throw new Error(`/${slug}/ aponta para /blog/${alvo}/, que não existe`)
   }
 }
+
+// ── 18. Injeta GA4 em todos os HTMLs ─────────────────────────────────────────
+// Tem de ficar aqui no fim, depois que o blog e os materiais já foram gerados (senão
+// eles saem sem medição). O consentimento abaixo entra logo após <head>, antes do gtag.js.
+injectGA4InDir(DIST)
+console.log('✅ GA4 injetado em todos os HTMLs')
 
 console.log(`✅ Consentimento de cookies injetado em ${injectConsentInDir(DIST)} HTML(s)`)
