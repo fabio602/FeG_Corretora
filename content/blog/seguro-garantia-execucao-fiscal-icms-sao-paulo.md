@@ -30,9 +30,9 @@ faq:
 <input type="radio" name="sp" id="sp1" checked><label for="sp1">Recebi autuação</label>
 <input type="radio" name="sp" id="sp2"><label for="sp2">Está na dívida ativa</label>
 <input type="radio" name="sp" id="sp3"><label for="sp3">Já há execução fiscal</label>
-<div class="sp-p sp-p1"><strong>Dá para se antecipar.</strong> Se o débito está prestes a ser inscrito, a PGE já aceita a oferta do Seguro Garantia.</div>
-<div class="sp-p sp-p2"><strong>Ofereça antes do processo.</strong> O pedido é feito pelo SEI/SP, sem abrir uma ação só para isso.</div>
-<div class="sp-p sp-p3"><strong>O prazo é curto.</strong> A lei dá 5 dias, a partir da citação, para pagar ou garantir a execução.</div>
+<div class="sp-p sp-p1"><strong>Dá para se antecipar.</strong> Encerrada a defesa administrativa, você já pode oferecer o Seguro Garantia à PGE, antes da inscrição na dívida ativa.</div>
+<div class="sp-p sp-p2"><strong>Ofereça antes do processo.</strong> O pedido é feito pelo SEI/SP, junto com o pedido para o Estado ajuizar logo a execução. É nela que a apólice passa a valer.</div>
+<div class="sp-p sp-p3"><strong>O prazo é curto.</strong> A lei dá 5 dias, a partir da citação, para pagar ou garantir a execução. Se o dinheiro já foi bloqueado, a apólice não entra mais no lugar dele.</div>
 </div>
 <style>
 .sp-sel{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 32px}
@@ -53,9 +53,10 @@ A Procuradoria Geral do Estado (PGE/SP) criou uma regra própria para o Seguro G
 | Ponto | Como ficou |
 |---|---|
 | **Prazo da apólice** | Mínimo de 5 anos, com renovação enquanto houver risco |
-| **Quando oferecer** | No processo ou antes dele |
+| **Valor** | Dívida atualizada, com encargos e honorários, sem o acréscimo de 30% |
+| **Quando oferecer** | No processo ou antes dele, sempre antes de depósito ou bloqueio de dinheiro |
 | **Modelo** | A apólice segue o modelo da própria PGE |
-| **Apólices antigas** | Renovar com pelo menos 60 dias de antecedência |
+| **Apólices já aceitas** | Seguem a regra de 2023 até o vencimento |
 
 E a **Lei Complementar 236/2026** trouxe outra boa notícia: quando o Estado **aceita** a apólice na execução fiscal, a cobrança do imposto fica suspensa. Só apresentar não basta.
 
@@ -96,4 +97,4 @@ Novo no assunto? Veja [como funciona o Seguro Garantia Judicial](/blog/seguro-ga
 <div class="faq-body"><p>Não. Se a empresa perder a discussão e não pagar, a seguradora paga ao Estado até o limite da apólice e depois cobra da empresa.</p></div>
 </details>
 
-<p style="font-size:13px;color:var(--muted);margin-top:40px;line-height:1.6;"><strong>Referências:</strong> PGE/SP, Portaria SubG-CTF nº 14/2026 e perguntas frequentes do site da Dívida Ativa; Código Tributário Nacional, art. 151, X, incluído pela Lei Complementar nº 236/2026; Lei nº 6.830/1980, art. 8º. Conteúdo informativo, que não substitui a orientação do advogado do processo.</p>
+<p style="font-size:13px;color:var(--muted);margin-top:40px;line-height:1.6;"><strong>Referências:</strong> PGE/SP, Portaria SubG-CTF nº 14/2026 (DOE de 23/10/2026), arts. 4º, 5º, 9º a 12, 16, 24 e 25, e perguntas frequentes do site da Dívida Ativa; Código Tributário Nacional, art. 151, X, incluído pela Lei Complementar nº 236/2026; Lei nº 6.830/1980, art. 8º. Conteúdo informativo, que não substitui a orientação do advogado do processo.</p>
