@@ -88,6 +88,7 @@ const MODALIDADE_DO_ARTIGO = {
   'seguro-garantia-deposito-recursal':                    ['/seguro-garantia-judicial-trabalhista/', 'Seguro Garantia Judicial Trabalhista'],
   'trocar-deposito-recursal-ja-pago-por-seguro-garantia': ['/seguro-garantia-judicial-trabalhista/', 'Seguro Garantia Judicial Trabalhista'],
   'seguro-garantia-judicial-trabalhista':                 ['/seguro-garantia-judicial-trabalhista/', 'Seguro Garantia Judicial Trabalhista'],
+  'seguro-garantia-execucao-fiscal-icms-sao-paulo':        ['/seguro-garantia-judicial/', 'Seguro Garantia Judicial'],
   'seguro-garantia-judicial':                             ['/seguro-garantia-judicial/', 'Seguro Garantia Judicial'],
   'seguro-garantia-solvencia-trabalhista-cartorios':      ['/seguro-garantia-cartorios/', 'Seguro Garantia para Cartórios'],
 }
